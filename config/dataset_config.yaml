@@ -1,0 +1,109 @@
+project:
+  name: "Intelligent Hyperlocal Workforce Allocation and Service Recommendation System Using Machine Learning"
+  model_scope: "Model 1: TF-IDF + Logistic Regression - Service Request Classification"
+  version: "1.0.0"
+  random_seed: 42
+
+categories:
+  - "Electrician"
+  - "Plumber"
+  - "Carpenter"
+  - "Cleaning"
+  - "Helper"
+  - "Painter"
+  - "AC Technician"
+
+schema:
+  columns:
+    - "request_id"
+    - "request_text"
+    - "category"
+    - "language"
+    - "complexity"
+    - "intent_type"
+    - "generation_source"
+    - "labeling_source"
+    - "validation_status"
+    - "ambiguity_flag"
+    - "duplicate_flag"
+  allowed_languages:
+    - "English"
+    - "Tanglish"
+  allowed_complexities:
+    - "Simple"
+    - "Medium"
+    - "Complex"
+  allowed_intent_types:
+    - "Repair"
+    - "Installation"
+    - "Maintenance"
+    - "Assistance"
+  allowed_generation_sources:
+    - "AI-generated"
+    - "Manually collected"
+  allowed_labeling_sources:
+    - "AI-assisted"
+    - "Human-reviewed"
+  allowed_validation_statuses:
+    - "Pending"
+    - "Validated"
+    - "Rejected"
+
+targets:
+  min_per_category: 1000
+  max_per_category: 2000
+  target_per_category: 1150
+  batch_size: 250
+  tanglish_target_ratio: 0.12
+  ambiguous_probe_ratio: 0.04
+
+paths:
+  esco_dir: "datasets/model 1"
+  esco_zip: "datasets/ESCO dataset - v1.2.1 - classification - en - csv.zip"
+  category_definitions: "datasets/metadata/category_definitions.json"
+  esco_terminology: "datasets/metadata/esco_terminology.json"
+  esco_attribution: "datasets/metadata/esco_attribution.md"
+  raw_batches_dir: "datasets/raw/batches"
+  raw_generated_csv: "datasets/raw/service_requests_generated.csv"
+  pass1_labels_dir: "datasets/review/pass1_batches"
+  pass1_labels_jsonl: "datasets/review/pass1_predictions.jsonl"
+  pass2_labels_jsonl: "datasets/review/pass2_predictions.jsonl"
+  validation_merged_csv: "datasets/review/validation_audit_intermediate.csv"
+  cleaned_csv: "datasets/processed/service_requests_cleaned.csv"
+  train_csv: "datasets/processed/service_requests_train.csv"
+  validation_csv: "datasets/processed/service_requests_validation.csv"
+  test_csv: "datasets/processed/service_requests_test.csv"
+  pending_review_csv: "datasets/review/pending_review.csv"
+  review_instructions_md: "datasets/review/review_instructions.md"
+  rejected_log_csv: "datasets/logs/rejected_records.csv"
+  duplicate_clusters_csv: "datasets/logs/duplicate_clusters.csv"
+  pipeline_log_jsonl: "datasets/logs/pipeline_runs.jsonl"
+  generation_report_md: "datasets/reports/dataset_generation_report.md"
+  quality_report_md: "datasets/reports/dataset_quality_report.md"
+  distribution_report_md: "datasets/reports/dataset_distribution_report.md"
+  readiness_report_md: "datasets/reports/dataset_readiness_report.md"
+  charts_dir: "datasets/reports/charts"
+
+duplicate_detection:
+  near_duplicate_char_ngram_threshold: 0.86
+  near_duplicate_token_jaccard_threshold: 0.80
+  template_skeleton_max_group_size: 4
+  min_words_for_similarity: 3
+
+splitting:
+  train_ratio: 0.70
+  validation_ratio: 0.15
+  test_ratio: 0.15
+  family_similarity_threshold: 0.72
+  stratify_by:
+    - "category"
+    - "language"
+
+safety:
+  allow_overwrite_approved: false
+  require_human_review_for_ground_truth: true
+  pii_patterns:
+    - '\b\d{10}\b'
+    - '\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b'
+    - '\b\d{3}[-.\s]\d{3}[-.\s]\d{4}\b'
+

@@ -1,0 +1,62 @@
+{
+  "random_seed": 42,
+  "methodology": "Group-aware stratified splitting: records are first clustered into atomic paraphrase/template families (char_wb 3-5 gram TF-IDF cosine >= 0.72 or identical slot-masked sentence skeleton), then allocated atomically to 70% Train / 15% Validation / 15% Test while stratifying by category and language.",
+  "family_similarity_threshold": 0.72,
+  "total_cleaned_records": 5530,
+  "total_atomic_families": 5499,
+  "multi_member_families": 27,
+  "splits": {
+    "train": {
+      "count": 3868,
+      "ratio": 0.6995,
+      "category_counts": {
+        "Painter": 837,
+        "Carpenter": 592,
+        "Plumber": 586,
+        "Electrician": 542,
+        "Helper": 469,
+        "Cleaning": 442,
+        "AC Technician": 400
+      },
+      "language_counts": {
+        "English": 3543,
+        "Tanglish": 325
+      }
+    },
+    "validation": {
+      "count": 831,
+      "ratio": 0.1503,
+      "category_counts": {
+        "Painter": 180,
+        "Carpenter": 127,
+        "Plumber": 126,
+        "Electrician": 116,
+        "Helper": 101,
+        "Cleaning": 95,
+        "AC Technician": 86
+      },
+      "language_counts": {
+        "English": 760,
+        "Tanglish": 71
+      }
+    },
+    "test": {
+      "count": 831,
+      "ratio": 0.1503,
+      "category_counts": {
+        "Painter": 180,
+        "Carpenter": 127,
+        "Plumber": 126,
+        "Electrician": 116,
+        "Helper": 101,
+        "Cleaning": 95,
+        "AC Technician": 86
+      },
+      "language_counts": {
+        "English": 760,
+        "Tanglish": 71
+      }
+    }
+  },
+  "test_set_isolation_policy": "Test set is strictly isolated and must not be inspected for feature engineering, hyperparameter tuning, or prompt adjustments."
+}

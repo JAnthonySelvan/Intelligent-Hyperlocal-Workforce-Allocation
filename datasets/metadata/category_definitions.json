@@ -1,0 +1,334 @@
+{
+  "taxonomy_version": "1.0.0",
+  "project": "Intelligent Hyperlocal Workforce Allocation and Service Recommendation System Using Machine Learning",
+  "model": "Model 1: TF-IDF + Logistic Regression - Service Request Classification",
+  "esco_reference_file": "datasets/metadata/esco_terminology.json",
+  "categories": [
+    {
+      "category_name": "Electrician",
+      "description": "Residential and commercial electrical wiring, lighting, switches, sockets, fans, power backup/inverter circuits, circuit breakers, and non-HVAC household electrical fixture repairs or installations.",
+      "included_services": [
+        "Ceiling fan, exhaust fan, wall fan, and pedestal fan repair or installation",
+        "Tube lights, LED bulbs, chandeliers, spotlights, and outdoor lighting installation or flicker repair",
+        "Switchboard, socket, regulator, dimmer, plug point, and doorbell repair or replacement",
+        "MCB, RCCB, fuse, distribution board, earthing, and short-circuit/tripping fault diagnostics",
+        "House internal wiring, rewiring, concealed conduit cable pulling, and 16A power-point setup",
+        "Inverter, UPS, voltage stabilizer, and geyser electrical connection/thermostat wiring (non-plumbing)",
+        "Water pump motor starter/capacitor electrical fault (not plumbing pipework)"
+      ],
+      "excluded_services": [
+        "Split/window/central AC cooling, refrigerant gas filling, AC compressor or AC indoor water drip (AC Technician)",
+        "Water pipe leaks, geyser plumbing pipes, or blocked drains (Plumber)",
+        "Heavy appliance shifting or carrying equipment upstairs (Helper)",
+        "Drilling/mounting heavy wooden shelves or door carpentry (Carpenter)"
+      ],
+      "common_keywords": [
+        "fan", "ceiling fan", "exhaust fan", "light", "bulb", "tube light", "led",
+        "switch", "switchboard", "socket", "plug", "wiring", "wire", "short circuit",
+        "mcb", "fuse", "tripping", "spark", "current", "shock", "inverter", "ups",
+        "stabilizer", "regulator", "earthing", "doorbell", "power point", "voltage"
+      ],
+      "example_customer_requests": [
+        "My bedroom ceiling fan is humming loudly and rotating very slowly.",
+        "Sparking came from the kitchen switchboard when I plugged in the mixer.",
+        "Need an electrician to install two LED tube lights and a new 16A socket in the study.",
+        "The main MCB keeps tripping whenever the water heater switch is turned on."
+      ],
+      "ambiguous_cases": [
+        "AC power socket or MCB trips when switching on the air conditioner (unclear if house MCB/wiring fault [Electrician] vs AC compressor overload [AC Technician]).",
+        "Geyser is not heating water (could be electrical element/thermostat [Electrician] vs water flow/valve blockage [Plumber]).",
+        "Need someone to fix the bathroom fixture (underspecified: light/exhaust fan vs tap/pipe)."
+      ],
+      "boundary_rules": [
+        "Route dedicated 16A/20A socket installation, wall MCB replacement, or house wiring for an AC or geyser to Electrician unless AC cooling/unit mounting is also requested.",
+        "Route ceiling, exhaust, and table/wall fans to Electrician; route AC indoor blower/outdoor condenser fan faults to AC Technician.",
+        "If both electrical work and another trade (e.g., plumbing pipe repair or AC gas refill) are explicitly requested together, flag as multi-service for human review."
+      ],
+      "esco_alignment": {
+        "occupations": ["electrician", "building electrician", "domestic electrician", "event electrician", "household appliances repair technician", "cable jointer"],
+        "skill_groups": ["S8.8", "S8.8.1", "S8.8.2", "S6.5.3", "S2.8.1"]
+      }
+    },
+    {
+      "category_name": "Plumber",
+      "description": "Water supply pipelines, bathroom and kitchen taps, sinks, toilets, flush tanks, drainage and sewer lines, water pumps/pipes, overhead tanks, and seepage/leakage repair.",
+      "included_services": [
+        "Leaking taps, faucets, angle valves, showerheads, health faucets, and mixer installation or replacement",
+        "Concealed or exposed water pipe leakage, burst pipes, PVC/CPVC/GI pipe joints, and damp wall pipe checks",
+        "Blocked kitchen sinks, bathroom floor traps, washbasins, and clogged toilet/drainage lines",
+        "Western/Indian commode installation, flush tank repair, jet spray, and cistern valve replacement",
+        "Overhead water tank plumbing, float valve repair, water motor pipe joints, and geyser water inlet/outlet piping",
+        "Washing machine and RO water purifier inlet/outlet tap plumbing"
+      ],
+      "excluded_services": [
+        "Deep scrubbing, stain/scale removal, or sanitizing clean bathrooms/toilets (Cleaning)",
+        "Water tank chemical washing/scrubbing with no pipe/valve repair (Cleaning)",
+        "AC indoor unit condensate pipe water dripping inside room (AC Technician)",
+        "Geyser wiring or power switch tripping (Electrician)"
+      ],
+      "common_keywords": [
+        "pipe", "leak", "leaking", "leakage", "tap", "faucet", "sink", "drain",
+        "drainage", "blocked", "clogged", "toilet", "flush", "commode", "washbasin",
+        "shower", "water tank", "valve", "seepage", "dripping", "overflow", "motor pipe"
+      ],
+      "example_customer_requests": [
+        "Water is dripping continuously under my kitchen sink even when the tap is shut.",
+        "Bathroom floor drain is completely clogged and water is backing up.",
+        "Need to replace an old leaking flush tank valve and fit a new health faucet.",
+        "Overhead tank is overflowing because the float ball valve broke."
+      ],
+      "ambiguous_cases": [
+        "Water is dripping down the bedroom wall near the AC (could be AC drain pipe [AC Technician] vs concealed plumbing pipe [Plumber]).",
+        "Bathroom is overflowing and smells bad and needs a wash (could be drain unclogging [Plumber] vs cleaning/sanitizing [Cleaning], or multi-service).",
+        "Water heater pipe and switch both seem faulty (multi-service: Plumber + Electrician)."
+      ],
+      "boundary_rules": [
+        "Any water supply, tap, flush, valve, sump pipe, or drainage blockage issue belongs to Plumber.",
+        "Water dripping specifically from an AC indoor unit or AC copper/drain line belongs to AC Technician.",
+        "Requests strictly asking to scrub, wash, or sanitize tiles, toilets, or water tanks without pipe/valve repair belong to Cleaning."
+      ],
+      "esco_alignment": {
+        "occupations": ["plumber", "bathroom fitter", "drain technician", "pipeline maintenance worker", "septic tank servicer", "water network operative"],
+        "skill_groups": ["S7.2.2"]
+      }
+    },
+    {
+      "category_name": "Carpenter",
+      "description": "Woodwork, structural furniture repair, door and window fitting/locks/hinges, modular cupboard/cabinet installation, and flat-pack or custom furniture assembly.",
+      "included_services": [
+        "Wooden door planing, jammed door fixing, hinge tightening, door stopper, latch, aldrop, and lock installation",
+        "Window wooden frame repair, mosquito mesh wooden frame fitting, and balcony wooden partition work",
+        "Wardrobe, cupboard, modular kitchen cabinet hinges, sliding channels, and drawer runner repair or installation",
+        "Bed frame, dining table, chair, sofa wooden frame/leg, and study desk repair",
+        "Flat-pack/knock-down furniture assembly (wardrobes, beds, bookshelves, office desks)",
+        "Wooden wall shelves, curtain rod brackets on wood/wall, and plywood partitioning"
+      ],
+      "excluded_services": [
+        "Carrying or shifting intact furniture across rooms, floors, or houses without assembly/repair (Helper)",
+        "Painting, varnishing, or French polishing intact furniture/doors strictly for aesthetic finish (Painter)",
+        "Cleaning dust/upholstery on wooden furniture without repair (Cleaning)"
+      ],
+      "common_keywords": [
+        "door", "wood", "wooden", "cupboard", "wardrobe", "hinge", "lock", "latch",
+        "cabinet", "drawer", "bed", "table", "chair", "shelf", "assemble", "plywood",
+        "carpenter", "window frame", "sliding channel", "almirah door", "sofa leg"
+      ],
+      "example_customer_requests": [
+        "My main wooden door is scraping against the floor and won't lock properly.",
+        "Need a carpenter to fix two broken kitchen cabinet hinges and a jammed drawer channel.",
+        "Purchased an unassembled modular wardrobe online and need full assembly.",
+        "One leg of our dining table is loose and wobbling badly."
+      ],
+      "ambiguous_cases": [
+        "Fix my broken cupboard door and repaint it white (multi-service: Carpenter + Painter).",
+        "Dismantle my wooden cot and move it to the second floor (multi-service: Carpenter + Helper).",
+        "Almirah/cupboard lock or handle issue vs shifting the almirah to another room (check if repair/joinery vs physical moving)."
+      ],
+      "boundary_rules": [
+        "Any task involving cutting, joining, drilling, assembling, or repairing wood, hinges, locks, drawers, or furniture structure belongs to Carpenter.",
+        "Moving or lifting intact furniture without dismantling/repair belongs to Helper.",
+        "Surface coating, painting, or polishing intact woodwork belongs to Painter."
+      ],
+      "esco_alignment": {
+        "occupations": ["carpenter", "door installer", "kitchen unit installer", "staircase installer", "window installer", "cabinet maker", "furniture finisher", "furniture restorer"],
+        "skill_groups": ["S7.1.2", "S7.1.7", "S6.7.0", "S6.7.4"]
+      }
+    },
+    {
+      "category_name": "Cleaning",
+      "description": "Residential and commercial cleaning, deep cleaning, sanitization, stain/grease removal, and surface washing for rooms, kitchens, bathrooms, sofas, carpets, and windows.",
+      "included_services": [
+        "Full home deep cleaning, move-in/move-out cleaning, and post-renovation dust cleanup",
+        "Bathroom and toilet scrubbing, hard-water scale removal, tile grout cleaning, and sanitization",
+        "Kitchen deep cleaning including chimney exterior/grease, stove counter, sink scrubbing, and cabinets",
+        "Sofa, mattress, carpet, curtain, and upholstery vacuum/shampoo cleaning",
+        "Floor scrubbing, balcony washing, glass window cleaning, and overhead water tank hygienic washing"
+      ],
+      "excluded_services": [
+        "Unclogging blocked drains, repairing leaking taps, or fixing toilet flush mechanisms (Plumber)",
+        "Lifting and removing heavy furniture, junk hauling, or truck unloading (Helper)",
+        "Scraping old paint and repainting stained walls (Painter)",
+        "AC chemical jet-wash coil servicing and gas top-up (AC Technician)"
+      ],
+      "common_keywords": [
+        "clean", "cleaning", "deep clean", "wash", "scrub", "mop", "sanitize",
+        "stain", "grease", "dust", "bathroom cleaning", "kitchen cleaning", "sofa cleaning",
+        "carpet", "tiles", "cobweb", "floor", "move-in", "housekeeping"
+      ],
+      "example_customer_requests": [
+        "Looking for full 2BHK deep cleaning before we shift in this Saturday.",
+        "Kitchen tiles and exhaust hood area are covered in heavy cooking grease and need scrubbing.",
+        "Need bathroom descaling and toilet sanitization for two washrooms.",
+        "Can someone come vacuum and shampoo our three-seater fabric sofa?"
+      ],
+      "ambiguous_cases": [
+        "Clean out the storeroom by carrying old trunks downstairs and mopping the floor (multi-service: Helper + Cleaning).",
+        "Bathroom has hard-water stains and the washbasin tap is dripping (multi-service: Cleaning + Plumber).",
+        "Need someone to clean the split AC filter and outdoor unit properly (AC servicing -> AC Technician, unless just dusting outer plastic cover)."
+      ],
+      "boundary_rules": [
+        "Requests focused on washing, scrubbing, vacuuming, dusting, degreasing, or sanitizing spaces and furnishings belong to Cleaning.",
+        "AC internal coil/filter servicing belongs to AC Technician.",
+        "Drain unblocking or plumbing repairs belong to Plumber."
+      ],
+      "esco_alignment": {
+        "occupations": ["domestic cleaner", "building cleaner", "furniture cleaner", "room attendant", "toilet attendant", "housekeeping supervisor"],
+        "skill_groups": ["S6.11", "S6.11.0", "S6.11.1", "S6.11.2", "S6.11.3"]
+      }
+    },
+    {
+      "category_name": "Helper",
+      "description": "General physical labour, heavy lifting, intra-building or local furniture/appliance shifting, truck loading and unloading, event setup/teardown, and non-specialized manual assistance.",
+      "included_services": [
+        "Shifting sofas, beds, wardrobes, refrigerators, washing machines, and heavy boxes within or between flats",
+        "Loading and unloading moving trucks, tempos, cartons, and household/office goods",
+        "Event arrangements: arranging chairs, tables, tents, stage props, and post-event packing",
+        "Warehouse/shop stock stacking, packing cartons, and carrying construction/garden bags",
+        "General temporary physical assistance (e.g., two helpers needed for 3 hours to rearrange rooms)"
+      ],
+      "excluded_services": [
+        "Assembling flat-pack furniture or repairing wooden hinges/locks (Carpenter)",
+        "Deep scrubbing, mopping, or sanitizing rooms/bathrooms (Cleaning)",
+        "Installing electrical switches or wiring event lights (Electrician)",
+        "Connecting plumbing inlet/outlet pipes for shifted washing machines (Plumber)"
+      ],
+      "common_keywords": [
+        "shift", "shifting", "move", "moving", "lift", "carry", "load", "unload",
+        "truck", "tempo", "helper", "labour", "labourer", "manpower", "boxes",
+        "event", "setup", "arrange", "sofa", "heavy", "packing", "two people"
+      ],
+      "example_customer_requests": [
+        "Need two strong helpers to move my heavy wooden almirah and sofa to the third floor.",
+        "Looking for three labourers tomorrow morning to unload household cartons from a truck.",
+        "Can I book two people for arranging 80 chairs and tables for a house function?",
+        "Need physical assistance to rearrange furniture across two rooms and pack storage boxes."
+      ],
+      "ambiguous_cases": [
+        "Need someone at home for miscellaneous work today (too vague -> flag ambiguous).",
+        "Need two people to dismantle our bed, shift it to the next block, and reassemble it (multi-service: Carpenter + Helper).",
+        "Need helpers to clear junk boxes and deep clean the terrace (multi-service: Helper + Cleaning)."
+      ],
+      "boundary_rules": [
+        "Requests centered on physical lifting, carrying, loading/unloading, shifting intact items, or event seating setup belong to Helper.",
+        "If specialized trade work (carpentry assembly, electrical setup, deep cleaning) is explicitly requested alongside moving, flag as multi-service."
+      ],
+      "esco_alignment": {
+        "occupations": ["mover", "materials handler", "warehouse worker", "handyperson", "building construction worker"],
+        "skill_groups": ["S6.2", "S6.2.0", "S6.2.1", "S6.2.2", "S6.2.3", "S6.2.4"]
+      }
+    },
+    {
+      "category_name": "Painter",
+      "description": "Interior and exterior wall/ceiling painting, repainting, primer and wall putty application, waterproofing paint coats, textured finishes, and protective wood/metal surface painting.",
+      "included_services": [
+        "Interior bedroom, living room, kitchen, and ceiling painting or full-flat repainting",
+        "Exterior building wall weatherproof painting and balcony railing enamel painting",
+        "Wall putty, primer coat, sanding, hairline crack filling before paint, and damp-seal base coats",
+        "Touch-up painting for scuffed/peeling walls, rental handover repainting, and accent/texture walls",
+        "Painting/varnishing/polishing intact wooden doors, window grills, or metal gates"
+      ],
+      "excluded_services": [
+        "Repairing broken doors, jammed locks, or damaged wood structures (Carpenter)",
+        "Fixing concealed pipe leaks causing wall dampness (Plumber — plumbing repair comes first)",
+        "Washing/scrubbing dirty wall tiles or floors without painting (Cleaning)"
+      ],
+      "common_keywords": [
+        "paint", "painting", "repaint", "wall", "ceiling", "primer", "putty",
+        "coat", "emulsion", "distemper", "whitewash", "colour", "color", "peeling",
+        "exterior", "interior", "enamel", "varnish", "polish", "grill", "brush", "roller"
+      ],
+      "example_customer_requests": [
+        "Want to repaint two bedrooms and the living room ceiling before moving out.",
+        "Paint is flaking off the hall wall and needs scraping, wall putty, primer, and two fresh coats.",
+        "Need a painter for exterior balcony walls and black enamel paint on the iron grill.",
+        "Looking for quick touch-up painting on scuff marks in a rented 1BHK apartment."
+      ],
+      "ambiguous_cases": [
+        "Bedroom wall is damp and paint is bubbling (needs Plumber if active pipe leak vs Painter if surface repainting -> flag ambiguous if cause unclear).",
+        "Repair the cracked wooden door and apply fresh varnish (multi-service: Carpenter + Painter)."
+      ],
+      "boundary_rules": [
+        "Surface preparation for painting (scraping flaking paint, putty, primer) and applying paint, enamel, or polish coats belong to Painter.",
+        "Fixing active water pipe seepage belongs to Plumber; structural wood repair belongs to Carpenter."
+      ],
+      "esco_alignment": {
+        "occupations": ["construction painter", "paperhanger", "lacquer spray gun operator", "surface treatment operator"],
+        "skill_groups": ["S7.3", "S7.3.0", "S7.3.1", "S7.3.2", "S7.3.3", "S7.3.4"]
+      }
+    },
+    {
+      "category_name": "AC Technician",
+      "description": "Installation, uninstallation, servicing, cooling diagnostics, refrigerant gas refilling, leak repair, and mechanical/electrical unit repair for split, window, and commercial AC systems.",
+      "included_services": [
+        "Split AC and window AC installation, uninstallation, relocation mounting, and outdoor bracket fitting",
+        "AC general servicing, indoor/outdoor coil jet-cleaning, filter cleaning, and blower servicing",
+        "Refrigerant gas refilling (R32, R410A, R22), copper pipe flare leak detection, and pressure testing",
+        "AC not cooling, warm air blowing, compressor/capacitor/PCB fault, thermostat/sensor error codes",
+        "AC indoor unit water dripping/drain line unclogging and unusual compressor vibration/noise"
+      ],
+      "excluded_services": [
+        "Installing a 16A wall power socket, MCB, or house wiring leading up to the AC point (Electrician)",
+        "Ceiling fans, exhaust fans, or room air coolers without compressor/refrigeration loops (Electrician)",
+        "Bathroom/kitchen water pipe leaks (Plumber)",
+        "Carrying a packed AC box upstairs without installing it (Helper)"
+      ],
+      "common_keywords": [
+        "ac", "air conditioner", "air conditioning", "split ac", "window ac", "cooling",
+        "gas", "gas filling", "refrigerant", "compressor", "servicing", "jet wash",
+        "condenser", "coil", "copper pipe", "ac installation", "ac uninstallation", "dripping", "pcb"
+      ],
+      "example_customer_requests": [
+        "My split AC has been running for an hour but the room is not cooling at all.",
+        "Need routine AC jet servicing and gas pressure check for two units before summer.",
+        "Water is leaking continuously from the indoor AC unit onto the wall.",
+        "Looking for an AC technician to uninstall a 1.5 ton split AC and reinstall it in my new flat."
+      ],
+      "ambiguous_cases": [
+        "AC trips the bedroom MCB within two minutes of turning on (ambiguous: AC compressor/PCB fault [AC Technician] vs weak wall MCB/wiring [Electrician]).",
+        "Install a new split AC and also run a separate power line from the main meter board (multi-service: AC Technician + Electrician).",
+        "Need cooling help in the hall — fan or AC check? (if unspecified appliance, flag ambiguous)."
+      ],
+      "boundary_rules": [
+        "All split/window/cassette AC installation, uninstallation, coil servicing, refrigerant gas refilling, AC PCB/compressor faults, and AC indoor drain drips belong to AC Technician.",
+        "Dedicated house wiring, 16A wall sockets, or main distribution board MCB upgrades belong to Electrician."
+      ],
+      "esco_alignment": {
+        "occupations": ["heating and ventilation service installer", "refrigeration air condition and heat pump technician", "heating, ventilation, air conditioning and refrigeration engineering technician", "heating, ventilation, air conditioning engineer"],
+        "skill_groups": ["S7.2.1", "S7.2.3"]
+      }
+    }
+  ],
+  "cross_category_overlap_matrix": [
+    {
+      "pair": ["Electrician", "AC Technician"],
+      "overlap_area": "Power tripping, AC wall socket/MCB, fan/blower motors",
+      "resolution_rule": "House wiring, wall sockets, ceiling/exhaust fans -> Electrician; AC unit mounting, cooling, refrigerant gas, AC PCB/compressor/condensate drain -> AC Technician; unclear MCB trip -> Pending Review."
+    },
+    {
+      "pair": ["Plumber", "AC Technician"],
+      "overlap_area": "Water dripping / drain pipes",
+      "resolution_rule": "Bathroom/kitchen/wall water pipes and sinks -> Plumber; AC indoor unit/condensate line drip -> AC Technician."
+    },
+    {
+      "pair": ["Plumber", "Cleaning"],
+      "overlap_area": "Bathrooms, toilets, kitchens, overhead water tanks",
+      "resolution_rule": "Leaks, blockages, taps, valves, flush mechanics -> Plumber; scrubbing, descaling, grease removal, sanitization -> Cleaning."
+    },
+    {
+      "pair": ["Carpenter", "Painter"],
+      "overlap_area": "Wooden doors, windows, cupboards, furniture",
+      "resolution_rule": "Structural repair, hinges, locks, assembly -> Carpenter; paint, putty, primer, polish/varnish coating -> Painter."
+    },
+    {
+      "pair": ["Carpenter", "Helper"],
+      "overlap_area": "Furniture handling and relocation",
+      "resolution_rule": "Assembly, dismantling, structural wood repair -> Carpenter; lifting, carrying, shifting intact furniture, truck loading -> Helper."
+    },
+    {
+      "pair": ["Cleaning", "Helper"],
+      "overlap_area": "Decluttering, move-in/out preparation, post-event tidy-up",
+      "resolution_rule": "Washing, mopping, vacuuming, sanitization -> Cleaning; heavy lifting, hauling boxes, event chair/table arrangement -> Helper."
+    }
+  ]
+}
+

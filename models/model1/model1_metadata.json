@@ -1,0 +1,455 @@
+{
+  "model_name": "Model 1: TF-IDF + Logistic Regression - Service Request Classification",
+  "version": "1.0.0",
+  "trained_at_utc": "2026-11-30T14:18:24.454653+00:00",
+  "random_seed": 42,
+  "categories": [
+    "Electrician",
+    "Plumber",
+    "Carpenter",
+    "Cleaning",
+    "Helper",
+    "Painter",
+    "AC Technician"
+  ],
+  "best_hyperparameters": {
+    "C": 1.0
+  },
+  "tuning_history": [
+    {
+      "C": 0.25,
+      "val_accuracy": 0.9952,
+      "val_macro_f1": 0.9951
+    },
+    {
+      "C": 0.5,
+      "val_accuracy": 0.994,
+      "val_macro_f1": 0.9939
+    },
+    {
+      "C": 1.0,
+      "val_accuracy": 0.9964,
+      "val_macro_f1": 0.9962
+    },
+    {
+      "C": 2.0,
+      "val_accuracy": 0.9964,
+      "val_macro_f1": 0.9962
+    },
+    {
+      "C": 4.0,
+      "val_accuracy": 0.9964,
+      "val_macro_f1": 0.9962
+    },
+    {
+      "C": 8.0,
+      "val_accuracy": 0.9964,
+      "val_macro_f1": 0.9962
+    }
+  ],
+  "splits": {
+    "train": {
+      "count": 3868,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "weighted_f1": 1.0,
+      "classification_report": {
+        "Electrician": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 542.0
+        },
+        "Plumber": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 586.0
+        },
+        "Carpenter": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 592.0
+        },
+        "Cleaning": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 442.0
+        },
+        "Helper": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 469.0
+        },
+        "Painter": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 837.0
+        },
+        "AC Technician": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 400.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3868.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3868.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          542,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          586,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          592,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          442,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          469,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          837,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          400
+        ]
+      ]
+    },
+    "validation": {
+      "count": 831,
+      "accuracy": 0.9964,
+      "macro_f1": 0.9962,
+      "weighted_f1": 0.9964,
+      "classification_report": {
+        "Electrician": {
+          "precision": 0.9914529914529915,
+          "recall": 1.0,
+          "f1-score": 0.9957081545064378,
+          "support": 116.0
+        },
+        "Plumber": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 126.0
+        },
+        "Carpenter": {
+          "precision": 1.0,
+          "recall": 0.9921259842519685,
+          "f1-score": 0.9960474308300395,
+          "support": 127.0
+        },
+        "Cleaning": {
+          "precision": 0.9791666666666666,
+          "recall": 0.9894736842105263,
+          "f1-score": 0.9842931937172775,
+          "support": 95.0
+        },
+        "Helper": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 101.0
+        },
+        "Painter": {
+          "precision": 1.0,
+          "recall": 0.9944444444444445,
+          "f1-score": 0.9972144846796658,
+          "support": 180.0
+        },
+        "AC Technician": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 86.0
+        },
+        "accuracy": 0.9963898916967509,
+        "macro avg": {
+          "precision": 0.9958028083028082,
+          "recall": 0.9965777304152771,
+          "f1-score": 0.9961804662476316,
+          "support": 831.0
+        },
+        "weighted avg": {
+          "precision": 0.9964252471021424,
+          "recall": 0.9963898916967509,
+          "f1-score": 0.9963978703774284,
+          "support": 831.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          116,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          126,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          126,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          94,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          101,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          179,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          86
+        ]
+      ]
+    },
+    "test": {
+      "count": 831,
+      "accuracy": 0.9988,
+      "macro_f1": 0.9987,
+      "weighted_f1": 0.9988,
+      "classification_report": {
+        "Electrician": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 116.0
+        },
+        "Plumber": {
+          "precision": 1.0,
+          "recall": 0.9920634920634921,
+          "f1-score": 0.9960159362549801,
+          "support": 126.0
+        },
+        "Carpenter": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 127.0
+        },
+        "Cleaning": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 95.0
+        },
+        "Helper": {
+          "precision": 0.9901960784313726,
+          "recall": 1.0,
+          "f1-score": 0.9950738916256158,
+          "support": 101.0
+        },
+        "Painter": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 180.0
+        },
+        "AC Technician": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 86.0
+        },
+        "accuracy": 0.9987966305655837,
+        "macro avg": {
+          "precision": 0.9985994397759104,
+          "recall": 0.9988662131519275,
+          "f1-score": 0.9987271182686566,
+          "support": 831.0
+        },
+        "weighted avg": {
+          "precision": 0.9988084283051367,
+          "recall": 0.9987966305655837,
+          "f1-score": 0.99879719737944,
+          "support": 831.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          116,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          125,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          127,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          95,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          101,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          180,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          86
+        ]
+      ]
+    }
+  },
+  "test_by_language": {
+    "English": {
+      "count": 760,
+      "accuracy": 0.9987,
+      "macro_f1": 0.9987,
+      "weighted_f1": 0.9987
+    },
+    "Tanglish": {
+      "count": 71,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "weighted_f1": 1.0
+    }
+  },
+  "artifacts": {
+    "model_joblib": "models\\model1\\model1_tfidf_logreg.joblib",
+    "confusion_matrix_png": "models\\model1\\model1_confusion_matrix.png",
+    "classification_report_txt": "models\\model1\\model1_classification_report.txt"
+  }
+}

@@ -1,0 +1,832 @@
+request_id,request_text,category,language,complexity,intent_type,generation_source,labeling_source,validation_status,ambiguity_flag,duplicate_flag
+SR-006790,"Metal spiral staircase leading to our rooftop needs full rust sanding, primer, and matte black enamel finish.",Painter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002574,"Need complete cleaning of bedroom wardrobes from outside, study bookshelf dusting, and thorough floor mopping in 1BHK.",Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002358,"Our kitchen modular tall unit drawer makes a grinding noise; we washed the trays, so it's definitely the metal telescopic channel needing replacement.",Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002191,"Living room wooden partition screen hinge odanjiduchu, nikkama saayudhu.",Carpenter,Tanglish,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007226,Please send someone to check ceiling flaking and give estimate for two-coat whitewash.,Painter,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007518,"Hallway corners got chipped when moving our almirah, so we need putty patching and matching touch-up paint.",Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002041,"Main door kadhavu lock aagala, konjam seekram carpenter anupunga please.",Carpenter,Tanglish,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005597,"Need three helpers for 5 hours of physical manpower to help clear old construction bags, scrap wood stacks, and leftover bricks from our backyard.",Helper,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007987,Requesting urgent drain clearing for a completely clogged toilet line before evening.,Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000784,please send one ac technician to dismantle old window ac,AC Technician,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001240,Is it possible to fix a cracked wooden sofa base frame without tearing open the entire bottom fabric?,Carpenter,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-005554,"Need two helpers for 2 hours tomorrow to shift heavy gym mats, kettlebell racks, and reception desks inside our fitness studio.",Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006329,Please send a painter tomorrow morning to repaint our kitchen ceiling above the stove area.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000192,A sharp buzzing and vibrating sound comes from the outdoor AC unit mounted outside our kitchen.,AC Technician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006327,Small patch of paint popped off along the hallway skirting board; need someone to fix and blend the beige paint.,Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008548,kitchen sink la thanni block aayiduchu konjam seekram plumber anupunga,Plumber,Tanglish,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001459,Want a carpenter to install Velcro wooden mosquito mesh frames on two kitchen windows and fit a small magnetic catch.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004198,Need installation of a bathroom ceiling-mounted heat-lamp/exhaust combo unit—wiring and 16A switch setup only.,Electrician,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-006509,We want two fresh coats of ivory washable emulsion in the kitchen and adjoining breakfast nook.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005424,Need two helpers to carry a heavy wooden crate of marble tabletops from the parking bay up two floors without a lift.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004456,Urgent: bakery mixer grinder industrial socket sparked loudly and tripped the whole shop's main switch.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002388,"Our modular kitchen cutlery drawer rails are sticky from oil vapor; even after degreaser wipe, the ball bearings are ruined and need replacement.",Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002256,Looking for a carpenter to fix chipped edge-banding laminate along our dining table rim and tighten the wobbling leg bolts.,Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000054,"Split AC blowing warm air since morning, please send someone ASAP.",AC Technician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000713,hello my office ac stopped working in the cabin and its super stuffy in here can you send a technician,AC Technician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002314,Our main door wooden frame got chipped when movers carried a fridge through; need wood filler putty and a new brass strike plate fitted.,Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003611,Our party organizers already packed up tables and banners—now we need two cleaners strictly for sweeping food crumbs and mopping the hall.,Cleaning,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-003194,window mesh and sill full of black city dust pls wash,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002826,Need heavy grease scrubbing on our kitchen chimney hood exterior and stainless steel backsplash sheet.,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001674,Looking to replace damaged veneer and fix a cracked wooden pedestal on an antique round parlor table.,Carpenter,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002551,Kindly depute two experienced cleaners to sanitize all three bathrooms and wash the open courtyard tiles.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004605,when we plug iron box in guest room full room light blinking,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008372,need plumbing help,Plumber,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002630,"Need someone to clean the marble floor in our hall, dust the wall panels, and sanitize the attached washroom.",Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008512,floor drain blocked,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008361,wshbasin pipe leking water on slippers evrytime we open tap,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001740,Need a carpenter to fix three stuck file drawer locks and tighten two executive desk legs in our branch office.,Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007327,Terrace parapet waterproof paint,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007615,"Looking solely for surface stain, primer, and clear PU varnish coating on six intact flush doors in our flat.",Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004580,sir main fuse carrier melted total house no current pls send technician immediately,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002015,hi need carpenter urgently our kids bed side railing wooden pin broke off last night,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008452,fit new ro outlet tap under sink,Plumber,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-002662,Kitchen cabinets above the stove feel super tacky from years of tadka smoke; need oil-cut chemical wiping.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005800,URGENT NEED 3 LABOURS TRUCK UNLOADING AT MEDICAL STORE,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-005883,need 2 labours fast tempo arrived with 40 stock cartons,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-000951,anna hall ac 2 ton unit ku summer service + gas top up check pannunga,AC Technician,Tanglish,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002802,Need urgent sofa cleaning before guests check in—dog jumped with muddy paws on the microfiber couch.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006834,Outside wall of our restaurant kitchen alley needs heavy-duty exterior emulsion paint.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006395,Our ceiling paint above the fan has old faded grey rings and needs two crisp fresh coats of white ceiling paint.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008914,"Geyser heating coil works properly, but the cold-inlet brass valve keeps dripping continuously onto the toilet lid.",Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000241,Do I need a full R32 refill or just a top-up if cooling dropped slightly over two years?,AC Technician,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002917,Looking for someone to clean sticky wax and soot stains from the prayer hall floor after a big family function.,Cleaning,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007942,Unclog kitchen sink drain.,Plumber,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004291,Our apartment borewell motor starter box keeps tripping the overload relay within thirty seconds of pressing the green button.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006588,Need wall primer coating across newly partitioned drywall sheets in our home studio prior to topcoat.,Painter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007084,Paint peeling in bedroom,Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007380,Nail holes ellam putty vachu mooditu room full ah tractor emulsion white adikanum.,Painter,Tanglish,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001461,"Could you depute a carpenter to install two brass tower bolts, a safety chain, and a wooden doorstop on our new back door?",Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-002759,Need exterior window pane washing and UPVC channel vacuuming for five bedroom windows.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000753,outdoor ac unit fan not roating,AC Technician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006881,"Old flaky enamel on our balcony sliding metal grille needs sandpaper scraping, primer, and matte grey enamel.",Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000377,Install a new Daikin 1 ton split AC; wall hole needs to be core-drilled neatly without breaking tiles.,AC Technician,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-006929,Looking for someone to apply clear protective exterior varnish on our intact teakwood porch deck rail.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001007,Need technician to inspect why frost is building up on the outdoor brass valves of our Daikin AC.,AC Technician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002004,so basically the hinge screws came straight out of the kitchen cabinet wood and the door is hanging down,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006240,Need two helpers to carry two heavy unplugged stabilizer boxes and a large stage speaker crate from the van onto the auditorium floor.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004501,Could you send an electrician to install four smart occupancy-sensor lights inside our office washrooms?,Electrician,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-000811,split ac mounting with extra pip,AC Technician,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-002661,Sofa vacuuming and shampooing.,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006465,Move-out whitewash paint required for a single rented bedroom in a shared 3BHK flat.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000560,Please check our studio's ductable AC unit; air pressure from ceiling grilles dropped by half.,AC Technician,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002011,door hinge screeches too loudly need oil and tightening,Carpenter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006318,The paint behind our living room sofa is badly scuffed and chipped; looking for colour-matched touch-up work.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008265,"In the garden utility shed, the PVC water line connecting to the pressure washer tap is leaking at the elbow.",Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003269,sofa la poonai mudi neraya irukku deep vacuum panlama?,Cleaning,Tanglish,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006842,Need fresh paint on newly built exterior compound pillars and front gate wall piers.,Painter,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-005627,"Can someone send two temporary helpers for 4 hours to help our office team shift 16 desks, storage cabinets, and whiteboard partitions?",Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-001698,Our startup office needs a carpenter for one full day to assemble eight flat-pack workstations and mount three whiteboards.,Carpenter,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007941,Commode is completely choked and overflowing—send someone urgently!,Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000391,Jet-wash servicing + R32 gas check for two bedroom ACs.,AC Technician,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008871,Can a plumber fix a leaking kitchen sink drain trap that is soaking the wooden cabinet shelf?,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008909,Please arrange a plumber to check the concealed hot and cold lines behind our damp hallway wall before plastering starts.,Plumber,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-008901,Our terrace overhead tank just needs a new non-return valve and float switch fitted; we'll schedule tank cleaning separately.,Plumber,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-000843,outdoor condenser coil la full ah dust adichirukku water jet wash pannanum,AC Technician,Tanglish,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007363,"Wooden window frame paint peel aagudhu, sand paper potu brown enamel paint adichudunga.",Painter,Tanglish,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004388,PG hostel room ceiling fan regulator sparked and smoked—need urgent switchboard repair before tenants return.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000480,How many technicians will you send for annual servicing of 14 split ACs in our school computer lab and staff rooms?,AC Technician,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002610,Could someone come wipe down dusty wooden venetian blinds and clean cobwebs in our master bedroom?,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008518,Need plumber to clear choked kitchen drain line going down to ground floor chamber.,Plumber,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001622,Want a carpenter to install wooden pelmet brackets above our dining room sliding door for hanging heavy drapes.,Carpenter,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-002485,Need urgent washroom cleaning because relatives just called saying they are dropping by tonight.,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008225,Blocked sewer pipe outside garage,Plumber,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007897,"Can someone come fix a noisy, dripping cistern valve in our master bathroom this evening?",Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000484,Need installation of four brand-new 1.5 ton inverter split ACs in our newly leased startup floor.,AC Technician,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-003099,kindly tell rate for 2 bathroom deep cleaning and 1 kitchen tile scrub,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-003929,Bathroom light switch gives a spark inside the rocker every time we click it on.,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008527,Simply water is leaking from bottom of toilet tank onto bathroom tiles after every flush.,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006912,Exterior paint on our balcony railing base wall is chalking and flaking; need scraping and anti-algal exterior coat.,Painter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008114,We bought a vanity cabinet with an integrated ceramic basin and need the plumber to hook up the taps and drain.,Plumber,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-008088,Need someone right away—commode drain is completely clogged and spilling onto the floor.,Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007022,Can painter finish ceiling and four walls of one bedroom within 8 hours?,Painter,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-005236,Our building has no elevator and I urgently need two helpers to carry a top-load washing machine up to the third floor.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007257,"Want textur wall finish in hall, pls share quote.",Painter,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004267,Want to add a dedicated 16A socket and switch inside the under-sink kitchen cabinet for an instant water heater.,Electrician,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-008170,Kindly depute a plumber to clear the blocked sewer inspection chamber behind our ground-floor shop.,Plumber,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004834,Pooja mandir kulla hidden LED strip light wiring pannanum switch pakkathulaye podanum,Electrician,Tanglish,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004865,Guest room switchboard la fan regulator um 2 socket um work aagala,Electrician,Tanglish,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005090,Can someone help move a heavy Godrej steel almirah from the master bedroom to the guest room across the hall?,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-008739,Kitchen sink strainer basket broke loose and food bits keep going directly down and choking the trap.,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005367,Need two people to carry a heavy boxed washing machine and a boxed dining table delivery up two flights of narrow stairs.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004678,plz send elctrician for changeover swich repair generator line not shifting,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003204,"Please send someone fast to wipe spilled oil and clean kitchen floor, maid is on leave",Cleaning,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007220,Foyer putty and sanding,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001504,Need someone to replace old rusty drawer tracks with ball-bearing full-extension channels on four bedroom wardrobe drawers.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-002905,"Office workstations, monitor stands, glass conference wall, and lobby tiles need deep weekend cleaning.",Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000398,Please send someone for split AC foam jet servicing and outdoor condenser wash before noon.,AC Technician,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007319,Please tell cost per sq ft for two coats of exterior Apex emulsion on boundary wall.,Painter,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006274,Looking for two boys to load 20 bags of dry renovation mortar rubble and scrap wooden planks from our balcony down into a tempo.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007986,Fit new western commode,Plumber,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007486,Master bedroom ceiling and walls rendu coat silk emulsion adika weekend slots iruka?,Painter,Tanglish,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001058,"Split AC drain outlet hose got pinched behind the wardrobe, causing dirty water to drip from the indoor unit.",AC Technician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006426,Just the living room walls need repainting because our pet dog scratched up the lower half near the balcony door.,Painter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003469,PG single room vacuum and attached bathroom wash nalaiku kaalaila venum,Cleaning,Tanglish,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004219,Need installation of two wall-mounted oscillating fans in the kids play area with concealed cord routing up to the ceiling outlet.,Electrician,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001815,"Need annual servicing of all hostel almirah locks, wooden bed joints, and study desk hinges across twelve PG rooms.",Carpenter,English,Complex,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005302,Can I book one helper to unpack 12 moving cartons in the kitchen and stack the empty flattened boxes in the balcony?,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-001465,Looking for installation of soft-close cabinet hinges on eight existing modular kitchen shutters so they stop banging.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-003369,dining chair fabric 6 chairs um curry and tea stain irukku shampoo clean pannunga,Cleaning,Tanglish,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002837,"Need thorough scrubbing of kitchen stove burner stand area, tiled backsplash, and steel utility sink.",Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005828,Kindly send two boys for 2 hours to arrange 50 chairs in our hall,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007441,Kids bedroom la two-tone pastel yellow and mint stripes paint adikka painter venum.,Painter,Tanglish,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001692,Can a carpenter dismantle our damaged wooden office reception counter so we can inspect the rotten baseboard before replacing it?,Carpenter,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-005054,Can an electrician install a surge-protected 16A wall outlet for our AC stabilizer before the cooling technician comes next Friday?,Electrician,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-008789,Floor trap in our guest bathroom is choked with hair and backing up; only drain unclogging needed.,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001153,"The outdoor condenser fan on our guest room AC spins in spurts and stops, overheating the unit.",AC Technician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003927,Need repair for two outdoor boundary wall lamps whose wiring got chewed by squirrels near the parapet.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007000,Iron gate black enamel,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000069,We have water pooling inside the window AC chassis and spilling into our living room.,AC Technician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006843,Our grocery store's lower interior walls got scuffed by delivery crates and need a durable satin repaint.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001451,Requesting carpenter service to fit a pull-out wicker basket wooden frame and sliding runners inside our modular pantry unit.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004115,Need a 20A MCB box mounted neatly on the wall near the kitchen counter for our upcoming built-in oven.,Electrician,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-005215,Need one helper for 1 hour to help me move a treadmill and a heavy spin bike from the hallway into the bedroom.,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-005039,Our study room ceiling fan makes a loud electrical hum and trips its local switchboard fuse—AC in the same room isn't connected to it.,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007010,Looking for painter to inspect wall cracks and give rough estimate.,Painter,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-005274,Can one helper come for 30 minutes to help me shift a top-loading washing machine across the utility terrace?,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006810,Intact solid-wood main door has faded surface varnish on the outer side; looking for sanding and exterior PU polish coats.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001356,The wooden bathroom door lock won't turn smoothly from inside; sometimes it gets stuck for five minutes before releasing.,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001488,We bought modular kitchen corner magic-corner fittings and need a carpenter to install the frame and hinge the shutter.,Carpenter,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-005131,Need physical assistance to move a heavy stone grinding wet-grinder table and two rice drums inside the kitchen.,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007399,"Hall sofa pinnaadi sevuru full ah black rub marks iruku, rendu coat satin emulsion podanum.",Painter,Tanglish,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005384,Urgent: truck waiting outside our retail showroom with 50 boxes of electronic appliances—need three loaders immediately to unload and stack.,Helper,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006095,Need two boys for packing fragile dinner sets and glassware into boxes using bubble wrap this weekend.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007468,Veranda ceiling whitewash pannitu side pillar ellam warm sandstone exterior colour adikanum.,Painter,Tanglish,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008767,Requesting a plumber to perform a pressure check on concealed bathroom pipes causing damp wall patches before repainting begins.,Plumber,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004292,Can an electrician install a dusk-to-dawn automatic timer switch for our apartment building's stilt parking and driveway lights?,Electrician,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-005246,Looking for manual assistance to carry two heavy galvanized tin trunks and a folding iron cot down from the mezzanine room.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004727,Balcony outdoor light mazhai thanni ulla poyi short aayiduchu,Electrician,Tanglish,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000606,Need annual pre-summer jet wash for five split ACs across our co-working cabins.,AC Technician,English,Complex,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004960,Need an electrician to replace an old noisy 6-inch bathroom exhaust fan with a brand-new silent fan and clean up the switch wiring.,Electrician,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004966,Want to fit a dedicated 16A socket and switchboard inside our pantry specifically for an electric tandoor oven.,Electrician,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004700,main power box sparks when water motor turns on,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008431,washbasin tap dripping,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004183,Can an electrician assess our inverter battery health and explain why the backup switchover causes our router to restart?,Electrician,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007453,Balcony parapet inner and outer walls rendu coats weather shield cream paint adika num.,Painter,Tanglish,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005613,"Looking for two helpers on Sunday to set up our terrace birthday celebration—bringing chairs up, fixing tent shade tarps, and shifting tables.",Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007662,"Ceiling slab dried out cleanly after rooftop grouting last winter; now want scraping, crack-fill putty, and white coat.",Painter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004420,Two ceiling fans in our tailoring boutique run noticeably slower after lunch every day—maybe capacitor or local voltage drop?,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004169,"Want to add a master bed-side switchboard with two 6A sockets, night lamp switch, and fan regulator on the wall.",Electrician,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-000032,The copper pipe connected to the outdoor unit has turned completely white with frost.,AC Technician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007832,I need a plumber to inspect and tighten a dripping brass union near the terrace water supply line.,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005003,Our ceiling fan keeps cutting off randomly while the AC and lights in the exact same room work normally.,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002770,Are sliding window tracks cleaned with a thin vacuum nozzle so mud isn't pushed inside the corner gaps?,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-003122,can u send 1 person for 2 bathroms deep scrub tomorw?,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006886,Brand-new shop metal rolling shutter needs zinc phosphate primer and two coats of silver-grey enamel.,Painter,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-008676,common bathroom flush tank bottom joint la thanni sottu sotta vizhudhu,Plumber,Tanglish,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004491,Apartment stilt parking EV charging 16A socket trips the common MCB whenever a scooter charger plugs in.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006637,Looking for a paperhanger painter to smooth small air bubbles under newly glued wallpaper and finish wall trim paint.,Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007570,Our bedroom entrance door locks and swings smoothly; we only want the chipped white enamel sanded and repainted.,Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003447,"Looking for meticulous cleaning of a vacant 2BHK before key handover—empty kitchen, two toilets, fans, and balconies.",Cleaning,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-000033,"AC is not cooling properly, only slight chill near the vent while the rest of the bedroom remains sweaty.",AC Technician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001208,Can an AC technician replace the jammed outdoor condenser fan motor on our balcony split AC today?,AC Technician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000781,indoor unit drip fast,AC Technician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007972,"Toilet flush is very weak and paper doesn't go down properly, maybe the main toilet trap is half blocked.",Plumber,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002814,Need kitchen tile and chimney hood degreasing plus stainless sink descaling for a 2BHK kitchen.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005108,Heavy concrete planters on the balcony need to be shifted to the terrace corner — probably takes two people because each pot is huge.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006801,Window grill bars in the kitchen and two bedrooms have faded white enamel; looking for neat brush painting without drips.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001985,"kitchen drawer channels broken completely, need full replacement of sliders",Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008426,pvc pipe joint leking on terrace,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005469,Need two helpers tomorrow evening to pack fragile kitchenware and bedroom decor into cartons before we move out next week.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-005791,Need two strong boys for shifting heavy wooden cot across the road,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002052,"Curtain rod brackets rendu bedroom la fix pananum, naalaiku morning slot irukka?",Carpenter,Tanglish,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001859,flatpack wardrobe assembly tomorrow mrng,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-005794,pls send 2 hlpers urgently tempo driver wont wait for unloading,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002579,"We want both our common and master washrooms deeply scrubbed—walls, ceilings, exhaust louvers, shower glass, and commodes.",Cleaning,English,Complex,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005390,Help carry six heavy suitcases and a baby stroller box from the ground floor gate up to the third-floor flat.,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-005214,We bought a big wooden bookshelf from a neighbour down the lane and need two people to carry it over to our ground floor house.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-000392,Our outdoor AC unit bracket bolts came loose in the wall; need fresh anchor bolts and remounting.,AC Technician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004893,Half the false-ceiling LED spotlights in our hall went dead together after a brief power fluctuation this morning.,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005624,Rearrange 8 office tables and move server rack crate to corner.,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-001617,Want to fit a wooden sliding shutter cover over our open kitchen utility rack using plywood and ball-bearing tracks.,Carpenter,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-003084,matress sanitizing and dust mite vaccum for 2 single beds,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005899,Can u arrange 2 boys for 2 hours to clear out event chairs and tables?,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002415,Our packers placed the unassembled wooden dining table and six chairs inside the dining room; we only need a carpenter to bolt everything together.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-006506,"Looking for rental handover repainting of a compact 1BHK: kitchen, hall, bedroom, and balcony passage walls.",Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006904,Need fresh paint on newly plastered exterior side wall facing our neighbour's driveway.,Painter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-002756,Need urgent kitchen degreasing because smoke alarm keeps smelling oily fumes from the sticky hood exterior.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001412,Urgently need a carpenter to replace a snapped front door aldrop rod so we can lock our house properly before travelling.,Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008151,Office men's urinal flushometer valve won't shut off,Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001472,Please send a carpenter to take exact measurements for fitting teakwood mosquito mesh shutters on six apartment windows.,Carpenter,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-008428,sewer line blokd in backyard,Plumber,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001594,Ordered a flat-pack wooden nursery dresser with removable changing topper; need sturdy assembly and anti-tip strapping.,Carpenter,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-006656,"Old distemper walls in our ancestral home need scraping, wall putty skimming, primer, and washable emulsion.",Painter,English,Complex,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007503,"Looking for a painter who can do two coats of Birla putty, primer, and royal emulsion for our newly built first-floor room.",Painter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-008497,kitchen under sink dripping water when dishwashing,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005541,Need two boys tomorrow morning at 6:30 AM to arrange 90 chairs and carry big steel vessels from the tempo to our housewarming kitchen area.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002164,"Puthusa bookshelf and study table vaangi irukken, boxes open panni assemble pananum.",Carpenter,Tanglish,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-006973,Bedroom wall needs puti and primar before final colour coat.,Painter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-003296,"bathroom western toilet seat keela brown scale stain romba irukku, nalla clean pannunga",Cleaning,Tanglish,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001642,Can someone restore our grandmother's wooden swing (oonjal) frame? One side pillar joint loosened and the seat plank creaks.,Carpenter,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000086,Indoor unit throwing out mist and tiny ice flakes instead of smooth cold air.,AC Technician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006899,Do your painters use spray guns for getting a smooth factory-like enamel finish on steel driveway gates?,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000599,Server room split AC outdoor unit making loud metallic knocking noise; please send senior tech today.,AC Technician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007898,We have a wall-mounted shower mixer whose hot-water cartridge is stuck and keeps dripping scalding water.,Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007649,"Even after deep tidying, faded distemper patches remain obvious in the hallway, so we want full wall repainting.",Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000257,Require split AC installation on the 3rd floor outer wall using safety harness and heavy-duty wall bracket.,AC Technician,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004914,The garage tube light choke hums terribly for five minutes before lighting up—want to swap it for an LED batten.,Electrician,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006345,"Several small blisters appeared on the dry dining room wall over last summer, so please scrape and repaint that section.",Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001407,Can someone evaluate whether our warped main door wooden shutter can be straightened with planing or needs replacement?,Carpenter,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007311,Looking for painter to inspect 2BHK walls for damp-guard coating.,Painter,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-003265,"PG room kaali panni vere aal varanga, room dust panni attached toilet wash pannanum",Cleaning,Tanglish,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007164,Guest room touch-up paint,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006930,Compound wall extension built last week needs two coats of exterior cement primer and ochre emulsion.,Painter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-006654,Want matte pastel peach colour with white polka-dot stenciling for our baby girl's nursery wall.,Painter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-008257,We have wet seepage spots appearing on the garage wall right next to the building's main vertical drainage stack.,Plumber,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007466,Master bedroom wall behind bed la dark charcoal matte accent colour adikka num.,Painter,Tanglish,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-000385,Require split AC deep servicing with blower disassembly because mold grew behind the barrel fan.,AC Technician,English,Complex,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008723,"Washbasin pillar tap rotates fully without closing, kindly send someone to put a new cartridge.",Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001234,"Main door mortise handle dropped down and refuses to spring back, so the door keeps swinging open on its own.",Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007292,We want quick whitewash for guest room only before festival guests arrive.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002805,Need deep vacuuming and wet carpet wash for a synthetic hallway runner covered in muddy footprints.,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-003881,Our TV unit switchboard has a dead 6A socket and two switches that feel very hot to the touch when the set-top box is running.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004429,Looking for an electrician to separate our commercial kitchen's heavy fryers and chillers onto distinct 25A circuit breakers in the DB.,Electrician,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001107,"Window AC blower fan blades are coated in thick lint and dust, causing zero airflow and weak cooling.",AC Technician,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005585,"Looking for two boys to set up wooden havan kund platforms, arrange 50 chairs, and carry puja supply baskets onto the terrace.",Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002478,"Dust buildup on wooden false ceiling ledges, AC outer plastic body, and curtain rods needs vacuuming and damp wiping.",Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000686,ac foam wash 1 unit,AC Technician,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004149,Please install a new 25A double-pole MCB enclosure inside our laundry alcove to protect the washer-dryer combo.,Electrician,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-000548,Please send an AC technician to inspect five units at our coworking floor and share a repair/service estimate.,AC Technician,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002321,Looking for a carpenter to disassemble and reassemble a flat-pack wooden wardrobe whose back panel was nailed on backwards by mistake.,Carpenter,English,Complex,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005643,"Can someone send two helpers tomorrow afternoon to carry heavy brass diya stands, wooden stage steps, and 50 chairs into our community temple hall?",Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006715,"Small ceiling hairline cracks near the beam joint need putty paste, sanding, and white primer touch-up.",Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001401,Can a carpenter check our squeaking wooden study chair and replace two missing corner screws under the seat?,Carpenter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002127,"Kitchen drawer la irukura ball bearing channel balls ellaam keela kottudhu, mathanum.",Carpenter,Tanglish,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007213,How many square feet does one 4-litre tin of interior primer typically cover on smooth putty walls?,Painter,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004151,Can an electrician install an extra switch in the hall board specifically to control our veranda string lights?,Electrician,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-006067,Need two strong boys to lift our big Godrej bureau from ground floor hall up to second floor.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006403,Paint flakes keep dropping from our kitchen loft underside; need scraping and repainting neatly.,Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005521,Require two physical helpers to shift five heavy glass reception partitions and four executive desks across our commercial office floor.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-000456,Need urgent AC servicing for three units in our restaurant dining area before tonight's dinner rush.,AC Technician,English,Complex,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000899,ac copper pipe bend aayiduchu painting velai appo adha sari panni gas podanum,AC Technician,Tanglish,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007596,"Former roof waterproofing cured solid last winter; now the dry ceiling needs scraping, crack filler, and whitewash.",Painter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001913,wooden wardrobe mirror door tilted,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003609,Plastering repair is completely done in the utility balcony; now need someone to scrub cement dust and mop the floor.,Cleaning,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-008779,"Notice foul odor from the bathroom floor drain—it doesn't need tile scrubbing, the P-trap water seal keeps drying out or leaking.",Plumber,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007023,Wall putty repair,Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004904,Could an electrician test our house earthing pit and check why our desktop UPS keeps showing an earthing fault LED?,Electrician,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-008040,I want to replace our cramped corner sink with a wider under-counter washbasin and new pop-up drain.,Plumber,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007794,Tap is making loud vibrating sound when opened halfway in the bathroom.,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001363,One drawer in our solid teak chest refuses to slide all the way in because the rear wooden stop block fell off.,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007855,"Tap not closing properly in common bathroom, wasting water continuously.",Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002005,replace broken wooden table leg,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006829,Dental studio ceiling and waiting lounge walls need quick touch-up painting where equipment units were moved.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008738,Our underground sump motor delivery PVC elbow broke near the tank lid and sprays water everywhere.,Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003856,"Sparks came out of the kitchen switchboard when I turned on the mixer grinder, please send someone urgently.",Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004715,Switch board la spark varudhu mixer podum pothu udane yaaravathu varuvaangala,Electrician,Tanglish,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002609,"We have two bathrooms that haven't been deep-scrubbed in six months—need hard-water scale, soap scum, and grout stain removal.",Cleaning,English,Complex,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006683,Small crack lines along the kitchen lintel beam need crack-paste filling and repainting to blend with ivory wall.,Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004341,Need to replace a burnt digital voltmeter and phase-indicator bulbs on our hostel's main 3-phase control panel.,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005204,Please arrange one helper to assist me in carrying a heavy 200-litre fridge and a gas cylinder stand into the pantry.,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002363,"Bought an unassembled wooden corner computer desk; courier left the boxes near the door, need carpenter assembly in the study room.",Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001614,Can you assemble an online-bought wooden loft bed with ladder and underneath study desk shelf? All cam-locks are included.,Carpenter,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001425,Need a carpenter urgently because the lock cylinder inside my bedroom wardrobe door popped out along with the key.,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007209,Do your quotes include painting interior door frames and metal window grills or are those billed separately?,Painter,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007772,"I closed the angle valve under the kitchen sink yesterday because the pipe was dripping, now even the valve itself is leaking.",Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007730,Leaking kitchen tap.,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001888,study desk drawer stuck,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008025,Install two health faucets,Plumber,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007876,Need to replace a damaged flush tank syphon valve that keeps letting water run into the pan.,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000632,ice forming on ac coil,AC Technician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005782,need 2 guys right nw sofa wont fit in lift gotta carry by stares,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006971,Co-working studio pantry wall and reception counter backdrop need crisp pastel teal emulsion repainting on Saturday.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004833,New induction cooker vangirukkom existing 16A wire load thaanguma nu inspect pannanum,Electrician,Tanglish,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004156,Is it easy to extend an existing 6A bedroom plug point down to floor level behind the nightstand using sleek trunking?,Electrician,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-003407,Need post-renovation cleaning for our newly painted 2BHK—putty dust and paint drops everywhere.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001585,Need someone to install new wooden beadings around an old window frame and fit a hinged mosquito screen inside it.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-005576,"Need four helpers on Saturday morning to arrange 200 chairs, set up a wedding mandap structure with bamboo poles, and place stage sofas.",Helper,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-001443,Want to mount three corner wooden spice racks near the cooking stove and fit a wooden paper-towel holder under the upper cabinet.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007434,Old varnish peeling aana veranda pillars ah sand panni fresh outdoor varnish polish adichudunga.,Painter,Tanglish,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000711,split ac throwing warm air only kindly check urgently,AC Technician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008089,Clear bathroom drain line.,Plumber,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007650,No hardware changes needed on our kitchen shutter panels—just seeking satin grey spray lacquer paint finish.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001608,Looking to install a wooden key-and-mail rack and a small folding wooden wall shelf near our front hallway.,Carpenter,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-000475,Please uninstall two 1.5 ton split ACs and one cassette unit from our closing retail branch tomorrow.,AC Technician,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-005425,We have 30 packed cartons from our recent move sitting in the dining area—need two helpers to unpack the kitchen and wardrobe boxes.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-008132,We need someone to unblock the kitchen waste outlet pipe and install an anti-cockroach floor drain trap.,Plumber,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-008487,Our terrace overhead tank float arm got bent so water is pouring over the parapet wall nonstop.,Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008840,We have damp patches spreading along the dining room wall right below the upstairs bathroom pipe shaft.,Plumber,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-001892,assemble new ikea tv unit,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-000795,do you have ac gas refill service today,AC Technician,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-003027,"Moving into a newly handed-over builder 3BHK flat—heavy cement dust, sticker residue on glass, dirty balconies, and unwashed toilets.",Cleaning,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-005389,"Need four strong loaders tomorrow morning to pack bulky mattresses, load a 14-foot truck with 40 boxes, and secure everything with ropes.",Helper,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-008021,Water motor pipe union near the ground tank keeps shaking loose and spraying whenever the pump switches on.,Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004530,Need assistance tracing a hidden trip fault in our office's pantry and washroom sub-circuit—breaker trips randomly every few hours.,Electrician,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006086,Can you send two strong people tomorrow at 8 AM to load 25 cartons and two mattresses into a Bolero pickup?,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002465,Bathroom wall scrubbing and bucket/mug descaling for two washrooms.,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008344,kitchen sink blokd water not going down since mrng,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000617,watar leaking frm ac indoor unit fastly come,AC Technician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003918,Wi-Fi router socket near the hallway ceiling keeps losing contact unless we wiggle the adapter plug.,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001896,something loose inside sofa frame making noise,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003146,greasy tarka stains on kitchen wall & fridge top pls clean,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002466,We have a bad moldy patch near the bathroom shower corner and black grime between the floor tiles that needs deep chemical scrubbing.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007134,Foyer colour change,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007457,"Guest room walls rough putty lines ah iruku, machine sanding panni smooth finish paint adikanum.",Painter,Tanglish,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002738,Kitchen degreasing.,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002230,The wooden frame of our utility window came loose from the corner joint and rattles every time a vehicle passes.,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000362,Pre-summer general checkup and foam service needed for our bedroom split unit.,AC Technician,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005729,Our luggage truck came early!! Need 3 helpers right now,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-005460,Are two helpers available tomorrow morning to pack our kitchen glassware and steel utensils into 12 cartons?,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-003201,Need sanitization service.,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007146,Want metallic sliver enamel paint on roof metal railing.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001808,Our office glass-and-wood cabin door won't stay closed because the top pivot bracket screws worked loose from the wooden header.,Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002757,Do you clean wall-to-wall office-style bedroom carpet tiles with an extraction machine?,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002479,Bathroom deep cleaning for 2 bathrooms.,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-003232,full flat sanitization,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006775,Can someone repaint the exterior front elevation of our two-storey independent house using scaffolding?,Painter,English,Complex,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001432,Need to fit a brand-new Godrej deadbolt night latch and a magic-eye peephole on our apartment wooden entrance door.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-003414,Do your kitchen cleaners scrub the stainless sink and wipe the greasy window exhaust mesh too?,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-003441,Please send one cleaning staff to wash our terrace sit-out and clean pigeon droppings off outdoor chairs.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004592,hello need electrician to install new doorbell and check corridor point,Electrician,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007671,Dry plaster patches around two newly mounted wall sconces need fine putty sanding and matching pastel green paint.,Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004570,need help with board wiring,Electrician,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-001300,Is a broken wooden cot corner leg repairable on site or will it require taking the rail to a workshop?,Carpenter,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-008385,drain blocked,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000175,Why is my window AC blowing warm humid air even though the thermostat dial is turned to max cool?,AC Technician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007512,Looking for a decorator painter skilled in wall priming and hanging designer wallpaper neatly on our hall showcase wall.,Painter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004975,Want to install a heavy-duty 16A socket and switchboard inside our laundry niche before the washing machine delivery arrives.,Electrician,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007163,Looking for quick touchup paiting on nail hole patches across 2 rooms.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007907,"My flat's bathroom flush tank keeps refilling on its own every fifteen minutes, probably a faulty outlet washer.",Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006665,Need fine sanding between paint coats in our study room because particles settled onto the first layer of enamel.,Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002725,Need mattress cleaning for a king bed after child spilled milk on it—odor and stain removal required.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001284,Please send a carpenter before 7 PM—our main entrance wooden door lock cylinder rotates completely free and won't engage.,Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001456,Please check if our bedroom masonry wall can take heavy concealed brackets for a 5-foot solid mango wood wall shelf.,Carpenter,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002441,Need deep cleaning for two bathrooms with heavy hard-water stains on the glass partition and wall tiles.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002260,Please send a carpenter to sand rough splinters off our kids' wooden bunk bed ladder and tighten all dowel joints—no painting needed.,Carpenter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006813,Looking for someone to paint our apartment society's common perimeter boundary wall—roughly 150 feet inside and outside.,Painter,English,Complex,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-003579,Tilers finished grouting our bathroom yesterday; need someone purely to scrub off dried white cement haze from the wall tiles.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005891,how fast can 2 peple come for unloading 25 boxes frm van?,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004797,Pedestal fan wire kutty aayiduchu loose aagi spark varudhu plug pakkathula,Electrician,Tanglish,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008296,"Water seepage appearing near the ceiling beam inside our basement garage, right under the restaurant kitchen pipe run.",Plumber,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007237,Compound wall primer and paint,Painter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004175,Want to shift an existing doorbell switchboard slightly higher on the doorframe and conceal the visible wire inside molding.,Electrician,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007379,Office cabin la oru white wall ah navy blue brand colour la maathi paint pannanum.,Painter,Tanglish,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005876,One mini-tempo of stationery cartons came pls send 2 boys for unloading,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006762,"Need careful wallpaper removal, putty patching, and wall priming on our foyer wall without damaging the trim.",Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000125,Room temperature is 33 degrees and the split AC has been running nonstop for three hours with zero effect.,AC Technician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003018,"Empty 2BHK flat handover cleaning—scrub bathroom stains, clean kitchen chimney exterior, wipe wardrobe insides, and mop marble.",Cleaning,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-008018,Kitchen sink outlet pipe got completely clogged with cooking oil and food waste.,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001599,Need urgent carpentry setup for a flat-pack wooden sofa frame and wooden center table delivered to my new PG room.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-006871,First-time synthetic enamel painting required on newly fabricated metal window grilles for six bedroom windows.,Painter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-002049,"Hall jannal ku wooden mosquito mesh frame maatnum, aal varuvangala?",Carpenter,Tanglish,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007046,"Need painter to repaint our flat ceiling, paint is already bought and kept ready.",Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006099,Looking for two helpers this Sunday to set up a backyard canopy tent and place 45 chairs for a naming ceremony.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006841,Window metal mesh frame and outer grill bars in three rooms need sanding and fresh ivory synthetic enamel.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004738,Inniku evening 6 manikku electrician vara mudiyuma hall la two-way switch work aagala,Electrician,Tanglish,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007937,Install health faucet near toilet,Plumber,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001793,Requesting a carpenter to build a sturdy plywood partition frame and mount display hooks for our cycle accessories store.,Carpenter,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004251,"Could you inspect our newly completed house wiring and test continuity, polarity, and earthing across all rooms before handover?",Electrician,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006979,Kindly share rough labour rate per sq ft for interior Birla putty plus two coats emulsion.,Painter,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006541,Can a painter repaint our kitchen walls without getting paint drips onto the granite countertop?,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005959,warehouse la pallets mela 40 carton box adukki vaikka rendu aal kedaikuma?,Helper,Tanglish,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007481,Office conference room la whiteboard paint wall adikka experience ulla painter venum.,Painter,Tanglish,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-005140,Carry a heavy wooden rocking chair and a footrest up from the parking area to the first floor flat.,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-000681,ok so we need an ac technician to come look at the outdoor unit it is vibrating like anything,AC Technician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008875,"Before we get our master bedroom repainted, we need a plumber to confirm and seal the leaking concealed toilet pipe behind that wall.",Plumber,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003943,Fridge 3-pin plug top and wall socket both fused slightly together due to loose contact. Need an electrician to replace the socket and check wiring.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000344,Looking for AC servicing with anti-bacterial coil spray for our nursery split unit.,AC Technician,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005838,Send 2 strong boys urgently our deep freezer needs shifting to garage,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004213,Can we book an electrician to install a 32A double-pole isolator near the kitchen utility wall for a combo oven-hob unit?,Electrician,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-003401,shaggy wool carpet la food crumbs and smell irukku deep shampoo pannuvangala?,Cleaning,Tanglish,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006976,Living room repaint,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001514,"Need to drill and fix wooden corner shelves inside two bathrooms for placing toiletries, using waterproof WPC planks.",Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004107,Need to install a wall-mounted mirror light above the guest bathroom vanity and connect it to the main lighting switch.,Electrician,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004475,Need an electrician to install a 3-phase phase-selector rotary switch in our hostel DB so we can manually switch floors during single-phase outages.,Electrician,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-008039,Urgent drain clearing needed: both bathroom floor traps are backed up and sewage smell is coming inside.,Plumber,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003979,Emergency: short circuit in ground floor corridor light triggered smoke and black soot on the wall.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006610,Want smooth wall putty skimming across old rough sand-textured walls so they become flat for matte emulsion.,Painter,English,Complex,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007914,"Something under the utility sink is leaking slowly every time we use the tap, please check.",Plumber,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-000748,need vaccum pump for new ac instalation,AC Technician,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-000358,How much extra for dismantling an old window AC while installing a new split AC?,AC Technician,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006474,Looking for someone to paint a freshly plastered archway between our hall and dining area.,Painter,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-002667,"Please send someone to clean all window glass panes, removable mosquito nets, and dusty grill bars in our 2BHK.",Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004316,Can someone fix a dead billing counter UPS socket and add two extra 6A outlets for barcode scanners at our stationery shop?,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006517,Do you have painters experienced in high-ceiling duplex hall repainting using tall ladders?,Painter,English,Complex,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-003135,"Hard water deposits are spoiling our bathroom black tiles and mirror, kindly arrange descaling",Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-003864,My study desk power strip socket sparked and melted slightly around the pin holes. Need a replacement switchboard module.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001943,yeah hi i need a carpenter to check why our sliding kitchen pantry door keeps coming off the rail,Carpenter,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002468,"Full 1RK studio room mopping, bed-frame dusting, and small attached bathroom wash.",Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001981,yes hello i need carpenter to fix three cabinet doors in my kitchen they are hanging crooked,Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002902,Urgently need deep mopping and sanitization in our kids' daycare center classrooms and toddler toilet area tonight.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007961,Requesting drain snake clearing for a heavily blocked kitchen sink line that backed up with grease.,Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001846,sofa wooden leg snapped,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004706,yeah so our deep freezer wall plug in the shop got super hot and fused right into the socket so we cant pull it out and the whole shop breaker keeps clicking off,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008567,angle valve behind commode romba rust aagi leak aagudhu maathanum,Plumber,Tanglish,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004883,Please send an electrician today—our kitchen tube light is only glowing dimly at both ends and blinking.,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008090,Overhead tank valve is old and corroded; want a new automatic float valve fitted before summer.,Plumber,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-003139,office sanitization,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008261,Kindly send a plumber to clear our PG hostel terrace rainwater outlets and repair two leaking washroom pillar taps.,Plumber,English,Complex,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006694,Should we put waterproof primer before regular wall putty on a newly plastered balcony-side interior wall?,Painter,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-008667,guest bathroom tap la irundhu thuru thanni varudhu pipe clean pananuma illa tap maathanuma,Plumber,Tanglish,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006967,Newly leased boutique bakery interior needs pastel butter-yellow walls and bright white ceiling painting.,Painter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-005152,Two helpers needed to shift two steel cupboards and a queen mattress from the back bedroom to the front bedroom.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004752,Iron box podum pothu switchboard la blue spark theriyudhu,Electrician,Tanglish,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001920,fix broken sofa arm wood,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002471,"Maid is on leave for ten days so I need full flat sweeping, wet mopping, and washroom cleaning twice this week.",Cleaning,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002820,Do you offer single-carpet steam cleaning at home or do you have to roll it up and take it away?,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000459,Looking for someone experienced with ductable commercial ACs to check low cooling in our reception zone.,AC Technician,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001811,Our antique wooden dressing table has a jammed center drawer and chipped wood carving along the mirror crest.,Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002835,"Looking for periodic cleaning of our 1500L overhead tank—scrubbing algae, flushing sludge, and sanitizing with food-grade disinfectant.",Cleaning,English,Complex,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008407,pipe leaking near motor,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000184,Can someone check my LG split unit? It shows CH05 and stops cooling every ten minutes.,AC Technician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008565,toilet flush button press panna ulla mattikidhu veliya varala,Plumber,Tanglish,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006458,"Need full room repainting for a 15x12 living space, including false ceiling borders and curtain wall.",Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004921,"Our room's desert air cooler plug and rotary speed switch stopped working; it's a normal fan-and-pump cooler, not an AC.",Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001342,Can someone re-tighten all joints on our wooden four-poster bed and inspect a hairline crack on the headboard rail?,Carpenter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002993,"We vacated our rented flat yesterday; need deep cleaning of empty kitchen, two bathrooms, and balconies before key handover.",Cleaning,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-008898,Replace overhead tank float ball,Plumber,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-005177,Need one helper to assist me with carrying two heavy storage trunks and an extra mattress up to the loft.,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006869,Can a painter re-varnish our intact cane and teak veranda chairs so they withstand outdoor humidity?,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008223,Can someone inspect why our office restroom water pressure drops to zero whenever two toilets flush at once?,Plumber,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-001844,carpentar needed urgently for main door aldrop fitting,Carpenter,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-008507,can u send a plumber fast i closed the main valve outside because the hot water pipe under our sink burst when we opened the tap,Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003941,Urgent electrical help—a metallic buzzing sound is coming from behind the bathroom wall switchbox.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006451,Want to repaint my son's hostel-style bedroom in soft grey and crisp white before college reopens.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000154,"Please arrange an urgent technician visit, our AC compressor won't kick in and the room is suffocating.",AC Technician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005867,Kindly arrange two boys to carry heavy airport luggage up to third floor,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007871,Any plumber free right now to stop a leak at the geyser cold-inlet angle cock?,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000629,yeah hi can you book an ac service for two split units at my place before weekend thanks,AC Technician,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007224,Peeling bedroom corner paint,Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008396,"Bathroom tap washer gone I think, water coming drop by drop whole night making sound.",Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008680,kitchen sink tap swivel neck aadi kittu irukku oru kattu tight pananum,Plumber,Tanglish,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002295,"We don't need repainting of our wooden front door, only repairing the split wood around the night-latch lock and fitting a metal strike plate.",Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000978,Please send an AC technician tomorrow morning to do routine jet-wash servicing for our hall unit.,AC Technician,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005702,"Can we hire two helpers for 2 hours to arrange 40 folding chairs, set up a wooden puja platform, and move living room sofas aside?",Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-008212,Downstairs neighbor complained of water dripping from our bathroom slab; we need a plumber to inspect concealed pipes and floor trap joints.,Plumber,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004692,need someone check ups backup line in home office,Electrician,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006100,Need one helper to help me unpack 12 moving cartons in the kitchen and stack the empty boxes outside.,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002858,Need office carpet vacuuming and conference room glass door cleaning before an investor meeting on Monday.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004332,Can someone install six sleek hanging pendant lamps above our cafe counter and wire them onto a rotary dimmer switch?,Electrician,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007861,Slow leak in shower pipe,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004073,Need to install three remote-controlled BLDC ceiling fans in the bedrooms and remove the existing traditional regulators.,Electrician,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007202,How much will it cost just to repaint our 10x12 kitchen walls and ceiling white?,Painter,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002854,"Pathology sample collection center requires morning disinfectant mopping, reception counter wiping, and washroom sanitization.",Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-003356,gym rubber mat floor and wall mirrors weekend la clean panni sanitize pannunga,Cleaning,Tanglish,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004759,Geyser plug point maathanum pazhaya 5A la pottutu heat aagudhu ippo 16A podanum,Electrician,Tanglish,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-003639,"No lifting or furniture moving required; our maid is away so we just want thorough vacuuming, dusting, and disinfectant mopping.",Cleaning,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-003111,"Please send someone to clean kitchen only, rest of house is okay",Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006139,Require two helpers to unload 18 boxes of kitchen cabinetry panels from a delivery truck and stack them neatly inside the hall for our carpenter.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-000136,"Compressor not starting, outdoor box just clicks every two minutes.",AC Technician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005247,Shift heavy wooden bench and two shoe cabinets out into the hallway.,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-003087,kitchen degreasing only,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002904,"Need help cleaning up after a Diwali card party—snack crumbs on sofa, ash on balcony tiles, and sticky dining floor.",Cleaning,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-000842,core cutting panni 1.5 ton split ac fix pannanum hall wall la,AC Technician,Tanglish,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-000419,Need two technicians tomorrow morning to service five inverter split ACs in our ground-floor IT office before staff arrive.,AC Technician,English,Complex,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008721,Please arrange a plumber to replace our leaking geyser inlet flexible pipe and check the pressure valve.,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008030,Overhead tank overflow won't stop—float valve broken!,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000491,Can you do after-hours AC servicing at 8 PM for our retail store's three cassette units?,AC Technician,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-008687,bathroom tiles ooram water seepage irukku concealed line test pananuma,Plumber,Tanglish,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-008760,Water is dripping from the geyser pressure-relief valve pipe nonstop onto the bathroom tiles.,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001310,Looking for a reliable carpenter to fix our front door peephole housing that came loose and replace a broken brass aldrop.,Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000165,Could a technician come check why the AC indoor unit rattles violently whenever it turns on?,AC Technician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004184,Need to fit a new LED tubelight and a wall-mounted pedestal fan bracket plug point in the study corner.,Electrician,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-002009,assemble wooden chest of drawers,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-006707,Want vibrant coral pink and soft grey colour-blocked accent paint panels in our girls' shared bedroom.,Painter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-008918,We moved the new dishwasher into the cabinet slot ourselves; need a plumber solely to fit the cold-water tee valve and connect the drain.,Plumber,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-006826,Compound wall coping stones and outer boundary wall need terracotta and ivory two-tone exterior painting.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002034,need carpenter quotation for custom shelf,Carpenter,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002123,"4 windows ku wooden mosquito mesh frame pudhusa fix pananum, mesh naane vaangi vachirukken.",Carpenter,Tanglish,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-005505,"Our wedding engagement function just ended—need three helpers urgently to stack 100 chairs, fold the dining tables, and clear the stage props.",Helper,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-001758,"Our old Burma teak corner shelf unit has dry, cracked glue joints and two loose turned balusters.",Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003377,Need urgent bathroom deep scrubbing because guests are arriving from hometown tonight.,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002116,"Office room la plywood partition potu oru wooden door fix pananum, estimate venum.",Carpenter,Tanglish,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006885,Compound front wall and letterbox pillar need bright white exterior emulsion paint before next week's function.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008543,need a plumber right now please the flexible connector feeding the toilet cistern burst and water is pouring out onto the mat,Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000264,Want regular AC servicing for one split unit and one window unit at our home this Saturday.,AC Technician,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001274,The sliding wooden door to our utility area came off its bottom guide rail and refuses to roll.,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007874,"The concealed valve for our bathroom overhead shower won't shut off completely, leaving a constant cold trickle.",Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002318,Need a carpenter to trim half an inch off a newly delivered wooden kitchen door before it can be hung onto the old frame.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-008015,Clear hair clog from shower drain,Plumber,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000708,window ac not coling properly,AC Technician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007812,Water keeps dripping from the small hole under the bathtub faucet spout whenever the shower is on.,Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002541,Heavy cobwebs on balcony ceiling corners and dust on cloth-drying pulley rods need clearing.,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002408,"Cupboard boxes ulla irukku, shift panna aal vendam, carpenter vandhu assemble mattum pannunga.",Carpenter,Tanglish,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004999,Our hall inverter wiring has an annoying neutral hum inside the DB box whenever backup mode engages.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005478,Need two helpers right now to unload 15 heavy boxes of vitrified bathroom tiles from a pickup van into our backyard porch.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-003953,"Please send someone to fix our inverter backup line; during power cuts, only one tube light turns on while the bedroom fans stay off.",Electrician,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008144,Cafe espresso machine water inlet valve is dripping steadily behind the bar counter.,Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003367,Please arrange one person today to degrease the kitchen backsplash and clean the stainless sink.,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000294,R32 gas refill needed in master bedroom AC.,AC Technician,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006972,Need urgent wall paiting for 1BHK hall before Sunday.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-003995,Can an electrician fix our modular switchboard? The whole plate popped off the wall screws when someone pulled a tight plug.,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002524,Cobweb clearing and dry dusting for high-ceiling hall.,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001561,Looking for someone to install two wooden pull-out keyboard trays under our twin study desk top.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-000339,Need new copper pipe flare connection and R32 refrigerant recharge after shifting our AC.,AC Technician,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-005337,Our college hostel is closing for vacation—need one helper to help carry two heavy trunks and three bags down to the cab.,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-000376,Please send someone to foam-wash our living room split AC; air smells dusty and cooling feels sluggish.,AC Technician,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001779,Our office conference room wooden credenza sliding doors scrape against the bottom rail and need track adjustment.,Carpenter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006188,Can someone send two helpers to carry five unopened flat-pack bookshelf boxes from the parking bay up to our 3rd floor apartment?,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007477,"Window metal mesh frame white enamel paint fade aagiduchu, rendu coat neat ah adikanum.",Painter,Tanglish,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004599,yeah hi my study room tubelight fell a little loose from one clamp and now one side isnt lighting up plus the switchboard right below it makes a tiny buzzing sound when the fan is on speed 2,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005668,"Need three strong helpers to clear away exhibition stalls, fold display stands, and load 30 event cartons into a waiting tempo.",Helper,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004325,Want to install three exhaust fans in our restaurant dishwashing area and wire them through a single heavy-duty control board.,Electrician,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001427,Need a carpenter to drill and mount two wooden curtain rod brackets above our living room balcony French doors.,Carpenter,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-002780,Urgently need carpet cleaning because coffee spilled on our beige living room rug before a dinner tonight.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005364,Can one helper come by at 6 PM to help me carry three heavy check-in bags up to the second floor without a lift?,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-005639,"Need three strong helpers to unload wedding mandap pillars, backdrop panels, and heavy velvet stage sofas from a truck into our banquet hall.",Helper,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002132,"Wall-mounted folding wooden table kitchen pakathula maatnum, study work ku.",Carpenter,Tanglish,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004693,switch got jammed half pressed and sparking inside,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002002,new cot in cartons need carpenter,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007498,Kindly send one painter tomorrow morning to touch up nail marks and sofa rub smudges in our hall.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001958,fix jammed bedroom window,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007749,Flush tank overflow pipe is pouring water onto the bathroom floor continuously.,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007125,Our ceiling POP border paint is peeling slightly; please send painter to check and repaint.,Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004036,Porch lantern holder corroded and won't light up even with a fresh LED bulb.,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006310,Paint on the master bedroom wall near the window has started flaking off in strips and needs scraping plus repainting.,Painter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008138,Our restaurant kitchen prep sink drain is completely choked with grease and backing up during dinner service.,Plumber,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006104,Can someone send two boys to unload 25 cartons of bottled juice and snack boxes at our departmental store?,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006362,Need fresh paint on newly constructed servant room walls and ceiling in our backyard.,Painter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007447,"Ceiling lintel beam la hairline crack iruku, elastomeric crack filler potu white paint adichudunga.",Painter,Tanglish,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006965,Want fresh exterior cream weatherproof paint on our garden boundary wall and gate arch.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008492,pvc pipe joint leking near sump,Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006490,Just noticed the paint near our bedroom alcove edge is chipping away; need quick touch-up work.,Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001902,so basically we got this wooden shoe cabinet online and nobody here knows how to put the flip drawers together,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-000806,ac indoor motor noisy,AC Technician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007325,Want painter to check peeling balcony ceiling.,Painter,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-005399,Require three helpers at our godown for loading 80 sacks of grains and oil cans onto a waiting lorry.,Helper,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002324,Kitchen modular drawers don't shut flush because the old channels rusted from steam; need fresh stainless-steel channels installed.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001830,"Our boutique clothing shop wooden counter drawer track snapped, making the billing drawer drop onto the floor.",Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006946,Balcony exterior ceiling and railings need freshening up—ivory weatherproof paint for ceiling and black enamel for bars.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004531,celling fan in bedroom moving very slow need elctrican fast,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007246,Need paiting for rental flat vacating.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007326,Can you share total budget for 3BHK interior painting with low-VOC baby-safe emulsion?,Painter,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-001696,Want to get lockable wooden drawers installed underneath six study tables in our shared PG study room.,Carpenter,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007280,Looking for quick touchup paiting on scratched corridor corners.,Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007229,What is the price per sqft for interior flat repainting when only one coat of same shade is required?,Painter,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-003967,"Master bedroom fan stopped rotating overnight—power reaches the board fine, maybe motor winding or capacitor.",Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004059,"Could you check if our bedroom switchboard wiring can support a 16A socket for an upcoming split AC, or do we need a direct line from the main DB?",Electrician,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006569,Is oil-based primer necessary over dark maroon paint before switching our hallway to pale ivory?,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007265,What is the minimum number of painters sent for a 1BHK full interior repaint?,Painter,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-005300,"Require two warehouse helpers for half a day to sort incoming carton boxes, label shelves, and stack stock neatly onto wooden pallets.",Helper,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-000341,Want indoor and outdoor AC jet cleaning; pigeons built a nest behind our outdoor condenser.,AC Technician,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000901,ground floor shop la pudhu split ac install pannanum wall drilling work irukku,AC Technician,Tanglish,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-006740,Need waterproof primer sealer on dry balcony-side bedroom walls before doing two coats of luxury emulsion.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004426,Cafe outdoor menu board backlit LEDs went dark; tested the wall plug and there is no power coming to the transformer.,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001336,One wooden hinge slot on my antique cupboard door split open; it needs a wooden plug insert and fresh screw fixing.,Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006951,Freshly opened book café needs dark green accent wall and crisp white ceiling painting across the ground shop.,Painter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-006383,Do you take small wall touch-up jobs in apartments where only three or four patches need repainting?,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006617,Hairline cracks above our balcony arch keep reappearing every summer; looking for flexible elastomeric crack-fill putty and repaint.,Painter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005559,"Require two helpers to unload and position heavy stage speaker boxes, truss poles, and podiums inside our college auditorium.",Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-001564,Please send a carpenter to assemble our new knock-down 4-drawer wooden file cabinet and level its floor glides.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-002279,Our packers already brought our flat-pack sofa-cum-bed boxes upstairs; now we need a carpenter to assemble the wooden frame and sliders.,Carpenter,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-002508,"Please send someone to clean the outside of our kitchen and bedroom wardrobes, vacuum ceiling corners, and scrub both bathroom floors.",Cleaning,English,Complex,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002211,The sliding wooden door on my wardrobe jumps off the bottom track whenever pushed quickly; please align it.,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008639,innaiku afternoon bathroom pipe leak pakka oru nalla plumber anupunga please,Plumber,Tanglish,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004428,Hostel common washroom exhaust fan blades are hitting the outer casing and the switch box is cracked.,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007865,A vertical PVC drain pipe running along our utility balcony cracked near the clamp and drips soapy water whenever the washer drains.,Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007029,Hall accent wall,Painter,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-000037,I can smell gas or refrigerant near the indoor AC wall connection and cooling has dropped badly since yesterday.,AC Technician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003951,Ceiling spotlight in the foyer keeps turning off by itself after five minutes and then comes back on ten minutes later.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003156,bakery shop glass counter & floor scrub,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007890,Leaking pipe near floor,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004708,need new 16 amp power point for dishwasher in kitchen,Electrician,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-003659,"No heavy trunks need lifting in the loft; everything was cleared yesterday, just need cobweb sweeping and dusty shelf wiping.",Cleaning,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-000128,Can an AC technician diagnose why our outdoor compressor kicks on with a loud bang and then goes silent?,AC Technician,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007381,Pazhaya wallpaper eduthutu suvar ah level panni matte cream paint adikanum.,Painter,Tanglish,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007431,"Rented flat la owner distemper dhaan poda sonnanga, budget painting ku aal irukangala?",Painter,Tanglish,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004714,Hall fan suthala konjam seekram electrician anuppunga,Electrician,Tanglish,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005480,Need three helpers at our textile godown for 4 hours to unload 70 cloth carton bales from a truck and stack them neatly.,Helper,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006360,Looking for a skilled painter for cutting crisp lines along ceiling borders without smudging the POP cornices.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007686,We want two coats of matte black enamel on our sound iron garden trellis—no welding or straightening required.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004223,Could you send an electrician to mount two hanging Edison bulb fixtures above our study desk and fit a rotary dimmer?,Electrician,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-006923,"Exterior paint around our front terrace arch is cracking and flaking off; need scraping, crack paste, and exterior coat.",Painter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000570,Looking for quick gas check and jet wash on two split ACs in our real estate office before clients visit.,AC Technician,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-003449,Does post-renovation deep cleaning include peeling protective film and sticker glue off new UPVC window frames?,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001414,"Need seasonal checkup of all six wooden windows in our 2BHK: ease jammed hinges, replace missing latch screws, and adjust stays.",Carpenter,English,Complex,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000446,Our travel agency office has three split ACs that haven't been serviced since last May; need full jet wash.,AC Technician,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006556,"Hairline plaster cracks appeared across the bedroom wall and need crack-fill paste, sanding, and fresh primer plus paint.",Painter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006379,My bedroom ceiling has flaky distemper falling onto the bed; need scraping and fresh emulsion ceiling coating.,Painter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005898,unlod 35 sacks of dal and rice from truck at shop,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-003582,"Heavy trunks and old mattresses are already out of our spare room; we just want cobweb clearing, floor scrubbing, and window track vacuuming.",Cleaning,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007511,Our small medical shop interior walls need crisp whitewash on Sunday when the shutters stay down.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007726,Kitchen wall chase was cemented and cured dry last week; ready for wall putty skimming and washable paint.,Painter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-002209,Need a carpenter to measure our kitchen loft space and tell us the approximate cost for fixing plywood shutters.,Carpenter,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004338,Want to replace old tube lights in our bookstore aisles with twenty bright 4-foot LED battens for better display lighting.,Electrician,English,Complex,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-003948,Is an electrician free right now? Our kitchen light switch sparked loudly and now the breaker won't turn back on.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008204,Can a plumber check if our concealed bathroom drain trap is cracked under the tiles?,Plumber,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007375,New study partition wall gypsum board la primer adichu pastel green paint pannanum.,Painter,Tanglish,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004086,"Can someone come top up distilled water in our two inverter batteries, clean the brass clamps, and verify inverter charging voltage?",Electrician,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005441,Need two strong helpers immediately to carry a heavy boxed double-door fridge delivery up to our second-floor flat before the driver leaves.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-005620,Can two workers help carry 45 chairs and four folding banquet tables up to the third floor for a family get-together?,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002525,Please send someone for daily-style deep sweeping and Dettol mopping of my 2BHK while I am away for work.,Cleaning,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004043,Kitchen 16A power socket is dead; tested with another appliance and zero voltage.,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002893,"Kindly arrange thorough cleaning of our small stationery shop—dusting upper racks, wiping glass billing desk, and mopping.",Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005255,"Can two workers help move an intact three-seater cane sofa, a center table, and a wooden shoe stand from our porch to the upstairs balcony?",Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-001327,"The plywood lid on our storage diwan cracked right across the middle where the hinges mount, so it bows inward.",Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003612,No plumbing repair needed under the kitchen counter; we just want sticky oil grime and dead cockroach dust swept and scrubbed clean.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006378,Want to repaint our narrow hallway and foyer entry wall with stain-resistant silk emulsion.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005544,Need two helpers for 3 hours of temporary labour to carry bags of sand and garden bricks from the front driveway to the back patio.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006560,We bought three rolls of textured vinyl wallpaper for the dining wall and need a painter to prime the wall and paste them neatly.,Painter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-006481,Looking for interior ceiling and wall painting in our pooja enclosure using washable satin white.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005537,Can two workers help move our heavy wooden library tables and book trolleys to clear the center of the reading hall for a workshop?,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-001292,Please schedule a carpenter to fix the warped sliding door on our bedroom cupboard; it keeps jumping off the top roller track.,Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007955,Replace overhead tank ball valve.,Plumber,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-005688,"Looking for two temporary helpers for 4 hours to rearrange heavy library bookshelves, reading desks, and study chairs at our community center.",Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-003345,"tea kadai glass counter and kitchen floor romba oil ah irukku, evening clean pannunga",Cleaning,Tanglish,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006018,"nalaiku kaalaila 8 manikku veedu shift panrom, packing uhm loading um panna 3 helper kedaikumaa?",Helper,Tanglish,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-000150,Airflow drops to almost zero after twenty minutes of running because the indoor cooling coil freezes solid.,AC Technician,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003859,Kitchen exhaust fan dead,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005243,Two strong boys needed urgently to shift an old heavy Godrej almirah out of the corner bedroom down one flight of stairs.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006374,We recently added a partition wall in the living room and need it painted to match the existing beige shade.,Painter,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-005036,Need assistance testing why our inverter backup kicks in for five seconds and then trips off—even when only two LED bulbs are on.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005273,"Need physical assistance moving a heavy sewing machine stand, a folding cot, and two trunks from one room to another.",Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-005806,need 2 hlprs 4 moving heavy trnks out of store rm,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004507,Need an electrician to fix two dead desk sockets and replace a buzzing ceiling panel driver in our accounting office.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000659,ac jet wash pls,AC Technician,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004663,kitchen tublight dead even after putting new led tube,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008830,Tank scrubbing is not required—just replace the leaking 1-inch PVC ball valve at the bottom of our terrace water tank.,Plumber,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-005423,Require two warehouse workers to unload a delivery of 40 paper carton bundles and neatly pile them onto storage pallets.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-008572,terrace tank float ball udanchiduchu kaalaila lendhu thanni waste aagudhu,Plumber,Tanglish,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008424,angl valve rplcement under sink,Plumber,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001889,need carpentry help for living room cabinet,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007169,Want fresh painting for shop walls.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000667,hello i want to book ac general servicing for one window ac and one split ac in my flat,AC Technician,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008002,Need to fit a new foot valve inside our borewell sump suction line because water drops back down.,Plumber,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-000161,Indoor AC unit makes a strange squeaking sound at low fan speed and stops cooling occasionally.,AC Technician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001368,Looking for someone to reinforce a cracked sofa frame bottom plank and attach four sturdy new wooden legs.,Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007916,"Water leaking from main tap near compound wall, flooding the pavement.",Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008415,kitchen tap,Plumber,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004819,Pudhu BLDC fan moonu rooms la install panni pazhaya step regulator edukkanum,Electrician,Tanglish,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-005226,Require two helpers to carry a king-size wooden cot headboard and two heavy box mattresses from the ground floor to the 2nd floor.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002663,Need thorough mattress vacuuming and sanitizing for two single beds and one king-size bed in our apartment.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006640,Putty bumps and uneven sanding ridges in the master bedroom need re-sanding and smooth recoat.,Painter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005365,Urgently need two helpers to unload 20 heavy plywood sheets from a tempo at the main gate and stack them safely in the flat corridor.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006338,Looking for an affordable painter to repaint four PG hostel rooms during the college summer break.,Painter,English,Complex,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006664,Applying damp-seal base coat and satin topcoat on dry ground-floor pooja room wall.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008423,toilet flush not working,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007882,Water leaking from under bathroom door—think a pipe broke inside.,Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000287,Our outdoor AC unit sits right in dust from nearby construction; needs thorough jet wash of the condenser fins.,AC Technician,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002008,"main door rubbing frame top corner every morning, kindly plane little bit",Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006468,Need a painter to cover up bright pink paint in our spare room with subtle warm grey emulsion.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002899,Do you bring single-disc scrubbing machines for post-renovation marble floor dust and cement residue?,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001583,Purchased a flat-pack wooden TV stand with floating top shelf and cable routing back panel; require neat assembly.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-008189,Garden hose tap near our garage pillar drips continuously and keeps the driveway slippery.,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004137,Need to install a dedicated voltage stabilizer for our deep freezer in the pantry and replace the old 5A plug with a 16A socket.,Electrician,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004327,Could an electrician check our boutique's fitting room spotlights? Three halogen holders melted slightly and keep flickering.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004108,Looking for an electrician to set up a separate sub-meter inside our ground floor rental portion so electricity usage can be tracked separately.,Electrician,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-008729,Kindly book a slot tomorrow afternoon to fit a new countertop washbasin and connect its drain line.,Plumber,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007315,Do painters bring extension ladders for 12-foot staircase wall painting?,Painter,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006392,Looking for quick ceiling whitewash in one small bedroom and the narrow passage leading to the balcony.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007175,"In our home study, old wallpaper came off at one corner so want full removal and crisp repaint.",Painter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008190,Sewer line between our house chamber and main street manhole is backed up and overflowing into the backyard.,Plumber,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008203,"Backyard gully trap choked with mud and roots, sewage water standing outside kitchen door.",Plumber,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000145,My Whirlpool split AC is running in fan mode only even though cool mode is selected on the remote.,AC Technician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002280,Can a carpenter remove a termite-eaten wooden threshold strip at the bathroom doorway and screw down a new teakwood threshold?,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005906,Need two boys to rearrange 10 office desks and filing racks today,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004440,Can someone fix a sparking ceiling fan regulator in our physiotherapy treatment cubicle?,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008299,Is a plumber available today to fix a leaking copper supply line behind our cafe's under-counter dishwasher?,Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006411,Can someone repaint our dry utility room walls in white emulsion this Thursday morning?,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006724,Want two coats of waterproof wall putty plus stain-guard primer on our dining wall before repainting.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001976,dining table extension latch broken,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006391,Paint near our bedroom switchboards has greasy finger marks everywhere; want neat repainting around those walls.,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007324,Need paiting for dining wall accent.,Painter,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001582,Need a carpenter to measure and quote installing mosquito mesh wooden shutters on four bedroom windows and one hall French door.,Carpenter,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007073,Is spray gun painting better than brush for glossy enamel finish on flush doors?,Painter,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-001352,Need a carpenter today to fix our living room sofa's broken center wooden leg and reinforce the sagging back rail.,Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007228,Office reception accent paint,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001573,Need a carpenter to cut a slot in our kitchen upper cabinet panel and fit a wooden microwave shelf ledge.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007597,"Even after household wiping, old oil smudges remain obvious near the hallway doorway; need fresh touch-up painting.",Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002885,Hardware and paint shop counter and tiled floor need deep scrubbing to clean spilled oil and street dirt.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002532,Balcony tiles are full of dry soil from potted plants and pigeon feathers; need sweeping and hose-free wet scrubbing.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008727,Backyard sewer chamber is overflowing since afternoon—need drain clearing on top priority.,Plumber,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008251,"Garden tap pipe got cracked by lawn mower, water flowing nonstop into mud.",Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006815,Want fresh interior painting in our newly rented optical showroom—ceiling white and display walls pastel grey.,Painter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001668,Need a carpenter for our stationery shop to add four tiered plywood display shelves behind the main billing counter.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-002462,Can you do just bathroom and balcony cleaning without full house service?,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001248,My wooden study desk keyboard tray got stuck halfway and one ball-bearing runner fell apart.,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002278,Need a carpenter to cut a ventilation slot in our pantry wooden door and install a louvered wood grille—no polishing required.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007014,Door varnish polish coats,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008550,flush tank work aagala konjam parunga,Plumber,Tanglish,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007524,"Balcony safety grill enamel is chipping off in patches; please send a painter with sandpaper, primer, and black paint.",Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004912,Need an electrician to check why our ceiling fan started spinning backwards after power returned last night.,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005911,function ku chairs arrange panna rendu helper naalaiku kaalaila kedaikuma?,Helper,Tanglish,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004040,Hall ceiling fan blades are hitting something inside the motor housing—terrible grinding sound.,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004877,Can you send somebody to replace our old fan regulator? Right now it only runs on full speed 5.,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006083,"Tempo full of garment bales just reached our shop, need three boys urgently for unloading into the store.",Helper,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-008379,Toilet flush tank lid water coming out from side gap and whole back wall getting wet simply.,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007647,Waterproofing membrane on the dry terrace wall cured completely; looking for exterior primer and sandstone finish paint.,Painter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-005574,"Please arrange two helpers to remove all stage floral stands, fold shamiana side curtains, and pack event props into boxes after our reception.",Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007571,"The concealed bathroom pipe repair finished last month and the plaster is completely dry now—need scraping, primer, and repainting.",Painter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006397,We want two walls in the dining room painted terracotta red and the remaining walls off-white.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007157,Rough wall putty,Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004177,Need to install a dedicated 16A socket inside the utility room for an electric clothes dryer with a separate 20A MCB.,Electrician,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-002006,windw woodn frame cracked near latch,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004694,need to put new doorbell chime near hall door,Electrician,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001923,wooden cupboard repair in hall,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004062,"Can we book an electrician for annual electrical maintenance? Need all switchboard screws tightened, earthing tested, and ELCB trip button checked.",Electrician,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000851,anna second hand split ac onnu vaangi irukken adha check panni install pannanum,AC Technician,Tanglish,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001766,Our vintage wooden gramophone cabinet lid hinge broke off cleanly from the aged wood; need careful restoration with matching brass screws.,Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006933,Our cafe's outdoor courtyard compound wall needs fresh terracotta exterior coat before weekend event.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007109,Whitewash for PG room,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004084,Looking for someone to add an automatic phase-selector switch to our distribution board so essential lights never go off when one phase drops.,Electrician,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007665,All heavy cots are already folded and stacked aside; we only need painters to finish two bedrooms in pastel beige.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001884,one shelf fell down need re fixing,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007929,Toilet flush tank is leaking at the bottom wall mount where the black rubber bush sits.,Plumber,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005128,"We have shifted to the flat right above ours and need three helpers to move our fridge, washing machine, sofa set, and almirah one floor up.",Helper,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002616,Is full flat floor machine-scrubbing included in the standard 2BHK deep cleaning plan?,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004898,"During power cuts, our inverter turns on only the hall light while the bedroom fans don't get backup power at all.",Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002400,Looking for a carpenter to install a wooden enclosure frame around our wall-mounted UPS battery box with a hinged front door.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004895,The water motor starter box switch sparks badly every time the security uncle turns it on in the morning.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005633,"Need two temporary workers today to carry heavy ice tubs, drink coolers, and folding serving tables up to our rooftop dinner venue.",Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002221,One wooden drawer in our bedside table sticks tightly near the back; looks like the side runner split.,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001903,door stopper broken pls replace,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000409,Pre-summer servicing for 1 ton split AC plus fresh white wrapping tape on outdoor copper pipe.,AC Technician,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005315,Tempo arrived with 35 cartons from Bangalore—need three helpers right away to unload everything and place the boxes room-wise.,Helper,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-005626,Need two boys tomorrow afternoon to clear 60 chairs and 6 buffet counters from our terrace hall and carry them down to the pickup van.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-000064,"Smelly air from AC unit, even after I washed the mesh filters myself.",AC Technician,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007782,Leaking bidet spray pipe,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007532,Old wallpaper in our master bedroom started peeling along the corner; want it removed and walls repainted cream.,Painter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002507,Balcony wash and bird dropping removal.,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007242,Exterior gate black enamel,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000254,How long does complete split AC installation with core cutting take?,AC Technician,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002779,Kindly send upholstery staff for deep dry-vacuuming and stain treatment on our 5-seater fabric sofa.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000356,Please send technician for complete split AC fitting; standard 10-foot copper kit is already in box.,AC Technician,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001487,Please send a carpenter to fit a wooden pelmet box above the master bedroom window to hide the curtain track.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007203,Book painter for pealing wall repair in corridor.,Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005492,Need two helpers tomorrow morning to unpack 24 cartons in our new house and stack the empty boxes cleanly in the garage.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006492,Our kids' playroom walls are full of pencil marks and ball scuffs; want two durable coats of sky blue.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008529,cn u fitt new commode seat,Plumber,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-000249,Can a technician inspect a used window AC before I buy it and install it in my PG room?,AC Technician,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-000284,Require complete AC uninstallation and reinstallation within the same housing complex this Friday.,AC Technician,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001362,Need urgent carpentry repair: our kids' room door lock jammed with the key inside and won't budge either way.,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006667,"Fine plaster hairline cracks near our bedroom cupboard wall need crack-seal compound, putty, and matching cream coat.",Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008003,Clear clogged balcony drain.,Plumber,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-004218,Can an electrician help map out and label all twelve circuit breakers inside our house DB box so family members know what to flip in emergencies?,Electrician,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006767,Our house compound wall facing the main road is sun-faded and needs two coats of weatherproof cream exterior paint.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006482,Flaking ceiling distemper in our utility area needs full scraping and fresh water-based coating.,Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005494,"Urgently require three helpers to unload a tempo loaded with 40 sacks of cement, sand, and boxed tiles at our building entrance.",Helper,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-002793,Looking for someone to clean our 3-seater leather sofa with mild leather cleaner and wipe the wooden base.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-001380,Urgent: main entrance door safety latch jammed in locked state from outside and we cannot get inside the flat.,Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007944,Kindly send a technician tomorrow morning to fit a new brass float valve in our 1000-litre terrace tank.,Plumber,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004763,Naalaiku kaalaila veetu earthing test pannanum computer cabinet la current adikudhu,Electrician,Tanglish,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002628,Do your cleaners bring a step ladder for loft and ceiling cobweb cleaning?,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-007131,Need neat witewash for 1BHK rental flat before moving out.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-002394,Need a carpenter to cut a slot in our wooden desk apron so a clamp-on monitor arm fits securely.,Carpenter,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004472,Garden wall floodlight switch inside the security booth gets red hot whenever the lights run past midnight.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-003926,Ceiling fan stopped suddenly with a faint burning smell,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005470,Could you send two strong people to carry three heavy wooden door deliveries from the tempo at the gate up to our third-floor flat?,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-005709,2 boys needed today evening for house shifting cartons loading,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006369,"Paint is flaking badly near the floor skirting in our drawing room; needs scraping, filling, and matching cream coat.",Painter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006616,Fresh plaster in our newly built guest washroom dry-vanity wall requires waterproof primer and satin emulsion.,Painter,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007074,"Need painter for whitewashing 2 bedrooms, paint will be provided from our side.",Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008486,pls check bathroom floor drain water coming back,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006202,Require two strong workers to carry six unopened flat-pack wardrobe cartons from our apartment porch up to the second floor.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006457,Looking for a meticulous painter to repaint interior window reveals and wall corners chipped during move-in.,Painter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007452,"Pazhaya mirror frame edutha idathula wall paint peel aagiduchu, putty vachu repaint podanum.",Painter,Tanglish,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008038,Fit new overhead tank float,Plumber,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-006174,Looking for two boys to unload 12 cartons of boxed sanitary fittings and ceramic pedestal basins from a tempo into our showroom godown.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-003631,Wall tiles near the gas stove aren't cracked or needing paint; only stuck-on cooking grease needs scrubbing with degreaser.,Cleaning,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-003874,Could you send an electrician to replace a burnt capacitor in our dining hall ceiling fan? It buzzes when switched on but the blades won't turn.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006698,We want decorative denim-brush texture finish painted on our master bedroom wall behind the mirror console.,Painter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-005467,Looking for two boys to unload 25 bags of flour and oil tins from a mini-tempo into our bakery kitchen storeroom.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-001679,Our old Sheesham wood writing desk has a split top board along the glue seam and two sticky wooden side drawers.,Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006677,Can a painter coat our dry utility room walls with waterproof elastomer primer before bringing appliances back?,Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006084,Need one helper just to help me shift a single-door fridge and washing machine across the utility balcony.,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-003283,rendu bedroom la irukura double mattress dust mite vacuum panni steam podunga,Cleaning,Tanglish,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-006895,Intact rosewood bedroom doors need dull old wax stripped and re-coated with satin clear lacquer polish.,Painter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000189,Why does my split AC keep flashing F1 and blowing warm air right after power comes back?,AC Technician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-006584,Book a painter for applying damp-proof undercoat and weather shield primer on our interior balcony-facing wall.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005232,Need two strong helpers to lift an extra-wide L-shaped sectional sofa through the balcony doorway since it won't turn at the main entrance.,Helper,English,Complex,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-004041,Three wall spotlights in our corridor stopped working all at once; the switch still feels normal.,Electrician,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007045,Can we apply two coats of Apex exterior emulsion directly without primer on a previously painted balcony wall?,Painter,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-001704,Please arrange a carpenter to install wooden partition louvers separating our restaurant kitchen pass from the dining hall.,Carpenter,English,Complex,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-008120,Install RO tap adapter under sink,Plumber,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001223,Can a carpenter come today to fix two loose hinges on my daughter's bedroom wardrobe?,Carpenter,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008558,RO purifier ku pudhu inlet tap kitchen sink pakkathula fit pananum,Plumber,Tanglish,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-006756,Should I apply waterproof primer before or after wall putty on newly plastered interior dry walls?,Painter,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007668,"Crayon and ink marks on our study wall soaked right into the flat whitewash, so only repainting can cover them neatly.",Painter,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005591,Need two helpers immediately to shift 30 chairs and 4 long banquet tables into our ground floor hall because the rain ruined our garden plan.,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-000822,ac gas podanum evlo aagum r32 split ac 1.5 ton,AC Technician,Tanglish,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-003330,kitchen exhaust vent grill and gas stove burner side tiles full oil grease,Cleaning,Tanglish,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005695,"Urgent: corporate seminar finished early and we need two helpers immediately to pack up exhibition standees, fold tables, and stack 90 chairs.",Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-005024,Our home inverter fails to charge when grid voltage drops below 180V—want to wire a dedicated stabilizer before the inverter input socket.,Electrician,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004055,Power went off in just the kitchen and utility area; none of the MCBs look tripped on the panel.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008878,Seal leaking geyser pipe union,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004136,"Can an electrician advise if we need a 32A or 40A RCCB for our 2BHK flat, and install the right sensitivity 30mA unit?",Electrician,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-007910,The overhead shower pipe inside the wall seems to be leaking slightly because water drips out around the escutcheon plate.,Plumber,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-004189,Need to install two solar-powered gate pillar lights with backup grid wire hookup just in case of cloudy days.,Electrician,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-004307,Our cafe's outdoor patio string lights shorted out at the main junction box during rain and tripped the shop ELCB.,Electrician,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-008861,Does a plumber fix the non-return valve leaking on a storage geyser water inlet pipe?,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-000162,"Our 2 ton split AC in the dining space blows air at room temperature, outdoor fan runs but compressor is dead.",AC Technician,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002851,Need overnight deep floor degreasing and counter sanitization for our bakery cafe kitchen after closing hours.,Cleaning,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-000633,my split ac gas got over i think cooling very less,AC Technician,English,Simple,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-005871,Need 2 boys for 3 hours to arrange 80 chairs and stage tables for puja,Helper,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006943,Want exterior compound wall and front porch pillars repainted in soft warm grey weather-coat.,Painter,English,Medium,Maintenance,AI-generated,AI-assisted,Validated,False,False
+SR-008141,Backyard sewer inspection chamber is overflowing,Plumber,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001418,Please send a carpenter today evening for repairing a tilted wardrobe shutter and fixing a loose drawer channel.,Carpenter,English,Medium,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-002540,"Need helper-cum-cleaner to sweep our terrace sit-out, wash plastic garden chairs, and mop the indoor lounge.",Cleaning,English,Medium,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006700,Need neat wall primer coat and wallpaper installation for three rolls of striped vinyl along our stairwell.,Painter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-007806,One angle valve under the washbasin is corroded and dripping rust water onto the marble floor.,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-007769,Will a plumber be able to seal a tiny pinhole leak in our exposed copper pipe?,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005563,Rearrange 10 office workstations and move filing cabinets to back cabin.,Helper,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-003870,"After last night's heavy rain, our porch light stopped working and the RCCB trips whenever I flip its switch.",Electrician,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001810,Please depute a carpenter to assemble a flat-pack wooden reception table and mount two wooden brochure racks in our travel office.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001478,Bought a DIY wooden bookshelf ladder and two small hexagonal wall shelves online; looking for quick afternoon fitting.,Carpenter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-008099,Fit new toilet jet spray and holder,Plumber,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001182,Electrician checked our flat's main panel and said the split AC's compressor or inverter PCB is drawing overload current.,AC Technician,English,Complex,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-001332,Can you send a carpenter to check why our wooden chest of drawers tilts forward whenever two drawers are pulled out?,Carpenter,English,Simple,Assistance,AI-generated,AI-assisted,Validated,False,False
+SR-006661,Could you send a decorative painter to apply primer and hang two rolls of geometric wallpaper in our foyer?,Painter,English,Medium,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-001999,fit brass aldrop on back door,Carpenter,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-008119,How soon can you send someone to unclog a completely blocked bathroom floor drain?,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False
+SR-005005,Want to fit a 20A double-pole switch with built-in MCB for our kitchen water boiler—wall wiring only.,Electrician,English,Simple,Installation,AI-generated,AI-assisted,Validated,False,False
+SR-008485,toilet pipe leak,Plumber,English,Simple,Repair,AI-generated,AI-assisted,Validated,False,False

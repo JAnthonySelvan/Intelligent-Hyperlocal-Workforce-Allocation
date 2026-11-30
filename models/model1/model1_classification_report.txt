@@ -1,0 +1,36 @@
+Model 1: TF-IDF + Logistic Regression (Best C=1.0)
+Trained at (UTC): 2026-11-30T14:18:24.454653+00:00
+
+=== Validation Split ===
+Accuracy: 0.9964 | Macro-F1: 0.9962
+               precision    recall  f1-score   support
+
+  Electrician     0.9915    1.0000    0.9957       116
+      Plumber     1.0000    1.0000    1.0000       126
+    Carpenter     1.0000    0.9921    0.9960       127
+     Cleaning     0.9792    0.9895    0.9843        95
+       Helper     1.0000    1.0000    1.0000       101
+      Painter     1.0000    0.9944    0.9972       180
+AC Technician     1.0000    1.0000    1.0000        86
+
+     accuracy                         0.9964       831
+    macro avg     0.9958    0.9966    0.9962       831
+ weighted avg     0.9964    0.9964    0.9964       831
+
+
+=== Test Split ===
+Accuracy: 0.9988 | Macro-F1: 0.9987
+               precision    recall  f1-score   support
+
+  Electrician     1.0000    1.0000    1.0000       116
+      Plumber     1.0000    0.9921    0.9960       126
+    Carpenter     1.0000    1.0000    1.0000       127
+     Cleaning     1.0000    1.0000    1.0000        95
+       Helper     0.9902    1.0000    0.9951       101
+      Painter     1.0000    1.0000    1.0000       180
+AC Technician     1.0000    1.0000    1.0000        86
+
+     accuracy                         0.9988       831
+    macro avg     0.9986    0.9989    0.9987       831
+ weighted avg     0.9988    0.9988    0.9988       831
+
