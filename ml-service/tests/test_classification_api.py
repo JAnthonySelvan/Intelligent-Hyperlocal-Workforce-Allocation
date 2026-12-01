@@ -1,10 +1,10 @@
-"""Integration tests for FastAPI Model 1 & Model 2 endpoints."""
+"""Integration and unit tests for Model 1 Classification & FastAPI service."""
 
 from __future__ import annotations
 
 import sys
-from pathlib import Path
 import warnings
+from pathlib import Path
 
 import pytest
 from fastapi.testclient import TestClient
@@ -15,17 +15,20 @@ if str(ML_SERVICE_ROOT) not in sys.path:
 
 from app.main import app
 from app.services.classification_service import ClassificationService
-from app.services.recommendation_service import RecommendationService
 
 
-def test_health_and_endpoints() -> None:
+def test_health_and_classification_endpoint() -> None:
     with TestClient(app) as client:
         h = client.get("/health")
         assert h.status_code == 200
         h_json = h.json()
         assert h_json["status"] == "ok"
         assert h_json["model1_loaded"] is True
-        assert h_json["model2_loaded"] is True
+        assert "model2_loaded" not in h_json
+
+        # Movie recommendation route must no longer be active
+        removed_res = client.post("/api/ml/recommendations", json={"user_id": 196, "top_k": 5})
+        assert removed_res.status_code == 404
 
         # Model 1 classification remains operational
         c_res = client.post(
@@ -34,50 +37,38 @@ def test_health_and_endpoints() -> None:
         )
         assert c_res.status_code == 200
         c_json = c_res.json()
+        assert c_json["success"] is True
         assert c_json["predicted_category"] == "Electrician"
         assert c_json["status"] == "classified"
         assert c_json["needs_clarification"] is False
-
-        # Model 2 recommendation for known user
-        r_res = client.post(
-            "/api/ml/recommendations",
-            json={"user_id": 196, "top_k": 5},
-        )
-        assert r_res.status_code == 200
-        r_json = r_res.json()
-        assert r_json["success"] is True
-        assert r_json["is_cold_start_user"] is False
-        assert len(r_json["recommendations"]) == 5
-        first = r_json["recommendations"][0]
-        assert {"item_id", "item_title", "content_score", "collaborative_score", "hybrid_score", "reason"}.issubset(
-            first.keys()
-        )
-
-        # Unknown user (cold-start): popular MovieLens items should NOT be marked cold-start items
-        cold_res = client.post(
-            "/api/ml/recommendations",
-            json={"user_id": 999999, "top_k": 3},
-        )
-        assert cold_res.status_code == 200
-        cold_json = cold_res.json()
-        assert cold_json["is_cold_start_user"] is True
-        assert len(cold_json["recommendations"]) == 3
-        assert all(item["is_cold_start"] is False for item in cold_json["recommendations"])
-
-        # Invalid top_k validation
-        bad_res = client.post(
-            "/api/ml/recommendations",
-            json={"user_id": 196, "top_k": 0},
-        )
-        assert bad_res.status_code == 422
+        assert "probabilities" in c_json
+        assert "model_version" in c_json
 
 
 def test_model1_validation_and_edge_cases() -> None:
     with TestClient(app) as client:
-        # Whitespace-only input must be rejected
+        # Empty and whitespace-only inputs must be rejected
         for bad_text in ("   ", "\t\n  ", ""):
             res = client.post("/api/ml/classify", json={"request_text": bad_text})
             assert res.status_code == 422
+
+        # Representative English requests across all 7 categories
+        english_cases = [
+            ("My bedroom ceiling fan is making noise and sparking near the switchboard.", "Electrician"),
+            ("My kitchen tap is leaking badly and water is dripping under the sink.", "Plumber"),
+            ("My wooden main door hinge is loose and the wardrobe drawer is jammed.", "Carpenter"),
+            ("Need deep cleaning and bathroom scrubbing for my 2BHK apartment.", "Cleaning"),
+            ("Need two helpers to shift heavy boxes and furniture to the second floor.", "Helper"),
+            ("Need wall putty and repainting for my living room ceiling and walls.", "Painter"),
+            ("My split AC is not cooling properly and needs gas refilling.", "AC Technician"),
+        ]
+        for text, expected in english_cases:
+            res = client.post("/api/ml/classify", json={"request_text": text})
+            assert res.status_code == 200
+            data = res.json()
+            assert data["predicted_category"] == expected
+            assert data["status"] == "classified"
+            assert data["needs_clarification"] is False
 
         # Normal Tanglish input
         tan_res = client.post(
@@ -122,31 +113,17 @@ def test_model1_validation_and_edge_cases() -> None:
         assert "Plumber" in multi_json["secondary_categories"]
 
 
-def test_model2_invalid_preferred_genres_api() -> None:
-    with TestClient(app) as client:
-        res = client.post(
-            "/api/ml/recommendations",
-            json={"user_id": 999999, "top_k": 3, "preferred_genres": ["Plumbing"]},
-        )
-        assert res.status_code == 200
-        data = res.json()
-        assert data["ignored_genres"] == ["Plumbing"]
-        assert data["validation_message"] is not None
-        assert data["recommendations"][0]["hybrid_score"] == 1.0
-
-
-def test_path_resolution_from_ml_service_dir_and_no_sklearn_warnings(monkeypatch: pytest.MonkeyPatch) -> None:
+def test_path_resolution_from_ml_service_dir_and_no_sklearn_warnings(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
     monkeypatch.chdir(ML_SERVICE_ROOT)
     cls_svc = ClassificationService()
-    rec_svc = RecommendationService()
     with warnings.catch_warnings(record=True) as caught:
         warnings.simplefilter("always")
         cls_svc.load()
-        rec_svc.load()
     sklearn_warnings = [w for w in caught if "InconsistentVersionWarning" in w.category.__name__]
     assert sklearn_warnings == []
     assert cls_svc.model is not None
-    assert rec_svc.recommender is not None
 
     # Missing artifact paths must fail explicitly rather than hiding errors
     missing_cls = ClassificationService(model_path=ML_SERVICE_ROOT / "does_not_exist.joblib")
