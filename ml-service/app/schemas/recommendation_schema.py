@@ -32,4 +32,6 @@ class RecommendationResponse(BaseModel):
     top_k: int
     is_cold_start_user: bool
     model_version: str
+    ignored_genres: list[str] = Field(default_factory=list)
+    validation_message: Optional[str] = None
     recommendations: list[RecommendationItem]

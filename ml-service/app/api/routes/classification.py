@@ -14,5 +14,8 @@ def classify_request(payload: ClassificationRequest, request: Request) -> Classi
     service = getattr(request.app.state, "classification_service", None)
     if service is None or service.model is None:
         raise HTTPException(status_code=503, detail="Classification model is not loaded.")
-    result = service.predict(payload.request_text)
+    try:
+        result = service.predict(payload.request_text)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
     return ClassificationResponse(success=True, **result)

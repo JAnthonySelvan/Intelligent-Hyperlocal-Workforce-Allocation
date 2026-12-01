@@ -64,6 +64,30 @@ class HybridRecommender:
         )
         return self
 
+    def validate_preferred_genres(
+        self,
+        preferred_genres: list[str] | None,
+    ) -> tuple[list[str], list[str]]:
+        """Validate requested genres against known catalog genres (case-insensitive)."""
+        if not preferred_genres:
+            return [], []
+        canonical_map = {g.lower(): g for g in self.content_model_.genre_names_}
+        valid: list[str] = []
+        invalid: list[str] = []
+        seen_valid: set[str] = set()
+        for raw in preferred_genres:
+            cleaned = str(raw).strip()
+            if not cleaned:
+                continue
+            matched = canonical_map.get(cleaned.lower())
+            if matched is not None:
+                if matched not in seen_valid:
+                    valid.append(matched)
+                    seen_valid.add(matched)
+            else:
+                invalid.append(cleaned)
+        return valid, invalid
+
     def recommend_detailed(
         self,
         user_id: int,
@@ -74,6 +98,7 @@ class HybridRecommender:
         uid = int(user_id)
         seen = self.collab_model_.user_seen_.get(uid, set())
         is_cold_user = uid not in self.collab_model_.user_id_to_idx_ or len(seen) == 0
+        valid_genres, _ = self.validate_preferred_genres(preferred_genres)
 
         candidate_mask = np.ones(len(self.item_ids_), dtype=bool)
         if exclude_seen and seen:
@@ -84,8 +109,8 @@ class HybridRecommender:
 
         if is_cold_user:
             pop_scores = self.popularity_model_.score_all_items()
-            if preferred_genres:
-                cb_scores = self.content_model_.score_explicit_genres(preferred_genres)
+            if valid_genres:
+                cb_scores = self.content_model_.score_explicit_genres(valid_genres)
                 cb_norm = _min_max_normalize(cb_scores, candidate_mask)
                 pop_norm = _min_max_normalize(pop_scores, candidate_mask)
                 final_scores = 0.7 * cb_norm + 0.3 * pop_norm
@@ -97,17 +122,18 @@ class HybridRecommender:
 
             cand_idx = np.where(candidate_mask)[0]
             order = cand_idx[np.argsort(-final_scores[cand_idx])[:top_k]]
+            valid_genre_set = {pg.lower() for pg in valid_genres}
             results: list[dict[str, Any]] = []
             for idx in order:
                 iid = int(self.item_ids_[idx])
+                is_cold_item = bool(self.collab_model_.item_interaction_counts_[idx] == 0)
                 matched = []
-                if preferred_genres:
+                if valid_genres:
                     row_vec = self.content_model_.raw_genre_matrix_[idx]
                     matched = [
                         g
-                        for g in self.content_model_.genre_names_
-                        if g.lower() in {pg.lower() for pg in preferred_genres}
-                        and row_vec[self.content_model_.genre_names_.index(g)] > 0
+                        for g_idx, g in enumerate(self.content_model_.genre_names_)
+                        if g.lower() in valid_genre_set and row_vec[g_idx] > 0
                     ]
                 results.append(
                     {
@@ -116,11 +142,11 @@ class HybridRecommender:
                         "content_score": round(float(cb_norm[idx]), 4),
                         "collaborative_score": 0.0,
                         "hybrid_score": round(float(final_scores[idx]), 4),
-                        "is_cold_start": True,
+                        "is_cold_start": is_cold_item,
                         "reason": build_recommendation_reason(
                             is_cold_start_user=True,
                             used_explicit_genres=used_explicit,
-                            is_cold_start_item=self.collab_model_.item_interaction_counts_[idx] == 0,
+                            is_cold_start_item=is_cold_item,
                             content_score=float(cb_norm[idx]),
                             collaborative_score=0.0,
                             matching_genres=matched,
@@ -134,12 +160,17 @@ class HybridRecommender:
         cf_raw, cf_support = self.collab_model_.score_all_items(uid)
 
         cb_norm = _min_max_normalize(cb_raw, candidate_mask)
-        cf_norm = _min_max_normalize(cf_raw, candidate_mask)
+        # Normalize CF predictions strictly over items with actual neighbor support
+        cf_supported_mask = candidate_mask & (cf_raw > 0) & (cf_support > 0)
+        cf_norm = _min_max_normalize(cf_raw, cf_supported_mask)
 
-        # For cold-start items with zero CF interactions, rely on content score
+        # For genuine cold-start items (0 platform interactions), shrink unknown CF signal
+        # toward a neutral 0.5 prior scaled by content match rather than 1.0, so cold items
+        # remain discoverable via content without outranking strongly supported warm items.
         cold_item_mask = self.collab_model_.item_interaction_counts_ == 0
         hybrid_scores = self.alpha * cb_norm + (1.0 - self.alpha) * cf_norm
-        hybrid_scores = np.where(cold_item_mask, cb_norm, hybrid_scores)
+        cold_item_scores = (self.alpha + (1.0 - self.alpha) * 0.5) * cb_norm
+        hybrid_scores = np.where(cold_item_mask, cold_item_scores, hybrid_scores)
 
         cand_idx = np.where(candidate_mask)[0]
         order = cand_idx[np.argsort(-hybrid_scores[cand_idx])[:top_k]]
