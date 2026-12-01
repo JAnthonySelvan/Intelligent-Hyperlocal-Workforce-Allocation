@@ -1,0 +1,11 @@
+{
+  "numeric_imputation": "median",
+  "categorical_imputation": "most_frequent",
+  "categorical_encoding": "OneHotEncoder(handle_unknown='ignore')",
+  "excluded_columns": [
+    "record_id",
+    "booking_scenario_id",
+    "data_source",
+    "final_price"
+  ]
+}

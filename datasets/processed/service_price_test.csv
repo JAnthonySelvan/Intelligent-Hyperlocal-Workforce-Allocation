@@ -1,0 +1,829 @@
+record_id,booking_scenario_id,workflow_type,service_category,task_complexity,expected_duration_hours,distance_km,number_of_workers,urgency,demand_level,worker_experience_years,time_of_day,day_type,location_zone,material_required,final_price,data_source
+SP00003,SCN0766,customer_to_helper,Gardening,Low,2.01,19.52,1,Urgent,Medium,0.35,Morning,Weekday,Semi-Urban,0,595.76,synthetic_rule_based
+SP00008,SCN0371,customer_to_provider,Painter,Low,0.54,24.35,2,Urgent,Medium,9.5,Morning,Weekday,Semi-Urban,0,659.41,synthetic_rule_based
+SP00010,SCN1031,customer_to_provider,Painter,Low,2.31,16.3,1,Normal,Medium,11.78,Afternoon,Weekday,Urban,1,907.93,synthetic_rule_based
+SP00016,SCN0967,provider_to_helper,Loading and Unloading,Medium,3.43,2.52,3,Urgent,High,2.55,Afternoon,Weekday,Urban,0,2936.99,synthetic_rule_based
+SP00018,SCN0617,customer_to_provider,AC Technician,Medium,2.5,19.31,1,Urgent,Low,12.67,Night,Weekday,Urban,0,1867.13,synthetic_rule_based
+SP00025,SCN1088,customer_to_provider,Plumber,Medium,2.28,7.04,1,Normal,Medium,4.88,Afternoon,Weekday,Semi-Urban,0,955.58,synthetic_rule_based
+SP00028,SCN0388,customer_to_provider,Plumber,Medium,2.12,22.94,1,Normal,Low,10.43,Afternoon,Weekend,Urban,0,1197.42,synthetic_rule_based
+SP00036,SCN1137,customer_to_provider,Painter,Medium,1.65,15.54,1,Urgent,Low,3.54,Afternoon,Weekday,Semi-Urban,0,716.96,synthetic_rule_based
+SP00037,SCN0266,customer_to_helper,Loading and Unloading,Medium,3.16,1.91,4,Emergency,Medium,9.07,Night,Weekday,Urban,0,4540.3,synthetic_rule_based
+SP00041,SCN0559,provider_to_helper,Painting Assistance,High,8.9,11.09,4,Normal,Low,8.33,Evening,Weekend,Semi-Urban,0,9133.81,synthetic_rule_based
+SP00047,SCN1010,customer_to_helper,Gardening,Low,2.27,19.45,1,Urgent,Low,5.28,Morning,Weekday,Semi-Urban,1,769.42,synthetic_rule_based
+SP00054,SCN1100,customer_to_helper,Cleaning Assistance,Low,1.76,9.29,1,Urgent,Medium,3.38,Evening,Weekday,Urban,0,563.05,synthetic_rule_based
+SP00061,SCN0860,customer_to_provider,Electrician,Low,1.9,6.1,1,Normal,Low,13.07,Morning,Weekday,Semi-Urban,0,715.25,synthetic_rule_based
+SP00068,SCN0368,provider_to_helper,Loading and Unloading,Medium,3.83,1.57,2,Emergency,Medium,14.11,Afternoon,Weekend,Urban,0,2592.29,synthetic_rule_based
+SP00078,SCN0061,customer_to_helper,General Labour,Low,0.55,22.4,2,Normal,Medium,12.27,Morning,Weekday,Semi-Urban,1,634.66,synthetic_rule_based
+SP00084,SCN0548,customer_to_provider,Cleaning Service,Medium,4.79,1.83,1,Normal,High,13.53,Evening,Weekday,Semi-Urban,0,1864.18,synthetic_rule_based
+SP00085,SCN0650,customer_to_helper,Cleaning Assistance,High,7.56,4.13,2,Urgent,Medium,0.9,Morning,Weekend,Rural,1,4288.29,synthetic_rule_based
+SP00086,SCN0243,customer_to_helper,Gardening,High,9.69,20.68,3,Urgent,Medium,13.62,Afternoon,Weekend,Urban,0,10881.56,synthetic_rule_based
+SP00093,SCN1062,provider_to_helper,Event Setup,High,3.49,18.79,4,Urgent,Low,16.44,Evening,Weekday,Semi-Urban,1,4853.62,synthetic_rule_based
+SP00094,SCN0373,customer_to_helper,Gardening,High,9.5,10.59,2,Normal,High,11.6,Morning,Weekday,Rural,1,5236.91,synthetic_rule_based
+SP00100,SCN0205,provider_to_helper,Loading and Unloading,Medium,2.09,9.8,2,Normal,High,0.11,Night,Weekday,Urban,1,1251.18,synthetic_rule_based
+SP00102,SCN1160,provider_to_helper,Event Setup,Medium,2.12,20.35,1,Urgent,Medium,17.29,Morning,Weekend,Semi-Urban,0,795.49,synthetic_rule_based
+SP00106,SCN0791,provider_to_helper,General Labour,Medium,1.5,9.34,2,Urgent,High,15.85,Morning,Weekday,Semi-Urban,1,902.76,synthetic_rule_based
+SP00107,SCN1146,customer_to_provider,Plumber,Medium,2.45,21.55,1,Normal,High,5.51,Morning,Weekday,Urban,0,1421.17,synthetic_rule_based
+SP00122,SCN0061,customer_to_helper,General Labour,Low,0.87,11.29,3,Normal,Medium,5.2,Morning,Weekend,Semi-Urban,1,694.11,synthetic_rule_based
+SP00136,SCN0922,customer_to_provider,AC Technician,High,6.64,16.59,2,Normal,Medium,10.89,Evening,Weekday,Semi-Urban,0,8168.12,synthetic_rule_based
+SP00141,SCN0885,customer_to_helper,Cleaning Assistance,Low,2.07,21.63,4,Normal,Low,0.78,Evening,Weekday,Urban,0,1931.58,synthetic_rule_based
+SP00156,SCN0471,customer_to_helper,Loading and Unloading,Medium,4.12,19.64,3,Urgent,High,12.66,Morning,Weekday,Rural,0,3600.74,synthetic_rule_based
+SP00159,SCN0217,customer_to_provider,Plumber,Low,0.94,11.5,1,Normal,High,17.94,Afternoon,Weekday,Urban,0,600.42,synthetic_rule_based
+SP00163,SCN0135,customer_to_helper,Event Setup,Medium,2.27,14.45,1,Normal,Low,14.41,Afternoon,Weekday,Urban,0,766.76,synthetic_rule_based
+SP00174,SCN0249,customer_to_provider,Electrician,Medium,3.16,3.97,1,Normal,High,9.11,Afternoon,Weekday,Urban,0,1519.15,synthetic_rule_based
+SP00179,SCN0790,customer_to_provider,Painter,Low,1.73,20.88,1,Normal,Medium,6.43,Evening,Weekend,Urban,1,1128.38,synthetic_rule_based
+SP00190,SCN0542,customer_to_provider,AC Technician,Low,2.24,10.98,1,Normal,Medium,12.64,Evening,Weekday,Semi-Urban,1,1259.87,synthetic_rule_based
+SP00202,SCN0435,customer_to_provider,Carpenter,Medium,2.54,21.27,1,Normal,High,0.22,Afternoon,Weekday,Rural,0,1053.78,synthetic_rule_based
+SP00205,SCN0302,customer_to_provider,Electrician,Medium,1.68,8.76,1,Emergency,Medium,0.48,Afternoon,Weekday,Rural,0,901.16,synthetic_rule_based
+SP00214,SCN0277,provider_to_helper,Construction Assistance,Medium,2.48,20.27,2,Normal,Low,7.7,Morning,Weekend,Urban,1,1588.63,synthetic_rule_based
+SP00215,SCN0464,customer_to_helper,Cleaning Assistance,High,7.9,1.79,2,Urgent,Medium,14.26,Morning,Weekday,Urban,1,5872.15,synthetic_rule_based
+SP00217,SCN0216,customer_to_helper,Loading and Unloading,Medium,4.14,16.84,4,Normal,Medium,6.78,Afternoon,Weekend,Urban,1,4311.61,synthetic_rule_based
+SP00221,SCN0967,provider_to_helper,Loading and Unloading,Medium,5.07,11.57,4,Normal,Medium,2.22,Evening,Weekday,Urban,0,4819.39,synthetic_rule_based
+SP00227,SCN0601,customer_to_helper,Packing Assistance,High,3.57,22.16,3,Normal,Low,0.79,Afternoon,Weekend,Rural,1,2608.11,synthetic_rule_based
+SP00228,SCN0548,customer_to_provider,Cleaning Service,Medium,4.07,12.05,2,Urgent,Medium,6.27,Afternoon,Weekday,Semi-Urban,1,3116.89,synthetic_rule_based
+SP00238,SCN0141,customer_to_helper,Gardening,Medium,4.22,11.12,2,Normal,Low,9.0,Morning,Weekday,Urban,1,2099.25,synthetic_rule_based
+SP00243,SCN0734,customer_to_provider,Painter,Low,1.52,4.48,1,Normal,High,5.56,Night,Weekday,Semi-Urban,1,771.06,synthetic_rule_based
+SP00256,SCN0638,customer_to_provider,Electrician,Medium,3.13,0.6,1,Normal,Low,6.78,Evening,Weekend,Urban,1,1426.43,synthetic_rule_based
+SP00258,SCN0885,customer_to_helper,Cleaning Assistance,Low,2.12,19.93,3,Normal,Medium,13.62,Evening,Weekday,Urban,0,1707.47,synthetic_rule_based
+SP00264,SCN0164,provider_to_helper,Loading and Unloading,Medium,1.88,18.18,5,Normal,High,13.11,Afternoon,Weekday,Semi-Urban,1,2195.51,synthetic_rule_based
+SP00268,SCN0448,customer_to_helper,Cleaning Assistance,Low,1.31,8.33,1,Normal,Medium,9.48,Morning,Weekday,Urban,0,345.91,synthetic_rule_based
+SP00270,SCN1195,provider_to_helper,Painting Assistance,Low,1.59,4.59,1,Normal,Medium,14.17,Afternoon,Weekday,Semi-Urban,1,389.92,synthetic_rule_based
+SP00271,SCN1139,customer_to_provider,Electrician,Low,1.93,5.13,1,Normal,Low,9.43,Morning,Weekday,Urban,0,747.06,synthetic_rule_based
+SP00277,SCN0596,customer_to_provider,Carpenter,Medium,4.37,4.21,1,Normal,High,16.44,Evening,Weekday,Urban,0,2685.24,synthetic_rule_based
+SP00283,SCN0790,customer_to_provider,Painter,Low,0.61,13.56,1,Normal,Medium,4.76,Morning,Weekday,Urban,0,376.3,synthetic_rule_based
+SP00286,SCN1030,customer_to_helper,Gardening,Low,1.6,2.26,1,Emergency,Medium,6.31,Afternoon,Weekday,Rural,1,418.23,synthetic_rule_based
+SP00291,SCN0865,customer_to_provider,Carpenter,Low,0.82,23.24,1,Urgent,Medium,12.88,Morning,Weekday,Rural,0,626.31,synthetic_rule_based
+SP00299,SCN0162,customer_to_helper,Loading and Unloading,Medium,3.68,17.55,1,Urgent,Medium,15.67,Afternoon,Weekday,Semi-Urban,0,1268.55,synthetic_rule_based
+SP00302,SCN0109,customer_to_provider,Electrician,Medium,4.09,13.9,2,Normal,Medium,0.98,Morning,Weekday,Rural,1,2689.24,synthetic_rule_based
+SP00304,SCN0373,customer_to_helper,Gardening,High,6.08,22.13,1,Normal,Medium,16.31,Night,Weekday,Rural,1,2156.88,synthetic_rule_based
+SP00309,SCN1094,customer_to_provider,Electrician,Low,1.09,18.24,1,Urgent,Medium,13.35,Morning,Weekday,Rural,0,644.61,synthetic_rule_based
+SP00320,SCN0246,customer_to_provider,Carpenter,Medium,3.25,6.25,1,Urgent,Medium,13.29,Afternoon,Weekday,Semi-Urban,0,1644.38,synthetic_rule_based
+SP00323,SCN0936,customer_to_helper,Cleaning Assistance,Medium,2.62,0.4,2,Urgent,Medium,17.6,Afternoon,Weekday,Semi-Urban,0,1331.68,synthetic_rule_based
+SP00324,SCN0319,provider_to_helper,Painting Assistance,Low,2.41,10.86,3,Normal,High,3.63,Evening,Weekend,Urban,0,1934.46,synthetic_rule_based
+SP00325,SCN1146,customer_to_provider,Plumber,Medium,3.02,17.42,2,Urgent,Medium,4.3,Evening,Weekday,Urban,0,3363.3,synthetic_rule_based
+SP00327,SCN0135,customer_to_helper,Event Setup,Medium,4.24,8.68,3,Emergency,Low,2.39,Afternoon,Weekend,Urban,0,4351.16,synthetic_rule_based
+SP00340,SCN0371,customer_to_provider,Painter,Low,1.23,12.99,1,Normal,Low,16.79,Afternoon,Weekday,Semi-Urban,1,559.26,synthetic_rule_based
+SP00345,SCN0417,customer_to_provider,Carpenter,High,3.39,3.64,1,Normal,Low,17.14,Afternoon,Weekend,Urban,0,2223.63,synthetic_rule_based
+SP00348,SCN0003,provider_to_helper,General Labour,Medium,3.45,18.32,2,Emergency,Medium,10.64,Afternoon,Weekday,Urban,0,2075.87,synthetic_rule_based
+SP00356,SCN0566,customer_to_helper,Loading and Unloading,Low,1.7,6.73,1,Emergency,Medium,2.28,Night,Weekday,Rural,0,498.49,synthetic_rule_based
+SP00361,SCN0712,customer_to_helper,General Labour,High,4.63,9.72,1,Urgent,Medium,17.57,Morning,Weekday,Urban,1,1766.26,synthetic_rule_based
+SP00366,SCN0742,customer_to_provider,Cleaning Service,High,4.66,21.34,1,Normal,Medium,14.62,Morning,Weekend,Urban,0,2852.29,synthetic_rule_based
+SP00371,SCN0763,customer_to_provider,AC Technician,Medium,2.28,8.93,1,Normal,Low,17.55,Evening,Weekday,Semi-Urban,0,1226.68,synthetic_rule_based
+SP00376,SCN0464,customer_to_helper,Cleaning Assistance,High,6.0,13.74,1,Normal,High,15.6,Morning,Weekend,Urban,0,2604.05,synthetic_rule_based
+SP00382,SCN0686,customer_to_provider,Cleaning Service,Medium,1.93,4.55,1,Normal,High,10.49,Afternoon,Weekday,Semi-Urban,1,831.29,synthetic_rule_based
+SP00384,SCN0560,customer_to_provider,Cleaning Service,High,8.84,20.69,2,Normal,Medium,15.84,Afternoon,Weekend,Semi-Urban,0,8271.73,synthetic_rule_based
+SP00386,SCN0368,provider_to_helper,Loading and Unloading,Medium,2.87,19.81,3,Normal,High,10.66,Morning,Weekday,Urban,1,2495.88,synthetic_rule_based
+SP00387,SCN1070,provider_to_helper,Loading and Unloading,Medium,4.64,20.03,2,Emergency,Low,13.75,Morning,Weekday,Urban,0,3197.44,synthetic_rule_based
+SP00392,SCN0992,provider_to_helper,General Labour,Medium,1.75,17.81,4,Normal,High,7.28,Evening,Weekday,Urban,0,1957.51,synthetic_rule_based
+SP00408,SCN0475,customer_to_provider,Electrician,Medium,2.25,14.23,1,Normal,Low,5.02,Night,Weekend,Semi-Urban,0,1208.0,synthetic_rule_based
+SP00413,SCN0755,customer_to_provider,AC Technician,Medium,2.9,3.54,1,Urgent,Medium,0.07,Morning,Weekday,Semi-Urban,0,1447.88,synthetic_rule_based
+SP00414,SCN0045,customer_to_provider,Painter,Low,0.58,12.48,1,Urgent,Medium,9.12,Night,Weekend,Semi-Urban,0,386.53,synthetic_rule_based
+SP00417,SCN0650,customer_to_helper,Cleaning Assistance,High,5.9,20.78,3,Normal,Low,4.86,Morning,Weekday,Rural,0,4026.91,synthetic_rule_based
+SP00420,SCN1211,customer_to_provider,Carpenter,High,9.71,18.25,1,Normal,Medium,11.87,Morning,Weekend,Urban,1,7084.29,synthetic_rule_based
+SP00425,SCN1062,provider_to_helper,Event Setup,High,3.57,18.36,3,Normal,Medium,3.22,Morning,Weekday,Semi-Urban,0,2928.77,synthetic_rule_based
+SP00430,SCN1100,customer_to_helper,Cleaning Assistance,Low,1.7,1.19,3,Urgent,Medium,13.54,Morning,Weekday,Urban,0,1135.2,synthetic_rule_based
+SP00433,SCN0246,customer_to_provider,Carpenter,Medium,4.49,18.76,1,Normal,Medium,7.93,Afternoon,Weekend,Semi-Urban,1,2274.98,synthetic_rule_based
+SP00440,SCN0712,customer_to_helper,General Labour,High,3.99,10.88,2,Emergency,High,8.35,Night,Weekday,Urban,1,4629.86,synthetic_rule_based
+SP00455,SCN0272,customer_to_provider,AC Technician,Medium,2.88,13.2,1,Emergency,Medium,16.46,Afternoon,Weekday,Urban,0,2231.88,synthetic_rule_based
+SP00456,SCN0142,provider_to_helper,General Labour,Medium,2.8,17.06,5,Normal,Medium,7.15,Afternoon,Weekday,Urban,0,3139.06,synthetic_rule_based
+SP00458,SCN0214,customer_to_provider,Electrician,Medium,1.9,24.6,1,Urgent,High,13.43,Afternoon,Weekend,Semi-Urban,1,1284.41,synthetic_rule_based
+SP00459,SCN0147,provider_to_helper,Event Setup,Low,1.54,12.32,2,Normal,Medium,4.42,Morning,Weekday,Urban,0,728.97,synthetic_rule_based
+SP00463,SCN0959,customer_to_provider,Plumber,Medium,1.96,9.21,1,Urgent,High,17.3,Morning,Weekday,Semi-Urban,0,1139.31,synthetic_rule_based
+SP00464,SCN1137,customer_to_provider,Painter,Medium,3.0,11.93,1,Normal,Medium,14.92,Morning,Weekday,Semi-Urban,1,1305.79,synthetic_rule_based
+SP00465,SCN0402,customer_to_provider,Electrician,Low,0.92,22.53,1,Normal,Medium,17.73,Morning,Weekend,Rural,1,629.62,synthetic_rule_based
+SP00467,SCN0024,customer_to_provider,Painter,High,8.99,8.04,1,Emergency,High,17.85,Afternoon,Weekday,Urban,0,7877.61,synthetic_rule_based
+SP00475,SCN0984,customer_to_provider,Electrician,Low,1.06,15.88,1,Normal,High,4.73,Evening,Weekend,Urban,1,788.48,synthetic_rule_based
+SP00496,SCN0791,provider_to_helper,General Labour,Medium,4.35,5.85,1,Urgent,High,15.37,Morning,Weekday,Semi-Urban,1,1246.42,synthetic_rule_based
+SP00499,SCN0298,customer_to_provider,Carpenter,Medium,4.03,1.58,1,Normal,Low,1.28,Afternoon,Weekend,Semi-Urban,0,1599.63,synthetic_rule_based
+SP00513,SCN1075,customer_to_provider,Electrician,Low,0.99,1.23,2,Urgent,Medium,8.15,Afternoon,Weekday,Urban,1,892.04,synthetic_rule_based
+SP00518,SCN0061,customer_to_helper,General Labour,Low,1.26,1.67,2,Emergency,Low,0.48,Morning,Weekday,Semi-Urban,1,642.51,synthetic_rule_based
+SP00521,SCN1137,customer_to_provider,Painter,Medium,4.06,13.96,1,Urgent,Medium,6.81,Morning,Weekday,Semi-Urban,1,1559.57,synthetic_rule_based
+SP00531,SCN0024,customer_to_provider,Painter,High,6.84,24.86,1,Urgent,Medium,12.25,Afternoon,Weekend,Urban,0,5109.01,synthetic_rule_based
+SP00532,SCN0790,customer_to_provider,Painter,Low,1.17,11.43,1,Normal,High,0.28,Morning,Weekday,Urban,1,596.87,synthetic_rule_based
+SP00536,SCN0365,customer_to_provider,Painter,Low,1.92,1.21,1,Normal,Low,7.12,Night,Weekday,Urban,0,659.03,synthetic_rule_based
+SP00541,SCN0560,customer_to_provider,Cleaning Service,High,3.1,18.48,1,Emergency,High,8.71,Evening,Weekday,Semi-Urban,0,2264.65,synthetic_rule_based
+SP00542,SCN0217,customer_to_provider,Plumber,Low,1.29,5.75,2,Normal,Medium,16.33,Morning,Weekend,Urban,0,1004.57,synthetic_rule_based
+SP00547,SCN0362,customer_to_helper,Packing Assistance,High,5.19,5.84,1,Normal,Low,2.94,Morning,Weekday,Urban,1,1685.2,synthetic_rule_based
+SP00550,SCN0058,provider_to_helper,Cleaning Assistance,High,6.33,1.39,5,Normal,Medium,6.12,Afternoon,Weekend,Urban,0,8394.08,synthetic_rule_based
+SP00554,SCN0763,customer_to_provider,AC Technician,Medium,2.72,0.31,1,Emergency,Low,12.28,Afternoon,Weekend,Semi-Urban,1,1832.97,synthetic_rule_based
+SP00558,SCN0885,customer_to_helper,Cleaning Assistance,Low,2.06,20.57,1,Normal,Medium,7.22,Morning,Weekday,Urban,0,584.75,synthetic_rule_based
+SP00568,SCN1111,customer_to_provider,Painter,High,8.4,0.75,2,Emergency,Medium,15.08,Afternoon,Weekday,Rural,0,8682.42,synthetic_rule_based
+SP00574,SCN0721,customer_to_provider,Carpenter,Medium,3.84,5.26,1,Urgent,Medium,11.65,Morning,Weekday,Semi-Urban,0,1862.57,synthetic_rule_based
+SP00577,SCN0948,customer_to_provider,Painter,Medium,5.49,22.85,1,Emergency,Medium,5.47,Afternoon,Weekend,Urban,1,3631.86,synthetic_rule_based
+SP00578,SCN0373,customer_to_helper,Gardening,High,3.25,2.37,3,Normal,Low,8.56,Evening,Weekend,Rural,0,2079.49,synthetic_rule_based
+SP00585,SCN0318,customer_to_provider,Carpenter,Medium,5.31,18.81,2,Normal,Medium,16.13,Afternoon,Weekend,Semi-Urban,1,5337.81,synthetic_rule_based
+SP00586,SCN0744,customer_to_helper,Cleaning Assistance,Medium,3.54,1.91,2,Normal,Medium,2.83,Morning,Weekend,Semi-Urban,1,1501.34,synthetic_rule_based
+SP00590,SCN0421,provider_to_helper,Event Setup,Low,1.53,10.2,2,Urgent,Medium,13.93,Afternoon,Weekday,Urban,0,860.59,synthetic_rule_based
+SP00594,SCN1094,customer_to_provider,Electrician,Low,0.78,9.64,1,Normal,Medium,17.27,Evening,Weekday,Rural,0,364.52,synthetic_rule_based
+SP00613,SCN0827,provider_to_helper,General Labour,Medium,1.79,18.25,4,Normal,Medium,17.23,Morning,Weekday,Rural,0,1401.19,synthetic_rule_based
+SP00619,SCN0959,customer_to_provider,Plumber,Medium,2.84,2.91,1,Urgent,High,15.5,Evening,Weekday,Semi-Urban,0,1916.5,synthetic_rule_based
+SP00620,SCN0621,customer_to_provider,Carpenter,Medium,3.01,7.5,1,Normal,High,8.35,Afternoon,Weekend,Urban,0,1707.22,synthetic_rule_based
+SP00631,SCN0277,provider_to_helper,Construction Assistance,Medium,4.47,20.24,1,Normal,Medium,15.91,Afternoon,Weekend,Urban,1,1542.63,synthetic_rule_based
+SP00632,SCN1211,customer_to_provider,Carpenter,High,9.83,13.06,1,Normal,Low,12.35,Afternoon,Weekend,Urban,1,6395.62,synthetic_rule_based
+SP00645,SCN0813,customer_to_helper,General Labour,Low,0.79,18.85,1,Normal,Low,16.31,Evening,Weekday,Semi-Urban,0,365.74,synthetic_rule_based
+SP00654,SCN0926,customer_to_provider,Electrician,Low,1.43,12.42,1,Normal,Medium,8.33,Evening,Weekday,Rural,0,592.71,synthetic_rule_based
+SP00664,SCN0272,customer_to_provider,AC Technician,Medium,1.71,1.3,1,Normal,Medium,2.84,Afternoon,Weekend,Urban,0,1016.34,synthetic_rule_based
+SP00667,SCN0621,customer_to_provider,Carpenter,Medium,3.34,8.54,1,Normal,Low,12.71,Morning,Weekday,Urban,0,1366.59,synthetic_rule_based
+SP00671,SCN1160,provider_to_helper,Event Setup,Medium,1.81,20.92,3,Normal,Low,15.96,Morning,Weekday,Semi-Urban,1,1439.92,synthetic_rule_based
+SP00675,SCN1100,customer_to_helper,Cleaning Assistance,Low,1.22,19.0,3,Normal,Medium,0.7,Morning,Weekday,Urban,0,987.6,synthetic_rule_based
+SP00680,SCN1075,customer_to_provider,Electrician,Low,1.64,1.66,1,Urgent,Low,16.17,Evening,Weekday,Urban,1,879.07,synthetic_rule_based
+SP00686,SCN1242,customer_to_helper,Furniture Moving,High,5.33,21.68,2,Emergency,High,3.91,Morning,Weekday,Semi-Urban,0,5533.34,synthetic_rule_based
+SP00691,SCN0040,customer_to_helper,Event Setup,Medium,3.54,17.83,3,Emergency,High,13.1,Morning,Weekday,Urban,1,4415.01,synthetic_rule_based
+SP00696,SCN0371,customer_to_provider,Painter,Low,1.04,16.51,1,Normal,Medium,3.6,Morning,Weekday,Semi-Urban,1,580.78,synthetic_rule_based
+SP00701,SCN0243,customer_to_helper,Gardening,High,7.06,24.83,2,Normal,Medium,16.25,Morning,Weekday,Urban,0,4736.57,synthetic_rule_based
+SP00709,SCN0496,customer_to_provider,Cleaning Service,High,7.87,11.91,1,Normal,Low,1.62,Morning,Weekday,Semi-Urban,0,3019.85,synthetic_rule_based
+SP00711,SCN0512,customer_to_provider,Plumber,Medium,3.43,12.97,1,Normal,Low,2.27,Morning,Weekday,Urban,1,1351.8,synthetic_rule_based
+SP00715,SCN0948,customer_to_provider,Painter,Medium,1.93,0.59,1,Normal,Low,10.78,Evening,Weekday,Urban,0,662.4,synthetic_rule_based
+SP00722,SCN0548,customer_to_provider,Cleaning Service,Medium,3.46,18.92,1,Normal,Low,1.97,Evening,Weekday,Semi-Urban,0,1373.91,synthetic_rule_based
+SP00734,SCN1244,customer_to_provider,Painter,Medium,4.01,2.1,1,Normal,Medium,4.28,Morning,Weekday,Urban,0,1511.43,synthetic_rule_based
+SP00737,SCN0410,customer_to_provider,Carpenter,Low,0.64,9.97,1,Urgent,Low,17.05,Night,Weekend,Urban,0,466.65,synthetic_rule_based
+SP00740,SCN1033,customer_to_helper,Furniture Moving,Medium,3.67,22.47,1,Urgent,Medium,12.7,Morning,Weekend,Semi-Urban,1,1325.01,synthetic_rule_based
+SP00745,SCN0324,customer_to_helper,Event Setup,Low,1.76,13.14,3,Normal,Medium,5.89,Morning,Weekday,Semi-Urban,1,1277.68,synthetic_rule_based
+SP00757,SCN1004,customer_to_helper,Event Setup,High,4.57,6.94,2,Normal,Medium,5.42,Morning,Weekday,Rural,0,2319.87,synthetic_rule_based
+SP00768,SCN0142,provider_to_helper,General Labour,Medium,2.4,4.33,3,Urgent,Medium,14.58,Afternoon,Weekday,Urban,1,1730.41,synthetic_rule_based
+SP00771,SCN0738,customer_to_provider,Cleaning Service,High,7.82,14.34,1,Emergency,Medium,15.48,Afternoon,Weekday,Urban,1,6292.46,synthetic_rule_based
+SP00776,SCN0642,customer_to_provider,Electrician,Low,0.52,4.33,1,Normal,Medium,6.76,Afternoon,Weekday,Urban,1,300.73,synthetic_rule_based
+SP00789,SCN0144,provider_to_helper,Loading and Unloading,High,4.39,1.98,2,Urgent,Medium,16.05,Morning,Weekend,Urban,0,3239.6,synthetic_rule_based
+SP00798,SCN0425,customer_to_helper,Event Setup,High,8.72,10.87,2,Urgent,Medium,2.31,Morning,Weekday,Urban,1,6282.36,synthetic_rule_based
+SP00804,SCN0045,customer_to_provider,Painter,Low,1.79,21.01,1,Urgent,Low,13.37,Morning,Weekday,Semi-Urban,0,825.35,synthetic_rule_based
+SP00815,SCN0324,customer_to_helper,Event Setup,Low,1.39,20.78,2,Normal,Medium,4.81,Afternoon,Weekday,Semi-Urban,1,914.31,synthetic_rule_based
+SP00824,SCN0135,customer_to_helper,Event Setup,Medium,4.29,15.65,4,Normal,High,17.56,Afternoon,Weekday,Urban,1,5891.28,synthetic_rule_based
+SP00825,SCN0230,provider_to_helper,Event Setup,Medium,4.0,24.45,3,Normal,Low,14.95,Morning,Weekday,Urban,0,2729.19,synthetic_rule_based
+SP00829,SCN0083,customer_to_provider,Cleaning Service,Low,2.22,8.97,2,Urgent,Medium,13.7,Afternoon,Weekday,Semi-Urban,0,1505.53,synthetic_rule_based
+SP00830,SCN0164,provider_to_helper,Loading and Unloading,Medium,4.63,1.17,2,Normal,Medium,12.92,Afternoon,Weekend,Semi-Urban,1,2197.99,synthetic_rule_based
+SP00832,SCN1001,customer_to_provider,Cleaning Service,Low,1.76,13.65,1,Normal,High,16.81,Morning,Weekday,Semi-Urban,1,858.2,synthetic_rule_based
+SP00836,SCN0922,customer_to_provider,AC Technician,High,4.44,4.08,2,Normal,Medium,3.32,Morning,Weekday,Semi-Urban,0,5342.2,synthetic_rule_based
+SP00838,SCN0205,provider_to_helper,Loading and Unloading,Medium,2.16,15.02,2,Normal,Low,1.7,Morning,Weekend,Urban,0,1026.85,synthetic_rule_based
+SP00847,SCN0763,customer_to_provider,AC Technician,Medium,5.41,14.24,1,Normal,Low,17.95,Morning,Weekend,Semi-Urban,1,2819.39,synthetic_rule_based
+SP00849,SCN0425,customer_to_helper,Event Setup,High,6.6,16.5,2,Urgent,High,16.03,Afternoon,Weekday,Urban,1,6310.98,synthetic_rule_based
+SP00857,SCN0435,customer_to_provider,Carpenter,Medium,2.39,16.58,1,Normal,Low,15.25,Afternoon,Weekend,Rural,1,1243.94,synthetic_rule_based
+SP00859,SCN0135,customer_to_helper,Event Setup,Medium,4.21,12.37,1,Normal,Medium,2.09,Morning,Weekend,Urban,0,1291.81,synthetic_rule_based
+SP00889,SCN0272,customer_to_provider,AC Technician,Medium,1.85,6.16,1,Urgent,Medium,15.27,Night,Weekday,Urban,1,1501.21,synthetic_rule_based
+SP00898,SCN0144,provider_to_helper,Loading and Unloading,High,7.69,24.18,3,Normal,High,4.73,Evening,Weekend,Urban,1,8098.33,synthetic_rule_based
+SP00902,SCN0933,customer_to_provider,Electrician,Low,1.64,8.12,2,Normal,High,8.14,Evening,Weekday,Urban,0,1503.43,synthetic_rule_based
+SP00909,SCN0239,customer_to_helper,Gardening,Medium,3.85,13.97,3,Normal,Medium,13.73,Afternoon,Weekend,Semi-Urban,0,2955.97,synthetic_rule_based
+SP00922,SCN0496,customer_to_provider,Cleaning Service,High,7.19,18.98,2,Normal,Medium,12.95,Afternoon,Weekday,Semi-Urban,0,6435.35,synthetic_rule_based
+SP00926,SCN0992,provider_to_helper,General Labour,Medium,2.39,17.52,2,Emergency,Medium,8.93,Morning,Weekday,Urban,0,1640.36,synthetic_rule_based
+SP00935,SCN0785,customer_to_provider,Carpenter,Low,2.25,22.09,1,Normal,Medium,17.38,Morning,Weekday,Urban,1,1240.24,synthetic_rule_based
+SP00966,SCN0766,customer_to_helper,Gardening,Low,2.27,4.09,1,Normal,Low,10.49,Morning,Weekend,Semi-Urban,1,550.53,synthetic_rule_based
+SP00973,SCN1160,provider_to_helper,Event Setup,Medium,4.98,23.18,3,Urgent,High,4.13,Afternoon,Weekend,Semi-Urban,1,4713.38,synthetic_rule_based
+SP01000,SCN0721,customer_to_provider,Carpenter,Medium,4.63,14.18,1,Urgent,High,8.24,Night,Weekday,Semi-Urban,0,3172.53,synthetic_rule_based
+SP01005,SCN0103,provider_to_helper,General Labour,Medium,1.73,5.52,4,Normal,High,11.69,Morning,Weekend,Rural,0,1319.66,synthetic_rule_based
+SP01008,SCN0402,customer_to_provider,Electrician,Low,2.1,18.62,2,Urgent,Medium,15.14,Morning,Weekend,Rural,0,1781.16,synthetic_rule_based
+SP01018,SCN0681,provider_to_helper,Construction Assistance,Low,1.75,15.75,3,Normal,Medium,11.27,Morning,Weekday,Urban,0,1332.4,synthetic_rule_based
+SP01019,SCN0481,customer_to_helper,Furniture Moving,Medium,2.77,3.92,3,Urgent,Low,9.5,Morning,Weekday,Urban,0,2350.59,synthetic_rule_based
+SP01030,SCN0277,provider_to_helper,Construction Assistance,Medium,3.86,9.46,1,Normal,High,3.92,Afternoon,Weekday,Urban,1,1113.47,synthetic_rule_based
+SP01035,SCN1010,customer_to_helper,Gardening,Low,2.23,4.26,1,Normal,Medium,3.35,Morning,Weekday,Semi-Urban,0,435.83,synthetic_rule_based
+SP01039,SCN0045,customer_to_provider,Painter,Low,2.3,3.0,1,Normal,Low,17.64,Morning,Weekday,Semi-Urban,1,864.59,synthetic_rule_based
+SP01043,SCN1192,customer_to_helper,Furniture Moving,High,7.34,22.52,1,Normal,Low,17.62,Afternoon,Weekday,Semi-Urban,0,2290.67,synthetic_rule_based
+SP01046,SCN0007,customer_to_provider,Electrician,High,6.97,7.66,1,Urgent,Low,16.95,Morning,Weekend,Semi-Urban,0,4800.79,synthetic_rule_based
+SP01048,SCN0046,customer_to_helper,Event Setup,Medium,3.96,11.9,1,Normal,High,9.98,Morning,Weekend,Urban,1,1453.34,synthetic_rule_based
+SP01058,SCN0734,customer_to_provider,Painter,Low,1.33,16.92,1,Urgent,Medium,6.33,Morning,Weekday,Semi-Urban,1,706.58,synthetic_rule_based
+SP01063,SCN0509,customer_to_provider,Plumber,Low,1.21,17.64,1,Urgent,Medium,10.79,Afternoon,Weekend,Semi-Urban,0,607.7,synthetic_rule_based
+SP01085,SCN0293,provider_to_helper,Loading and Unloading,Medium,3.82,0.78,2,Normal,Medium,3.88,Afternoon,Weekday,Urban,1,1774.12,synthetic_rule_based
+SP01088,SCN0007,customer_to_provider,Electrician,High,4.39,15.71,1,Normal,High,1.68,Evening,Weekday,Semi-Urban,0,2571.6,synthetic_rule_based
+SP01109,SCN0083,customer_to_provider,Cleaning Service,Low,2.34,3.02,2,Normal,Low,15.39,Morning,Weekday,Semi-Urban,0,1189.89,synthetic_rule_based
+SP01112,SCN0898,customer_to_provider,Electrician,Low,0.88,9.44,1,Normal,High,2.97,Evening,Weekday,Rural,0,415.66,synthetic_rule_based
+SP01120,SCN0512,customer_to_provider,Plumber,Medium,2.37,5.22,1,Normal,Low,4.13,Morning,Weekday,Urban,0,997.8,synthetic_rule_based
+SP01126,SCN0318,customer_to_provider,Carpenter,Medium,4.04,18.5,1,Normal,Low,0.03,Evening,Weekday,Semi-Urban,1,1705.55,synthetic_rule_based
+SP01134,SCN1010,customer_to_helper,Gardening,Low,1.04,10.9,2,Normal,Low,17.31,Morning,Weekday,Semi-Urban,0,534.97,synthetic_rule_based
+SP01138,SCN0763,customer_to_provider,AC Technician,Medium,4.48,3.06,1,Urgent,Medium,1.81,Afternoon,Weekday,Semi-Urban,0,2307.59,synthetic_rule_based
+SP01145,SCN0677,customer_to_provider,AC Technician,Medium,3.41,19.07,1,Urgent,High,9.53,Afternoon,Weekday,Urban,1,2512.46,synthetic_rule_based
+SP01150,SCN0959,customer_to_provider,Plumber,Medium,5.09,1.77,1,Normal,High,12.5,Night,Weekday,Semi-Urban,0,2653.79,synthetic_rule_based
+SP01151,SCN1169,customer_to_provider,AC Technician,Low,0.93,12.96,2,Urgent,High,8.62,Evening,Weekday,Semi-Urban,1,1327.22,synthetic_rule_based
+SP01162,SCN0065,customer_to_provider,Cleaning Service,Low,2.5,12.78,1,Urgent,Medium,5.26,Morning,Weekday,Semi-Urban,0,926.79,synthetic_rule_based
+SP01163,SCN1236,customer_to_provider,AC Technician,Low,2.19,8.48,1,Normal,Low,2.03,Afternoon,Weekday,Semi-Urban,1,938.05,synthetic_rule_based
+SP01169,SCN0141,customer_to_helper,Gardening,Medium,5.43,12.92,1,Urgent,Low,13.31,Afternoon,Weekday,Urban,0,1454.61,synthetic_rule_based
+SP01172,SCN0763,customer_to_provider,AC Technician,Medium,3.83,21.75,1,Normal,Low,3.52,Evening,Weekend,Semi-Urban,0,2200.93,synthetic_rule_based
+SP01190,SCN0845,customer_to_helper,Loading and Unloading,Low,1.74,13.46,1,Normal,Medium,16.12,Morning,Weekend,Urban,0,600.81,synthetic_rule_based
+SP01197,SCN1014,customer_to_helper,Loading and Unloading,High,4.15,19.26,2,Normal,High,12.31,Morning,Weekend,Urban,0,2978.29,synthetic_rule_based
+SP01201,SCN1070,provider_to_helper,Loading and Unloading,Medium,2.3,15.0,3,Normal,Low,17.22,Afternoon,Weekday,Urban,1,1614.58,synthetic_rule_based
+SP01238,SCN0921,customer_to_provider,Painter,Medium,5.4,8.89,1,Normal,Low,10.43,Evening,Weekday,Semi-Urban,1,1865.32,synthetic_rule_based
+SP01252,SCN0505,customer_to_provider,Carpenter,High,8.0,13.56,1,Urgent,High,3.21,Morning,Weekday,Urban,1,6028.62,synthetic_rule_based
+SP01259,SCN0040,customer_to_helper,Event Setup,Medium,2.51,8.93,2,Urgent,High,4.4,Night,Weekday,Urban,0,2013.74,synthetic_rule_based
+SP01269,SCN1074,customer_to_provider,AC Technician,Low,1.22,1.26,1,Urgent,Medium,4.89,Afternoon,Weekday,Rural,1,658.14,synthetic_rule_based
+SP01270,SCN0280,customer_to_provider,Plumber,Medium,3.33,2.25,1,Urgent,Low,16.79,Night,Weekday,Urban,1,2142.02,synthetic_rule_based
+SP01272,SCN0677,customer_to_provider,AC Technician,Medium,3.35,23.67,1,Normal,Medium,14.01,Afternoon,Weekend,Urban,0,2143.27,synthetic_rule_based
+SP01277,SCN0776,customer_to_provider,Cleaning Service,High,8.17,24.99,1,Normal,High,3.82,Evening,Weekend,Urban,1,5450.52,synthetic_rule_based
+SP01292,SCN1101,customer_to_helper,Gardening,Medium,3.53,10.05,3,Emergency,Medium,13.62,Evening,Weekday,Urban,0,3719.57,synthetic_rule_based
+SP01324,SCN0578,customer_to_helper,Furniture Moving,Low,1.04,20.36,1,Normal,Medium,2.32,Morning,Weekday,Urban,1,520.62,synthetic_rule_based
+SP01327,SCN0318,customer_to_provider,Carpenter,Medium,2.61,2.33,1,Urgent,Medium,17.55,Morning,Weekday,Semi-Urban,0,1350.09,synthetic_rule_based
+SP01330,SCN0147,provider_to_helper,Event Setup,Low,0.74,15.25,3,Normal,Medium,2.62,Afternoon,Weekend,Urban,0,718.69,synthetic_rule_based
+SP01332,SCN0435,customer_to_provider,Carpenter,Medium,2.06,8.01,1,Normal,Medium,4.89,Night,Weekday,Rural,1,900.61,synthetic_rule_based
+SP01335,SCN0448,customer_to_helper,Cleaning Assistance,Low,2.47,0.69,1,Normal,Low,12.36,Evening,Weekday,Urban,1,556.91,synthetic_rule_based
+SP01342,SCN0791,provider_to_helper,General Labour,Medium,2.9,5.71,5,Normal,Low,5.21,Evening,Weekday,Semi-Urban,1,2521.68,synthetic_rule_based
+SP01345,SCN0478,customer_to_provider,Plumber,Medium,5.37,8.03,1,Normal,Low,16.63,Morning,Weekday,Semi-Urban,0,2083.95,synthetic_rule_based
+SP01359,SCN0083,customer_to_provider,Cleaning Service,Low,1.22,7.53,1,Urgent,Medium,9.92,Night,Weekday,Semi-Urban,0,536.03,synthetic_rule_based
+SP01372,SCN1070,provider_to_helper,Loading and Unloading,Medium,2.34,3.98,1,Normal,Medium,9.76,Evening,Weekday,Urban,1,612.04,synthetic_rule_based
+SP01399,SCN0402,customer_to_provider,Electrician,Low,2.18,15.09,1,Normal,Medium,7.9,Evening,Weekday,Rural,0,830.87,synthetic_rule_based
+SP01411,SCN0650,customer_to_helper,Cleaning Assistance,High,8.31,24.48,1,Normal,Medium,16.37,Evening,Weekend,Rural,1,2566.91,synthetic_rule_based
+SP01420,SCN0058,provider_to_helper,Cleaning Assistance,High,9.86,5.48,2,Normal,Medium,12.26,Morning,Weekend,Urban,1,5816.94,synthetic_rule_based
+SP01421,SCN0065,customer_to_provider,Cleaning Service,Low,0.81,4.23,1,Normal,Medium,4.45,Afternoon,Weekday,Semi-Urban,0,271.66,synthetic_rule_based
+SP01425,SCN0435,customer_to_provider,Carpenter,Medium,1.67,14.59,1,Urgent,High,10.98,Morning,Weekday,Rural,1,1087.55,synthetic_rule_based
+SP01433,SCN1137,customer_to_provider,Painter,Medium,2.12,13.66,1,Normal,Medium,4.74,Morning,Weekend,Semi-Urban,1,933.2,synthetic_rule_based
+SP01437,SCN0727,customer_to_helper,Gardening,Low,2.22,21.8,1,Urgent,Medium,2.51,Evening,Weekday,Urban,1,881.2,synthetic_rule_based
+SP01438,SCN1244,customer_to_provider,Painter,Medium,2.73,12.57,2,Normal,High,4.09,Evening,Weekend,Urban,0,2851.65,synthetic_rule_based
+SP01448,SCN0302,customer_to_provider,Electrician,Medium,3.76,10.75,1,Emergency,High,10.11,Morning,Weekday,Rural,1,2164.85,synthetic_rule_based
+SP01455,SCN1195,provider_to_helper,Painting Assistance,Low,2.3,18.25,2,Normal,Medium,10.56,Afternoon,Weekday,Semi-Urban,0,1058.12,synthetic_rule_based
+SP01465,SCN1070,provider_to_helper,Loading and Unloading,Medium,2.68,4.57,1,Urgent,Medium,5.33,Morning,Weekday,Urban,0,744.79,synthetic_rule_based
+SP01468,SCN0230,provider_to_helper,Event Setup,Medium,2.0,9.85,3,Emergency,Medium,1.59,Evening,Weekday,Urban,0,2006.78,synthetic_rule_based
+SP01469,SCN0560,customer_to_provider,Cleaning Service,High,9.61,4.52,2,Normal,High,5.19,Afternoon,Weekend,Semi-Urban,0,9060.48,synthetic_rule_based
+SP01478,SCN0677,customer_to_provider,AC Technician,Medium,4.78,23.25,1,Normal,High,1.33,Evening,Weekend,Urban,0,3259.01,synthetic_rule_based
+SP01479,SCN0277,provider_to_helper,Construction Assistance,Medium,3.97,15.9,3,Emergency,High,9.37,Morning,Weekday,Urban,1,4718.93,synthetic_rule_based
+SP01489,SCN1070,provider_to_helper,Loading and Unloading,Medium,3.51,6.96,4,Urgent,Medium,7.27,Afternoon,Weekday,Urban,0,3549.67,synthetic_rule_based
+SP01495,SCN0435,customer_to_provider,Carpenter,Medium,4.89,3.21,1,Normal,Low,17.62,Morning,Weekend,Rural,1,1997.01,synthetic_rule_based
+SP01499,SCN0827,provider_to_helper,General Labour,Medium,3.84,6.98,3,Normal,Medium,14.72,Morning,Weekend,Rural,1,1984.06,synthetic_rule_based
+SP01512,SCN1062,provider_to_helper,Event Setup,High,8.45,8.36,1,Normal,Low,15.06,Morning,Weekday,Semi-Urban,1,2616.61,synthetic_rule_based
+SP01518,SCN0141,customer_to_helper,Gardening,Medium,2.12,1.83,2,Normal,High,16.02,Morning,Weekend,Urban,1,1418.49,synthetic_rule_based
+SP01525,SCN1162,customer_to_provider,AC Technician,Medium,1.93,23.55,1,Normal,Medium,14.88,Evening,Weekday,Urban,1,1587.17,synthetic_rule_based
+SP01534,SCN0320,provider_to_helper,Cleaning Assistance,Low,1.99,12.38,2,Urgent,Medium,3.47,Morning,Weekday,Rural,0,935.13,synthetic_rule_based
+SP01544,SCN0686,customer_to_provider,Cleaning Service,Medium,4.0,7.48,2,Normal,Medium,4.16,Afternoon,Weekend,Semi-Urban,1,3068.35,synthetic_rule_based
+SP01547,SCN0217,customer_to_provider,Plumber,Low,1.75,19.74,1,Normal,High,13.65,Afternoon,Weekday,Urban,0,824.03,synthetic_rule_based
+SP01553,SCN0752,customer_to_provider,Painter,Low,2.18,3.13,1,Emergency,Medium,15.66,Afternoon,Weekday,Urban,1,1154.97,synthetic_rule_based
+SP01564,SCN0217,customer_to_provider,Plumber,Low,1.51,17.83,1,Normal,Medium,4.95,Evening,Weekend,Urban,0,877.21,synthetic_rule_based
+SP01568,SCN1031,customer_to_provider,Painter,Low,0.73,3.37,1,Normal,Low,0.25,Morning,Weekend,Urban,0,240.19,synthetic_rule_based
+SP01581,SCN1195,provider_to_helper,Painting Assistance,Low,1.02,18.4,2,Urgent,High,13.32,Morning,Weekday,Semi-Urban,1,766.63,synthetic_rule_based
+SP01582,SCN1033,customer_to_helper,Furniture Moving,Medium,4.52,23.14,2,Urgent,Low,15.92,Morning,Weekday,Semi-Urban,1,2953.68,synthetic_rule_based
+SP01587,SCN1160,provider_to_helper,Event Setup,Medium,3.47,9.28,3,Urgent,Low,2.92,Morning,Weekday,Semi-Urban,1,2226.62,synthetic_rule_based
+SP01596,SCN0445,customer_to_provider,Painter,High,9.98,5.54,1,Normal,Medium,1.61,Morning,Weekday,Urban,0,4669.85,synthetic_rule_based
+SP01597,SCN1031,customer_to_provider,Painter,Low,1.57,20.83,1,Normal,High,0.88,Night,Weekday,Urban,1,967.01,synthetic_rule_based
+SP01600,SCN0948,customer_to_provider,Painter,Medium,1.94,19.79,1,Normal,High,9.67,Morning,Weekend,Urban,1,1162.76,synthetic_rule_based
+SP01610,SCN0791,provider_to_helper,General Labour,Medium,2.33,7.5,4,Emergency,Medium,16.37,Evening,Weekend,Semi-Urban,0,3020.51,synthetic_rule_based
+SP01618,SCN0566,customer_to_helper,Loading and Unloading,Low,0.84,19.28,1,Normal,Low,6.9,Morning,Weekday,Rural,0,344.48,synthetic_rule_based
+SP01621,SCN0373,customer_to_helper,Gardening,High,7.11,19.44,1,Normal,Medium,1.56,Evening,Weekend,Rural,0,1771.31,synthetic_rule_based
+SP01622,SCN1236,customer_to_provider,AC Technician,Low,2.22,6.4,1,Normal,High,8.88,Morning,Weekday,Semi-Urban,0,1039.79,synthetic_rule_based
+SP01626,SCN0451,customer_to_provider,Plumber,High,4.67,3.84,1,Urgent,Low,18.0,Morning,Weekend,Rural,1,2701.03,synthetic_rule_based
+SP01628,SCN0319,provider_to_helper,Painting Assistance,Low,0.84,15.17,2,Normal,Medium,9.4,Morning,Weekday,Urban,1,592.06,synthetic_rule_based
+SP01629,SCN0686,customer_to_provider,Cleaning Service,Medium,1.92,15.87,1,Urgent,High,17.31,Afternoon,Weekend,Semi-Urban,0,1048.85,synthetic_rule_based
+SP01631,SCN0959,customer_to_provider,Plumber,Medium,3.23,19.17,2,Normal,High,4.49,Afternoon,Weekday,Semi-Urban,0,2776.29,synthetic_rule_based
+SP01642,SCN0144,provider_to_helper,Loading and Unloading,High,4.98,11.12,3,Normal,Medium,15.24,Morning,Weekday,Urban,1,4513.0,synthetic_rule_based
+SP01643,SCN1101,customer_to_helper,Gardening,Medium,2.19,4.08,3,Normal,Low,8.26,Afternoon,Weekend,Urban,0,1541.02,synthetic_rule_based
+SP01644,SCN0617,customer_to_provider,AC Technician,Medium,3.88,4.63,1,Normal,Medium,12.98,Morning,Weekday,Urban,0,2188.84,synthetic_rule_based
+SP01648,SCN1075,customer_to_provider,Electrician,Low,0.88,17.41,1,Urgent,Low,14.62,Evening,Weekend,Urban,0,588.85,synthetic_rule_based
+SP01672,SCN1033,customer_to_helper,Furniture Moving,Medium,3.85,4.36,2,Urgent,Low,17.07,Morning,Weekday,Semi-Urban,0,2021.25,synthetic_rule_based
+SP01673,SCN1236,customer_to_provider,AC Technician,Low,0.96,4.73,1,Normal,Low,6.08,Morning,Weekend,Semi-Urban,1,491.08,synthetic_rule_based
+SP01681,SCN0373,customer_to_helper,Gardening,High,5.24,6.4,2,Emergency,Low,17.14,Evening,Weekend,Rural,1,4135.99,synthetic_rule_based
+SP01692,SCN0293,provider_to_helper,Loading and Unloading,Medium,4.06,24.79,5,Normal,High,11.02,Evening,Weekday,Urban,0,5191.36,synthetic_rule_based
+SP01695,SCN0410,customer_to_provider,Carpenter,Low,0.69,20.33,1,Emergency,Low,9.4,Morning,Weekend,Urban,0,585.14,synthetic_rule_based
+SP01706,SCN0147,provider_to_helper,Event Setup,Low,2.08,5.93,3,Urgent,Medium,5.21,Afternoon,Weekend,Urban,0,1653.25,synthetic_rule_based
+SP01710,SCN0302,customer_to_provider,Electrician,Medium,2.76,8.66,1,Urgent,Medium,9.2,Evening,Weekday,Rural,1,1247.1,synthetic_rule_based
+SP01724,SCN0968,customer_to_helper,Cleaning Assistance,Medium,4.43,18.97,2,Normal,High,13.31,Evening,Weekday,Rural,1,2162.9,synthetic_rule_based
+SP01726,SCN0992,provider_to_helper,General Labour,Medium,4.56,18.15,3,Normal,Low,3.66,Evening,Weekend,Urban,1,3086.21,synthetic_rule_based
+SP01727,SCN0293,provider_to_helper,Loading and Unloading,Medium,3.26,7.02,3,Urgent,High,4.56,Evening,Weekday,Urban,0,2909.71,synthetic_rule_based
+SP01729,SCN1070,provider_to_helper,Loading and Unloading,Medium,4.01,10.02,5,Emergency,Medium,8.73,Afternoon,Weekday,Urban,1,5559.49,synthetic_rule_based
+SP01737,SCN0342,provider_to_helper,Loading and Unloading,Low,2.2,11.36,2,Emergency,Medium,17.87,Evening,Weekday,Urban,0,1397.58,synthetic_rule_based
+SP01746,SCN0621,customer_to_provider,Carpenter,Medium,5.36,6.82,1,Normal,Low,4.94,Afternoon,Weekday,Urban,1,2387.5,synthetic_rule_based
+SP01772,SCN0007,customer_to_provider,Electrician,High,5.55,23.01,1,Normal,Low,14.83,Evening,Weekday,Semi-Urban,0,3176.73,synthetic_rule_based
+SP01776,SCN0083,customer_to_provider,Cleaning Service,Low,1.25,24.66,1,Urgent,High,7.33,Afternoon,Weekday,Semi-Urban,0,761.19,synthetic_rule_based
+SP01785,SCN0959,customer_to_provider,Plumber,Medium,4.81,9.77,1,Urgent,Medium,7.83,Morning,Weekend,Semi-Urban,0,2449.36,synthetic_rule_based
+SP01786,SCN0596,customer_to_provider,Carpenter,Medium,4.61,0.72,2,Normal,Low,4.93,Morning,Weekday,Urban,0,3702.57,synthetic_rule_based
+SP01787,SCN0266,customer_to_helper,Loading and Unloading,Medium,2.59,17.26,2,Normal,Medium,6.1,Afternoon,Weekend,Urban,0,1512.45,synthetic_rule_based
+SP01788,SCN0376,customer_to_provider,Carpenter,Low,2.34,8.93,1,Emergency,High,11.1,Morning,Weekday,Semi-Urban,1,1453.71,synthetic_rule_based
+SP01791,SCN0509,customer_to_provider,Plumber,Low,2.18,20.58,2,Normal,Medium,9.48,Morning,Weekday,Semi-Urban,1,1801.09,synthetic_rule_based
+SP01792,SCN0603,provider_to_helper,Loading and Unloading,Low,2.28,7.88,6,Normal,High,3.08,Evening,Weekday,Urban,0,3069.88,synthetic_rule_based
+SP01799,SCN1001,customer_to_provider,Cleaning Service,Low,1.85,8.84,1,Normal,Medium,7.04,Morning,Weekday,Semi-Urban,1,758.26,synthetic_rule_based
+SP01800,SCN0445,customer_to_provider,Painter,High,9.72,2.91,1,Normal,High,9.68,Afternoon,Weekend,Urban,0,6275.09,synthetic_rule_based
+SP01801,SCN0318,customer_to_provider,Carpenter,Medium,2.33,21.4,1,Normal,Medium,10.36,Morning,Weekday,Semi-Urban,0,1161.27,synthetic_rule_based
+SP01812,SCN0058,provider_to_helper,Cleaning Assistance,High,6.11,19.46,1,Normal,High,9.74,Afternoon,Weekday,Urban,0,2007.49,synthetic_rule_based
+SP01824,SCN1002,customer_to_helper,Gardening,Medium,3.99,16.87,4,Normal,Low,5.72,Morning,Weekend,Urban,0,3514.11,synthetic_rule_based
+SP01826,SCN1088,customer_to_provider,Plumber,Medium,4.84,2.73,1,Normal,Medium,0.25,Morning,Weekday,Semi-Urban,0,1692.15,synthetic_rule_based
+SP01831,SCN1001,customer_to_provider,Cleaning Service,Low,1.15,10.35,1,Urgent,High,3.64,Morning,Weekend,Semi-Urban,0,590.55,synthetic_rule_based
+SP01833,SCN1033,customer_to_helper,Furniture Moving,Medium,2.55,14.63,1,Urgent,Medium,11.73,Morning,Weekend,Semi-Urban,0,831.11,synthetic_rule_based
+SP01835,SCN0763,customer_to_provider,AC Technician,Medium,2.38,17.66,1,Emergency,Medium,12.12,Afternoon,Weekday,Semi-Urban,0,1857.62,synthetic_rule_based
+SP01836,SCN0376,customer_to_provider,Carpenter,Low,2.37,13.67,1,Normal,Medium,3.97,Night,Weekday,Semi-Urban,1,1031.74,synthetic_rule_based
+SP01849,SCN0135,customer_to_helper,Event Setup,Medium,2.54,19.87,2,Normal,Medium,6.05,Morning,Weekend,Urban,0,1651.97,synthetic_rule_based
+SP01855,SCN0239,customer_to_helper,Gardening,Medium,2.93,3.57,1,Normal,High,8.15,Afternoon,Weekday,Semi-Urban,1,749.42,synthetic_rule_based
+SP01856,SCN1242,customer_to_helper,Furniture Moving,High,6.64,11.87,1,Normal,Medium,9.17,Night,Weekend,Semi-Urban,0,2611.03,synthetic_rule_based
+SP01865,SCN0630,provider_to_helper,General Labour,Low,1.17,5.88,4,Normal,Medium,12.66,Afternoon,Weekend,Urban,0,979.57,synthetic_rule_based
+SP01871,SCN0243,customer_to_helper,Gardening,High,5.22,6.71,1,Emergency,Medium,2.15,Night,Weekday,Urban,0,2290.14,synthetic_rule_based
+SP01885,SCN0560,customer_to_provider,Cleaning Service,High,7.69,21.81,2,Normal,Low,16.54,Afternoon,Weekday,Semi-Urban,0,6525.65,synthetic_rule_based
+SP01898,SCN0319,provider_to_helper,Painting Assistance,Low,2.41,4.99,5,Urgent,High,2.2,Afternoon,Weekend,Urban,0,3382.16,synthetic_rule_based
+SP01900,SCN0060,customer_to_helper,Furniture Moving,Low,1.71,24.34,2,Normal,High,10.15,Evening,Weekday,Urban,1,1387.98,synthetic_rule_based
+SP01901,SCN0499,provider_to_helper,Loading and Unloading,Medium,1.54,3.15,3,Normal,Medium,17.22,Afternoon,Weekday,Semi-Urban,0,923.65,synthetic_rule_based
+SP01902,SCN0984,customer_to_provider,Electrician,Low,0.75,5.1,2,Normal,Medium,2.28,Afternoon,Weekday,Urban,0,567.38,synthetic_rule_based
+SP01904,SCN0601,customer_to_helper,Packing Assistance,High,6.19,6.6,2,Normal,Medium,13.03,Night,Weekday,Rural,0,3247.92,synthetic_rule_based
+SP01927,SCN0596,customer_to_provider,Carpenter,Medium,3.01,21.68,1,Normal,Medium,15.98,Morning,Weekday,Urban,0,1782.87,synthetic_rule_based
+SP01948,SCN0984,customer_to_provider,Electrician,Low,1.26,6.03,1,Normal,Low,14.92,Evening,Weekday,Urban,1,704.58,synthetic_rule_based
+SP01949,SCN0031,customer_to_helper,General Labour,Low,0.97,5.9,1,Urgent,Medium,8.23,Night,Weekend,Urban,0,289.52,synthetic_rule_based
+SP01952,SCN0284,customer_to_helper,Packing Assistance,Medium,4.49,2.32,1,Normal,High,2.74,Evening,Weekday,Urban,0,1230.23,synthetic_rule_based
+SP01956,SCN1236,customer_to_provider,AC Technician,Low,1.55,0.4,1,Normal,Low,1.14,Afternoon,Weekend,Semi-Urban,0,627.72,synthetic_rule_based
+SP01957,SCN0763,customer_to_provider,AC Technician,Medium,3.11,13.7,1,Normal,Low,6.34,Afternoon,Weekday,Semi-Urban,0,1506.15,synthetic_rule_based
+SP01972,SCN0388,customer_to_provider,Plumber,Medium,3.31,8.23,1,Normal,Medium,4.25,Morning,Weekday,Urban,0,1469.66,synthetic_rule_based
+SP01984,SCN1075,customer_to_provider,Electrician,Low,2.06,2.67,1,Normal,High,15.68,Afternoon,Weekday,Urban,0,969.3,synthetic_rule_based
+SP01988,SCN1217,customer_to_provider,Painter,High,9.05,18.7,2,Normal,High,3.77,Morning,Weekday,Urban,0,9654.85,synthetic_rule_based
+SP01994,SCN0885,customer_to_helper,Cleaning Assistance,Low,2.09,1.05,1,Normal,Medium,1.04,Morning,Weekend,Urban,0,449.05,synthetic_rule_based
+SP01999,SCN1169,customer_to_provider,AC Technician,Low,1.47,13.66,1,Normal,Medium,7.06,Afternoon,Weekday,Semi-Urban,1,881.15,synthetic_rule_based
+SP02004,SCN0933,customer_to_provider,Electrician,Low,1.78,10.0,2,Normal,Medium,1.25,Morning,Weekday,Urban,0,1376.67,synthetic_rule_based
+SP02007,SCN0135,customer_to_helper,Event Setup,Medium,2.08,13.19,1,Normal,Low,2.61,Morning,Weekday,Urban,0,547.75,synthetic_rule_based
+SP02011,SCN0790,customer_to_provider,Painter,Low,0.83,18.92,1,Normal,Medium,0.81,Morning,Weekend,Urban,0,504.55,synthetic_rule_based
+SP02016,SCN0471,customer_to_helper,Loading and Unloading,Medium,2.51,21.34,1,Normal,Low,13.52,Afternoon,Weekend,Rural,1,741.37,synthetic_rule_based
+SP02024,SCN0568,provider_to_helper,Cleaning Assistance,Low,2.05,10.86,1,Normal,High,2.58,Evening,Weekday,Semi-Urban,1,596.07,synthetic_rule_based
+SP02026,SCN0596,customer_to_provider,Carpenter,Medium,5.3,14.76,1,Normal,Medium,0.59,Afternoon,Weekday,Urban,0,2340.58,synthetic_rule_based
+SP02030,SCN0040,customer_to_helper,Event Setup,Medium,1.64,7.1,3,Urgent,Medium,11.62,Evening,Weekday,Urban,0,1579.96,synthetic_rule_based
+SP02033,SCN0249,customer_to_provider,Electrician,Medium,1.69,15.49,1,Normal,Medium,15.11,Morning,Weekend,Urban,0,1024.1,synthetic_rule_based
+SP02042,SCN0320,provider_to_helper,Cleaning Assistance,Low,2.22,7.83,2,Urgent,High,16.78,Morning,Weekday,Rural,1,990.97,synthetic_rule_based
+SP02045,SCN0448,customer_to_helper,Cleaning Assistance,Low,2.49,15.41,1,Urgent,High,7.95,Morning,Weekend,Urban,1,851.25,synthetic_rule_based
+SP02050,SCN0329,customer_to_helper,Loading and Unloading,Low,0.71,2.84,2,Normal,Medium,8.14,Evening,Weekday,Rural,0,239.24,synthetic_rule_based
+SP02060,SCN0007,customer_to_provider,Electrician,High,7.41,0.84,1,Normal,Medium,5.99,Night,Weekday,Semi-Urban,0,4600.66,synthetic_rule_based
+SP02068,SCN0481,customer_to_helper,Furniture Moving,Medium,2.6,11.95,2,Urgent,Medium,16.82,Afternoon,Weekend,Urban,0,1984.41,synthetic_rule_based
+SP02069,SCN0144,provider_to_helper,Loading and Unloading,High,3.09,4.56,2,Emergency,High,13.31,Afternoon,Weekday,Urban,0,3095.41,synthetic_rule_based
+SP02070,SCN0388,customer_to_provider,Plumber,Medium,3.71,4.93,1,Normal,Low,8.3,Morning,Weekday,Urban,0,1593.75,synthetic_rule_based
+SP02074,SCN0921,customer_to_provider,Painter,Medium,3.56,17.53,1,Normal,Low,2.28,Afternoon,Weekday,Semi-Urban,0,1258.45,synthetic_rule_based
+SP02075,SCN0505,customer_to_provider,Carpenter,High,9.26,4.72,1,Urgent,Medium,17.4,Morning,Weekend,Urban,0,7102.75,synthetic_rule_based
+SP02077,SCN0293,provider_to_helper,Loading and Unloading,Medium,4.59,15.06,2,Normal,Medium,14.71,Night,Weekend,Urban,1,2774.11,synthetic_rule_based
+SP02078,SCN0164,provider_to_helper,Loading and Unloading,Medium,3.27,17.53,2,Normal,High,3.5,Morning,Weekend,Semi-Urban,0,1748.93,synthetic_rule_based
+SP02080,SCN0686,customer_to_provider,Cleaning Service,Medium,4.23,7.79,1,Normal,Medium,3.45,Morning,Weekday,Semi-Urban,0,1442.96,synthetic_rule_based
+SP02083,SCN0214,customer_to_provider,Electrician,Medium,5.13,9.59,1,Urgent,Low,15.36,Morning,Weekend,Semi-Urban,1,2581.24,synthetic_rule_based
+SP02091,SCN0752,customer_to_provider,Painter,Low,2.14,12.1,1,Normal,Medium,10.45,Morning,Weekday,Urban,0,870.0,synthetic_rule_based
+SP02103,SCN0471,customer_to_helper,Loading and Unloading,Medium,1.54,17.28,2,Normal,Low,0.77,Afternoon,Weekday,Rural,1,874.64,synthetic_rule_based
+SP02115,SCN1169,customer_to_provider,AC Technician,Low,2.05,4.22,1,Normal,Low,11.55,Night,Weekend,Semi-Urban,1,1116.17,synthetic_rule_based
+SP02118,SCN0284,customer_to_helper,Packing Assistance,Medium,1.95,21.48,2,Urgent,Low,13.59,Afternoon,Weekday,Urban,0,1389.14,synthetic_rule_based
+SP02120,SCN1242,customer_to_helper,Furniture Moving,High,7.57,11.04,1,Normal,High,2.01,Morning,Weekday,Semi-Urban,0,2605.88,synthetic_rule_based
+SP02127,SCN0933,customer_to_provider,Electrician,Low,2.49,12.58,1,Urgent,Low,9.81,Afternoon,Weekday,Urban,0,1149.92,synthetic_rule_based
+SP02129,SCN0549,customer_to_helper,Cleaning Assistance,Medium,1.82,23.04,2,Urgent,Medium,3.1,Afternoon,Weekday,Urban,0,1188.07,synthetic_rule_based
+SP02145,SCN0451,customer_to_provider,Plumber,High,9.82,18.22,1,Urgent,Low,1.52,Afternoon,Weekday,Rural,1,4643.69,synthetic_rule_based
+SP02147,SCN0040,customer_to_helper,Event Setup,Medium,5.26,19.76,1,Normal,Medium,11.86,Evening,Weekday,Urban,1,1834.62,synthetic_rule_based
+SP02160,SCN0254,customer_to_provider,Carpenter,Low,2.3,0.71,1,Normal,Medium,10.95,Night,Weekday,Urban,0,1109.43,synthetic_rule_based
+SP02164,SCN1030,customer_to_helper,Gardening,Low,2.25,21.04,1,Normal,Medium,10.11,Afternoon,Weekend,Rural,0,607.92,synthetic_rule_based
+SP02167,SCN0677,customer_to_provider,AC Technician,Medium,1.83,1.93,1,Urgent,Low,1.73,Afternoon,Weekend,Urban,1,1033.37,synthetic_rule_based
+SP02171,SCN0638,customer_to_provider,Electrician,Medium,2.78,22.45,1,Normal,Low,7.4,Evening,Weekday,Urban,0,1528.88,synthetic_rule_based
+SP02172,SCN0968,customer_to_helper,Cleaning Assistance,Medium,3.28,21.76,2,Normal,Medium,12.62,Evening,Weekday,Rural,0,1444.03,synthetic_rule_based
+SP02174,SCN0766,customer_to_helper,Gardening,Low,1.52,18.1,1,Normal,Low,9.85,Morning,Weekday,Semi-Urban,0,410.27,synthetic_rule_based
+SP02175,SCN0060,customer_to_helper,Furniture Moving,Low,1.1,5.92,2,Normal,Low,12.37,Afternoon,Weekend,Urban,0,634.4,synthetic_rule_based
+SP02176,SCN0243,customer_to_helper,Gardening,High,4.69,10.98,2,Normal,Medium,17.2,Evening,Weekday,Urban,0,2860.6,synthetic_rule_based
+SP02177,SCN0388,customer_to_provider,Plumber,Medium,3.11,0.82,1,Emergency,Low,5.93,Morning,Weekday,Urban,0,1531.6,synthetic_rule_based
+SP02178,SCN0776,customer_to_provider,Cleaning Service,High,4.57,5.66,1,Normal,Medium,3.77,Afternoon,Weekday,Urban,0,1933.74,synthetic_rule_based
+SP02181,SCN0898,customer_to_provider,Electrician,Low,0.51,1.82,1,Normal,Low,15.16,Night,Weekend,Rural,0,215.97,synthetic_rule_based
+SP02183,SCN0845,customer_to_helper,Loading and Unloading,Low,1.79,10.72,2,Normal,Medium,17.0,Evening,Weekday,Urban,0,913.6,synthetic_rule_based
+SP02190,SCN0992,provider_to_helper,General Labour,Medium,1.77,17.85,3,Normal,Medium,6.65,Morning,Weekday,Urban,1,1430.15,synthetic_rule_based
+SP02193,SCN1211,customer_to_provider,Carpenter,High,9.27,18.14,1,Normal,Medium,9.53,Morning,Weekday,Urban,0,5498.86,synthetic_rule_based
+SP02196,SCN0216,customer_to_helper,Loading and Unloading,Medium,5.38,1.63,2,Normal,Medium,11.84,Morning,Weekday,Urban,1,2570.28,synthetic_rule_based
+SP02198,SCN0548,customer_to_provider,Cleaning Service,Medium,5.08,15.55,1,Normal,High,14.55,Morning,Weekday,Semi-Urban,0,2174.71,synthetic_rule_based
+SP02206,SCN0860,customer_to_provider,Electrician,Low,0.99,7.1,2,Normal,Medium,9.85,Evening,Weekday,Semi-Urban,0,673.26,synthetic_rule_based
+SP02207,SCN0742,customer_to_provider,Cleaning Service,High,9.95,12.42,1,Normal,High,12.33,Morning,Weekday,Urban,0,6001.23,synthetic_rule_based
+SP02211,SCN0560,customer_to_provider,Cleaning Service,High,7.92,5.1,1,Urgent,Low,14.37,Afternoon,Weekday,Semi-Urban,0,4352.84,synthetic_rule_based
+SP02219,SCN0319,provider_to_helper,Painting Assistance,Low,1.54,20.25,2,Emergency,Medium,15.29,Evening,Weekday,Urban,1,1196.87,synthetic_rule_based
+SP02224,SCN0217,customer_to_provider,Plumber,Low,2.12,8.46,1,Urgent,High,13.02,Afternoon,Weekday,Urban,0,1247.58,synthetic_rule_based
+SP02229,SCN0621,customer_to_provider,Carpenter,Medium,3.67,7.76,1,Normal,Medium,0.18,Afternoon,Weekday,Urban,1,1726.61,synthetic_rule_based
+SP02230,SCN0329,customer_to_helper,Loading and Unloading,Low,2.22,23.79,4,Normal,Medium,5.35,Morning,Weekend,Rural,1,1875.63,synthetic_rule_based
+SP02239,SCN0968,customer_to_helper,Cleaning Assistance,Medium,1.73,1.37,2,Normal,High,14.24,Evening,Weekday,Rural,0,741.28,synthetic_rule_based
+SP02243,SCN0734,customer_to_provider,Painter,Low,0.98,22.54,1,Normal,Medium,1.8,Morning,Weekday,Semi-Urban,0,586.32,synthetic_rule_based
+SP02247,SCN0080,customer_to_helper,Event Setup,High,9.13,9.9,2,Emergency,High,12.34,Afternoon,Weekend,Rural,0,8697.88,synthetic_rule_based
+SP02251,SCN1101,customer_to_helper,Gardening,Medium,3.47,16.35,1,Urgent,Low,6.75,Night,Weekday,Urban,0,1275.56,synthetic_rule_based
+SP02254,SCN0280,customer_to_provider,Plumber,Medium,3.62,16.25,1,Normal,High,17.41,Morning,Weekday,Urban,1,2164.74,synthetic_rule_based
+SP02272,SCN0230,provider_to_helper,Event Setup,Medium,4.49,13.73,1,Normal,Low,4.14,Night,Weekday,Urban,1,1368.36,synthetic_rule_based
+SP02273,SCN1198,customer_to_provider,Electrician,Medium,4.23,17.16,1,Urgent,High,17.94,Afternoon,Weekday,Semi-Urban,0,2602.53,synthetic_rule_based
+SP02280,SCN0481,customer_to_helper,Furniture Moving,Medium,2.86,9.54,1,Normal,Medium,8.83,Evening,Weekday,Urban,0,879.55,synthetic_rule_based
+SP02284,SCN0410,customer_to_provider,Carpenter,Low,0.86,10.6,2,Urgent,Medium,13.18,Afternoon,Weekday,Urban,1,993.74,synthetic_rule_based
+SP02288,SCN1094,customer_to_provider,Electrician,Low,1.62,24.48,1,Normal,Medium,17.77,Morning,Weekend,Rural,0,979.38,synthetic_rule_based
+SP02293,SCN0921,customer_to_provider,Painter,Medium,2.64,8.28,1,Urgent,Medium,14.76,Afternoon,Weekday,Semi-Urban,0,1156.17,synthetic_rule_based
+SP02296,SCN0080,customer_to_helper,Event Setup,High,7.48,20.19,4,Emergency,Low,17.88,Morning,Weekday,Rural,0,9105.51,synthetic_rule_based
+SP02297,SCN0103,provider_to_helper,General Labour,Medium,1.85,7.45,3,Normal,High,9.28,Morning,Weekend,Rural,1,1088.93,synthetic_rule_based
+SP02301,SCN0752,customer_to_provider,Painter,Low,0.62,15.41,2,Normal,Medium,15.99,Afternoon,Weekday,Urban,0,581.85,synthetic_rule_based
+SP02309,SCN1162,customer_to_provider,AC Technician,Medium,2.12,19.14,1,Normal,High,9.53,Night,Weekend,Urban,1,1712.89,synthetic_rule_based
+SP02312,SCN0584,provider_to_helper,General Labour,Medium,2.36,2.27,3,Normal,High,0.53,Afternoon,Weekday,Rural,0,1026.83,synthetic_rule_based
+SP02317,SCN0559,provider_to_helper,Painting Assistance,High,6.17,21.38,3,Normal,Medium,0.55,Morning,Weekday,Semi-Urban,1,4484.03,synthetic_rule_based
+SP02319,SCN0603,provider_to_helper,Loading and Unloading,Low,0.67,15.15,3,Normal,Medium,13.03,Evening,Weekday,Urban,0,639.27,synthetic_rule_based
+SP02321,SCN0085,provider_to_helper,Event Setup,High,3.05,11.13,4,Normal,Medium,8.06,Morning,Weekday,Semi-Urban,0,3276.35,synthetic_rule_based
+SP02323,SCN0284,customer_to_helper,Packing Assistance,Medium,5.38,5.63,2,Normal,High,0.27,Evening,Weekday,Urban,1,2779.37,synthetic_rule_based
+SP02324,SCN0566,customer_to_helper,Loading and Unloading,Low,1.0,3.62,1,Normal,Low,10.59,Afternoon,Weekday,Rural,1,249.78,synthetic_rule_based
+SP02331,SCN1169,customer_to_provider,AC Technician,Low,2.18,16.77,1,Normal,Low,11.33,Afternoon,Weekday,Semi-Urban,0,1056.77,synthetic_rule_based
+SP02338,SCN0214,customer_to_provider,Electrician,Medium,4.94,0.38,1,Normal,Low,7.69,Afternoon,Weekend,Semi-Urban,1,2053.57,synthetic_rule_based
+SP02352,SCN0217,customer_to_provider,Plumber,Low,1.66,18.0,2,Normal,Medium,0.01,Morning,Weekend,Urban,0,1619.61,synthetic_rule_based
+SP02355,SCN0273,customer_to_provider,Plumber,High,4.93,22.24,1,Normal,Medium,17.51,Evening,Weekend,Rural,0,2845.65,synthetic_rule_based
+SP02380,SCN0548,customer_to_provider,Cleaning Service,Medium,4.99,5.97,2,Normal,Low,11.87,Night,Weekend,Semi-Urban,1,3977.27,synthetic_rule_based
+SP02382,SCN0649,customer_to_helper,General Labour,Medium,2.51,4.8,3,Normal,Medium,14.49,Evening,Weekday,Semi-Urban,1,1643.99,synthetic_rule_based
+SP02392,SCN0362,customer_to_helper,Packing Assistance,High,5.24,16.36,2,Urgent,Medium,17.13,Afternoon,Weekend,Urban,0,4669.26,synthetic_rule_based
+SP02395,SCN0302,customer_to_provider,Electrician,Medium,2.73,8.64,2,Normal,High,7.52,Afternoon,Weekend,Rural,0,2194.6,synthetic_rule_based
+SP02398,SCN1236,customer_to_provider,AC Technician,Low,1.5,13.98,1,Normal,High,8.36,Evening,Weekend,Semi-Urban,0,1038.63,synthetic_rule_based
+SP02402,SCN0230,provider_to_helper,Event Setup,Medium,3.34,6.33,4,Normal,Medium,12.12,Afternoon,Weekday,Urban,0,2715.86,synthetic_rule_based
+SP02406,SCN1001,customer_to_provider,Cleaning Service,Low,1.57,21.74,1,Urgent,High,9.66,Afternoon,Weekday,Semi-Urban,1,923.44,synthetic_rule_based
+SP02410,SCN0638,customer_to_provider,Electrician,Medium,4.67,15.98,1,Normal,Low,7.33,Morning,Weekday,Urban,1,2097.96,synthetic_rule_based
+SP02411,SCN0373,customer_to_helper,Gardening,High,6.27,13.33,2,Normal,Medium,11.83,Morning,Weekday,Rural,0,2825.42,synthetic_rule_based
+SP02419,SCN0992,provider_to_helper,General Labour,Medium,2.95,19.15,2,Normal,Medium,17.85,Afternoon,Weekday,Urban,1,1525.17,synthetic_rule_based
+SP02420,SCN0272,customer_to_provider,AC Technician,Medium,3.5,20.33,1,Normal,Medium,14.71,Evening,Weekday,Urban,0,2383.68,synthetic_rule_based
+SP02424,SCN0031,customer_to_helper,General Labour,Low,1.14,17.83,1,Normal,Medium,16.18,Evening,Weekday,Urban,0,439.66,synthetic_rule_based
+SP02428,SCN0921,customer_to_provider,Painter,Medium,4.43,8.29,1,Normal,Low,16.42,Morning,Weekday,Semi-Urban,1,1701.92,synthetic_rule_based
+SP02433,SCN0031,customer_to_helper,General Labour,Low,2.31,9.48,2,Urgent,Low,16.18,Morning,Weekday,Urban,0,1185.34,synthetic_rule_based
+SP02434,SCN1014,customer_to_helper,Loading and Unloading,High,5.73,12.61,2,Urgent,Low,7.16,Afternoon,Weekday,Urban,0,3720.58,synthetic_rule_based
+SP02437,SCN0061,customer_to_helper,General Labour,Low,1.6,24.33,2,Normal,Medium,7.58,Night,Weekday,Semi-Urban,0,951.5,synthetic_rule_based
+SP02438,SCN0921,customer_to_provider,Painter,Medium,2.18,9.21,1,Urgent,Medium,8.47,Evening,Weekday,Semi-Urban,0,885.34,synthetic_rule_based
+SP02439,SCN0031,customer_to_helper,General Labour,Low,0.6,12.99,2,Urgent,Low,3.23,Night,Weekday,Urban,1,568.32,synthetic_rule_based
+SP02455,SCN1111,customer_to_provider,Painter,High,5.3,9.5,1,Urgent,High,13.32,Morning,Weekend,Rural,1,3217.52,synthetic_rule_based
+SP02470,SCN0959,customer_to_provider,Plumber,Medium,4.75,19.84,1,Emergency,Medium,6.13,Morning,Weekday,Semi-Urban,1,2820.64,synthetic_rule_based
+SP02474,SCN0388,customer_to_provider,Plumber,Medium,5.2,11.75,1,Normal,Low,11.74,Morning,Weekend,Urban,0,2423.79,synthetic_rule_based
+SP02504,SCN0568,provider_to_helper,Cleaning Assistance,Low,1.71,8.92,1,Normal,High,7.26,Evening,Weekend,Semi-Urban,0,517.42,synthetic_rule_based
+SP02506,SCN0421,provider_to_helper,Event Setup,Low,1.17,16.5,4,Normal,Low,7.52,Afternoon,Weekday,Urban,0,1148.5,synthetic_rule_based
+SP02511,SCN1030,customer_to_helper,Gardening,Low,1.66,20.22,1,Urgent,Low,4.27,Afternoon,Weekday,Rural,1,593.93,synthetic_rule_based
+SP02518,SCN0103,provider_to_helper,General Labour,Medium,4.51,18.26,3,Normal,High,8.03,Morning,Weekend,Rural,0,2517.82,synthetic_rule_based
+SP02521,SCN0365,customer_to_provider,Painter,Low,1.37,3.29,2,Normal,Medium,10.35,Evening,Weekday,Urban,1,1073.18,synthetic_rule_based
+SP02527,SCN0650,customer_to_helper,Cleaning Assistance,High,4.35,1.23,2,Normal,Medium,16.29,Afternoon,Weekend,Rural,1,2307.44,synthetic_rule_based
+SP02536,SCN1111,customer_to_provider,Painter,High,4.06,1.82,1,Normal,High,0.08,Evening,Weekend,Rural,0,1816.35,synthetic_rule_based
+SP02567,SCN0677,customer_to_provider,AC Technician,Medium,4.21,21.21,2,Normal,Low,7.98,Morning,Weekday,Urban,0,4266.48,synthetic_rule_based
+SP02571,SCN0584,provider_to_helper,General Labour,Medium,2.0,2.9,3,Urgent,Medium,10.69,Morning,Weekday,Rural,0,1015.09,synthetic_rule_based
+SP02586,SCN0205,provider_to_helper,Loading and Unloading,Medium,3.84,16.69,2,Emergency,Low,5.95,Morning,Weekend,Urban,0,2531.17,synthetic_rule_based
+SP02588,SCN0766,customer_to_helper,Gardening,Low,1.64,4.87,1,Emergency,Medium,7.47,Morning,Weekend,Semi-Urban,0,495.13,synthetic_rule_based
+SP02597,SCN0642,customer_to_provider,Electrician,Low,1.1,24.47,1,Normal,Low,3.78,Afternoon,Weekday,Urban,1,799.73,synthetic_rule_based
+SP02599,SCN0733,customer_to_helper,Loading and Unloading,Medium,2.25,14.58,1,Normal,Low,6.97,Morning,Weekday,Urban,0,629.92,synthetic_rule_based
+SP02600,SCN0293,provider_to_helper,Loading and Unloading,Medium,2.48,12.27,2,Urgent,Low,2.85,Morning,Weekday,Urban,0,1243.96,synthetic_rule_based
+SP02604,SCN0246,customer_to_provider,Carpenter,Medium,2.51,15.87,1,Normal,High,6.11,Afternoon,Weekend,Semi-Urban,1,1408.83,synthetic_rule_based
+SP02609,SCN0734,customer_to_provider,Painter,Low,1.47,23.67,1,Urgent,Medium,17.86,Morning,Weekend,Semi-Urban,1,895.79,synthetic_rule_based
+SP02622,SCN1236,customer_to_provider,AC Technician,Low,1.15,2.18,1,Normal,Medium,8.27,Afternoon,Weekday,Semi-Urban,1,494.22,synthetic_rule_based
+SP02624,SCN0216,customer_to_helper,Loading and Unloading,Medium,4.32,17.17,2,Urgent,Low,12.9,Afternoon,Weekend,Urban,0,2394.56,synthetic_rule_based
+SP02632,SCN0596,customer_to_provider,Carpenter,Medium,1.8,11.34,1,Emergency,Low,9.7,Night,Weekday,Urban,0,1344.82,synthetic_rule_based
+SP02636,SCN0681,provider_to_helper,Construction Assistance,Low,0.76,19.14,5,Emergency,Medium,7.8,Morning,Weekday,Urban,0,1439.67,synthetic_rule_based
+SP02637,SCN0302,customer_to_provider,Electrician,Medium,2.13,13.5,1,Urgent,High,10.44,Morning,Weekday,Rural,1,1204.12,synthetic_rule_based
+SP02644,SCN0496,customer_to_provider,Cleaning Service,High,5.09,19.09,1,Emergency,Low,3.53,Night,Weekday,Semi-Urban,0,3272.24,synthetic_rule_based
+SP02648,SCN0243,customer_to_helper,Gardening,High,6.46,5.24,2,Urgent,High,6.73,Night,Weekday,Urban,0,5902.91,synthetic_rule_based
+SP02657,SCN0205,provider_to_helper,Loading and Unloading,Medium,2.0,12.24,3,Urgent,Low,2.29,Night,Weekday,Urban,0,1752.51,synthetic_rule_based
+SP02659,SCN0141,customer_to_helper,Gardening,Medium,3.22,20.44,3,Normal,Medium,14.69,Morning,Weekday,Urban,0,2203.63,synthetic_rule_based
+SP02661,SCN0968,customer_to_helper,Cleaning Assistance,Medium,2.22,5.06,3,Normal,Low,6.96,Night,Weekend,Rural,0,1231.82,synthetic_rule_based
+SP02673,SCN1088,customer_to_provider,Plumber,Medium,1.64,20.12,1,Normal,Medium,12.1,Evening,Weekend,Semi-Urban,0,993.39,synthetic_rule_based
+SP02675,SCN0496,customer_to_provider,Cleaning Service,High,9.56,19.27,2,Normal,High,17.56,Afternoon,Weekday,Semi-Urban,0,9269.16,synthetic_rule_based
+SP02676,SCN0992,provider_to_helper,General Labour,Medium,5.46,24.26,2,Normal,Medium,16.35,Night,Weekday,Urban,1,3327.48,synthetic_rule_based
+SP02680,SCN0273,customer_to_provider,Plumber,High,4.55,22.29,1,Normal,Low,6.56,Afternoon,Weekday,Rural,0,1662.12,synthetic_rule_based
+SP02681,SCN0382,provider_to_helper,Loading and Unloading,High,9.55,16.38,1,Urgent,Low,11.97,Afternoon,Weekday,Urban,1,3735.46,synthetic_rule_based
+SP02688,SCN1074,customer_to_provider,AC Technician,Low,1.66,22.34,1,Normal,High,13.67,Morning,Weekday,Rural,1,1155.1,synthetic_rule_based
+SP02689,SCN1111,customer_to_provider,Painter,High,5.94,16.36,1,Normal,Medium,11.52,Afternoon,Weekday,Rural,1,2654.2,synthetic_rule_based
+SP02702,SCN0603,provider_to_helper,Loading and Unloading,Low,1.61,9.09,4,Normal,High,15.77,Morning,Weekday,Urban,0,1607.44,synthetic_rule_based
+SP02704,SCN0967,provider_to_helper,Loading and Unloading,Medium,2.71,18.16,5,Normal,Medium,4.54,Afternoon,Weekday,Urban,0,2988.84,synthetic_rule_based
+SP02707,SCN1070,provider_to_helper,Loading and Unloading,Medium,3.33,18.3,3,Urgent,Medium,13.19,Afternoon,Weekday,Urban,1,2728.85,synthetic_rule_based
+SP02711,SCN0885,customer_to_helper,Cleaning Assistance,Low,2.26,8.17,2,Normal,Medium,9.43,Morning,Weekday,Urban,0,925.42,synthetic_rule_based
+SP02715,SCN0448,customer_to_helper,Cleaning Assistance,Low,2.23,18.0,2,Emergency,Medium,4.6,Morning,Weekday,Urban,0,1340.35,synthetic_rule_based
+SP02720,SCN0512,customer_to_provider,Plumber,Medium,3.56,11.32,1,Urgent,Low,0.0,Morning,Weekday,Urban,0,1664.16,synthetic_rule_based
+SP02725,SCN0373,customer_to_helper,Gardening,High,8.73,23.25,3,Emergency,Low,7.87,Evening,Weekend,Rural,0,8396.41,synthetic_rule_based
+SP02731,SCN1014,customer_to_helper,Loading and Unloading,High,7.26,1.22,2,Normal,High,0.21,Morning,Weekday,Urban,1,4905.2,synthetic_rule_based
+SP02741,SCN0898,customer_to_provider,Electrician,Low,2.46,13.38,1,Urgent,Medium,4.74,Afternoon,Weekday,Rural,0,1013.45,synthetic_rule_based
+SP02744,SCN0601,customer_to_helper,Packing Assistance,High,5.6,21.54,3,Urgent,Low,3.19,Evening,Weekend,Rural,0,4948.84,synthetic_rule_based
+SP02745,SCN1160,provider_to_helper,Event Setup,Medium,1.8,24.23,3,Normal,Medium,9.45,Morning,Weekday,Semi-Urban,0,1443.71,synthetic_rule_based
+SP02746,SCN0763,customer_to_provider,AC Technician,Medium,3.66,3.19,2,Emergency,Medium,7.05,Morning,Weekday,Semi-Urban,0,4747.83,synthetic_rule_based
+SP02748,SCN0410,customer_to_provider,Carpenter,Low,1.3,18.97,2,Normal,Low,9.49,Evening,Weekday,Urban,1,1337.52,synthetic_rule_based
+SP02761,SCN0142,provider_to_helper,General Labour,Medium,5.05,21.72,1,Emergency,Medium,5.12,Afternoon,Weekday,Urban,1,1723.87,synthetic_rule_based
+SP02785,SCN0080,customer_to_helper,Event Setup,High,7.85,20.9,2,Normal,Medium,3.84,Morning,Weekend,Rural,0,4123.87,synthetic_rule_based
+SP02794,SCN0083,customer_to_provider,Cleaning Service,Low,2.04,19.29,2,Urgent,Medium,11.03,Morning,Weekend,Semi-Urban,0,1863.27,synthetic_rule_based
+SP02799,SCN0376,customer_to_provider,Carpenter,Low,0.94,13.94,1,Normal,Low,5.97,Evening,Weekend,Semi-Urban,0,532.45,synthetic_rule_based
+SP02806,SCN0921,customer_to_provider,Painter,Medium,1.98,13.2,1,Urgent,Medium,8.95,Afternoon,Weekend,Semi-Urban,1,1051.06,synthetic_rule_based
+SP02810,SCN0733,customer_to_helper,Loading and Unloading,Medium,1.74,15.14,3,Normal,Medium,3.13,Afternoon,Weekday,Urban,0,1352.92,synthetic_rule_based
+SP02827,SCN1236,customer_to_provider,AC Technician,Low,0.76,3.41,2,Normal,High,0.07,Morning,Weekday,Semi-Urban,0,682.05,synthetic_rule_based
+SP02828,SCN0284,customer_to_helper,Packing Assistance,Medium,3.86,16.08,1,Emergency,Low,3.82,Morning,Weekday,Urban,0,1197.37,synthetic_rule_based
+SP02837,SCN0342,provider_to_helper,Loading and Unloading,Low,1.27,10.44,3,Normal,Medium,0.27,Afternoon,Weekday,Urban,0,779.4,synthetic_rule_based
+SP02841,SCN0410,customer_to_provider,Carpenter,Low,1.18,9.0,1,Normal,Low,4.69,Morning,Weekday,Urban,0,552.72,synthetic_rule_based
+SP02843,SCN1162,customer_to_provider,AC Technician,Medium,5.24,19.46,1,Emergency,High,5.61,Afternoon,Weekday,Urban,0,4631.31,synthetic_rule_based
+SP02873,SCN0505,customer_to_provider,Carpenter,High,5.24,17.57,1,Normal,Medium,2.3,Afternoon,Weekend,Urban,0,3009.2,synthetic_rule_based
+SP02885,SCN0496,customer_to_provider,Cleaning Service,High,8.8,11.86,2,Urgent,Low,9.33,Evening,Weekend,Semi-Urban,1,9006.32,synthetic_rule_based
+SP02886,SCN1100,customer_to_helper,Cleaning Assistance,Low,0.86,8.34,2,Normal,High,0.37,Afternoon,Weekday,Urban,0,411.88,synthetic_rule_based
+SP02897,SCN0204,customer_to_helper,Gardening,High,7.36,1.67,1,Emergency,Low,14.81,Afternoon,Weekday,Rural,1,2473.03,synthetic_rule_based
+SP02905,SCN0103,provider_to_helper,General Labour,Medium,1.77,10.37,4,Normal,Medium,1.53,Evening,Weekend,Rural,0,1403.1,synthetic_rule_based
+SP02907,SCN0686,customer_to_provider,Cleaning Service,Medium,2.13,18.18,1,Emergency,Medium,10.86,Morning,Weekday,Semi-Urban,1,1196.18,synthetic_rule_based
+SP02909,SCN0727,customer_to_helper,Gardening,Low,2.21,18.91,1,Normal,High,10.95,Morning,Weekday,Urban,1,768.2,synthetic_rule_based
+SP02914,SCN0959,customer_to_provider,Plumber,Medium,4.36,14.51,1,Urgent,High,15.66,Afternoon,Weekday,Semi-Urban,0,2809.17,synthetic_rule_based
+SP02916,SCN0135,customer_to_helper,Event Setup,Medium,2.41,19.87,2,Normal,Medium,7.98,Afternoon,Weekend,Urban,0,1692.25,synthetic_rule_based
+SP02919,SCN0766,customer_to_helper,Gardening,Low,1.35,12.65,1,Urgent,High,10.9,Afternoon,Weekend,Semi-Urban,1,633.88,synthetic_rule_based
+SP02924,SCN0992,provider_to_helper,General Labour,Medium,1.9,23.21,2,Urgent,Low,4.52,Afternoon,Weekday,Urban,0,1092.45,synthetic_rule_based
+SP02926,SCN1004,customer_to_helper,Event Setup,High,5.01,22.58,2,Normal,Medium,14.38,Morning,Weekend,Rural,0,3298.63,synthetic_rule_based
+SP02928,SCN0548,customer_to_provider,Cleaning Service,Medium,4.95,2.22,1,Urgent,Medium,14.29,Afternoon,Weekday,Semi-Urban,0,2079.5,synthetic_rule_based
+SP02929,SCN0307,customer_to_helper,Packing Assistance,High,9.52,20.1,3,Normal,Low,13.42,Morning,Weekday,Rural,0,6543.82,synthetic_rule_based
+SP02930,SCN0603,provider_to_helper,Loading and Unloading,Low,2.0,23.0,1,Urgent,Medium,2.29,Morning,Weekday,Urban,1,750.06,synthetic_rule_based
+SP02938,SCN0742,customer_to_provider,Cleaning Service,High,3.57,15.79,1,Normal,Low,15.2,Afternoon,Weekday,Urban,0,1823.54,synthetic_rule_based
+SP02943,SCN0776,customer_to_provider,Cleaning Service,High,4.73,23.14,1,Urgent,Medium,2.22,Afternoon,Weekday,Urban,0,2466.9,synthetic_rule_based
+SP02949,SCN0007,customer_to_provider,Electrician,High,8.84,23.53,2,Normal,Medium,5.67,Morning,Weekday,Semi-Urban,0,8417.72,synthetic_rule_based
+SP02968,SCN1094,customer_to_provider,Electrician,Low,2.31,17.58,1,Normal,High,0.63,Afternoon,Weekend,Rural,1,1151.65,synthetic_rule_based
+SP02971,SCN0603,provider_to_helper,Loading and Unloading,Low,2.08,6.12,5,Urgent,Low,2.54,Afternoon,Weekday,Urban,1,1990.23,synthetic_rule_based
+SP02977,SCN0885,customer_to_helper,Cleaning Assistance,Low,1.48,18.06,2,Normal,Low,3.73,Morning,Weekday,Urban,1,851.35,synthetic_rule_based
+SP02992,SCN0752,customer_to_provider,Painter,Low,2.17,9.51,2,Urgent,Medium,16.99,Morning,Weekday,Urban,0,1882.29,synthetic_rule_based
+SP02996,SCN0214,customer_to_provider,Electrician,Medium,3.37,11.38,1,Emergency,Medium,10.05,Morning,Weekday,Semi-Urban,1,1958.33,synthetic_rule_based
+SP03001,SCN0141,customer_to_helper,Gardening,Medium,3.17,17.37,4,Normal,High,2.33,Evening,Weekend,Urban,1,3744.07,synthetic_rule_based
+SP03013,SCN0078,customer_to_provider,Electrician,Low,1.73,9.78,1,Normal,Medium,1.84,Afternoon,Weekend,Urban,1,847.44,synthetic_rule_based
+SP03018,SCN0343,customer_to_helper,Cleaning Assistance,Medium,2.64,13.8,2,Urgent,Low,16.29,Afternoon,Weekend,Semi-Urban,1,1403.67,synthetic_rule_based
+SP03021,SCN0277,provider_to_helper,Construction Assistance,Medium,4.88,12.32,1,Urgent,Medium,13.7,Morning,Weekday,Urban,1,1609.46,synthetic_rule_based
+SP03024,SCN0681,provider_to_helper,Construction Assistance,Low,0.56,19.55,2,Urgent,Low,15.22,Evening,Weekday,Urban,1,614.23,synthetic_rule_based
+SP03026,SCN0329,customer_to_helper,Loading and Unloading,Low,0.91,8.05,2,Urgent,Medium,4.73,Night,Weekend,Rural,0,542.26,synthetic_rule_based
+SP03036,SCN0474,customer_to_provider,Electrician,High,9.94,12.13,1,Normal,Medium,3.73,Afternoon,Weekend,Urban,1,6418.38,synthetic_rule_based
+SP03037,SCN0040,customer_to_helper,Event Setup,Medium,4.87,3.65,3,Normal,Medium,15.04,Evening,Weekend,Urban,0,4348.14,synthetic_rule_based
+SP03042,SCN1001,customer_to_provider,Cleaning Service,Low,2.0,18.56,1,Emergency,High,14.9,Evening,Weekday,Semi-Urban,1,1240.46,synthetic_rule_based
+SP03043,SCN0445,customer_to_provider,Painter,High,7.02,20.98,1,Urgent,Low,10.73,Afternoon,Weekday,Urban,1,3810.86,synthetic_rule_based
+SP03054,SCN1162,customer_to_provider,AC Technician,Medium,5.1,6.11,2,Urgent,Medium,17.39,Afternoon,Weekday,Urban,0,6258.93,synthetic_rule_based
+SP03070,SCN0421,provider_to_helper,Event Setup,Low,1.16,9.08,4,Normal,Medium,7.74,Morning,Weekday,Urban,1,1141.64,synthetic_rule_based
+SP03087,SCN0281,provider_to_helper,Construction Assistance,Medium,1.82,18.26,6,Normal,Low,15.07,Morning,Weekday,Urban,1,2619.94,synthetic_rule_based
+SP03088,SCN1166,customer_to_provider,Carpenter,Medium,3.66,0.74,1,Normal,Low,17.4,Morning,Weekend,Urban,1,1874.06,synthetic_rule_based
+SP03089,SCN0922,customer_to_provider,AC Technician,High,4.29,17.45,1,Urgent,Low,13.55,Morning,Weekday,Semi-Urban,0,3190.06,synthetic_rule_based
+SP03106,SCN0371,customer_to_provider,Painter,Low,1.32,14.56,1,Normal,Low,8.03,Evening,Weekend,Semi-Urban,0,576.76,synthetic_rule_based
+SP03107,SCN0650,customer_to_helper,Cleaning Assistance,High,5.53,9.77,1,Urgent,Low,1.11,Morning,Weekday,Rural,0,1418.64,synthetic_rule_based
+SP03110,SCN0368,provider_to_helper,Loading and Unloading,Medium,4.03,22.93,6,Normal,High,0.38,Afternoon,Weekend,Urban,1,5947.41,synthetic_rule_based
+SP03114,SCN0284,customer_to_helper,Packing Assistance,Medium,3.98,2.25,2,Urgent,High,10.93,Morning,Weekend,Urban,1,2831.07,synthetic_rule_based
+SP03116,SCN0147,provider_to_helper,Event Setup,Low,2.4,0.87,1,Normal,Low,16.71,Afternoon,Weekend,Urban,0,639.45,synthetic_rule_based
+SP03124,SCN1169,customer_to_provider,AC Technician,Low,1.24,13.82,1,Urgent,Low,7.19,Afternoon,Weekend,Semi-Urban,1,779.31,synthetic_rule_based
+SP03126,SCN0649,customer_to_helper,General Labour,Medium,4.15,6.06,2,Normal,Low,0.29,Morning,Weekday,Semi-Urban,0,1457.74,synthetic_rule_based
+SP03155,SCN0298,customer_to_provider,Carpenter,Medium,3.11,5.42,1,Normal,Medium,17.31,Afternoon,Weekday,Semi-Urban,0,1373.36,synthetic_rule_based
+SP03159,SCN0142,provider_to_helper,General Labour,Medium,2.08,22.48,2,Normal,High,17.9,Afternoon,Weekday,Urban,0,1218.75,synthetic_rule_based
+SP03162,SCN0141,customer_to_helper,Gardening,Medium,3.93,1.78,2,Normal,Medium,17.84,Night,Weekday,Urban,1,2222.26,synthetic_rule_based
+SP03165,SCN1161,provider_to_helper,Event Setup,Low,0.56,10.98,2,Normal,Medium,9.41,Morning,Weekday,Semi-Urban,0,302.35,synthetic_rule_based
+SP03170,SCN0417,customer_to_provider,Carpenter,High,5.73,22.47,1,Urgent,High,0.77,Morning,Weekday,Urban,0,4728.46,synthetic_rule_based
+SP03171,SCN0425,customer_to_helper,Event Setup,High,7.97,19.69,2,Normal,High,8.83,Morning,Weekday,Urban,1,5531.68,synthetic_rule_based
+SP03179,SCN0324,customer_to_helper,Event Setup,Low,0.67,10.36,2,Normal,Medium,5.03,Morning,Weekend,Semi-Urban,0,380.65,synthetic_rule_based
+SP03183,SCN0968,customer_to_helper,Cleaning Assistance,Medium,1.76,6.64,1,Urgent,Medium,15.18,Afternoon,Weekend,Rural,0,502.4,synthetic_rule_based
+SP03184,SCN0936,customer_to_helper,Cleaning Assistance,Medium,4.13,22.99,1,Emergency,Low,16.5,Morning,Weekend,Semi-Urban,1,1400.13,synthetic_rule_based
+SP03186,SCN0141,customer_to_helper,Gardening,Medium,5.48,4.7,1,Normal,Medium,4.27,Morning,Weekday,Urban,1,1383.37,synthetic_rule_based
+SP03191,SCN0915,provider_to_helper,General Labour,High,5.23,24.28,2,Urgent,High,1.87,Morning,Weekday,Rural,1,2971.26,synthetic_rule_based
+SP03199,SCN1244,customer_to_provider,Painter,Medium,2.17,13.23,1,Urgent,High,4.66,Afternoon,Weekday,Urban,1,1208.17,synthetic_rule_based
+SP03208,SCN1244,customer_to_provider,Painter,Medium,4.98,14.36,1,Urgent,Medium,4.76,Afternoon,Weekday,Urban,1,2490.42,synthetic_rule_based
+SP03211,SCN0560,customer_to_provider,Cleaning Service,High,9.79,3.62,1,Normal,Medium,5.41,Afternoon,Weekday,Semi-Urban,1,3528.98,synthetic_rule_based
+SP03217,SCN1137,customer_to_provider,Painter,Medium,4.06,0.54,2,Normal,Medium,3.62,Morning,Weekday,Semi-Urban,0,2725.12,synthetic_rule_based
+SP03219,SCN0254,customer_to_provider,Carpenter,Low,1.74,14.06,1,Normal,Medium,10.26,Afternoon,Weekend,Urban,0,964.11,synthetic_rule_based
+SP03230,SCN0078,customer_to_provider,Electrician,Low,2.11,11.03,1,Normal,Medium,6.74,Night,Weekday,Urban,0,1084.2,synthetic_rule_based
+SP03234,SCN0435,customer_to_provider,Carpenter,Medium,5.08,18.92,1,Normal,Medium,2.11,Morning,Weekday,Rural,0,1955.3,synthetic_rule_based
+SP03235,SCN1244,customer_to_provider,Painter,Medium,3.03,2.38,1,Normal,Medium,11.27,Afternoon,Weekend,Urban,0,1392.03,synthetic_rule_based
+SP03237,SCN1139,customer_to_provider,Electrician,Low,1.18,2.61,1,Normal,Low,11.22,Afternoon,Weekday,Urban,0,425.89,synthetic_rule_based
+SP03238,SCN0509,customer_to_provider,Plumber,Low,2.1,8.07,2,Normal,High,15.2,Evening,Weekday,Semi-Urban,0,1929.07,synthetic_rule_based
+SP03240,SCN0617,customer_to_provider,AC Technician,Medium,1.9,10.96,1,Normal,High,5.33,Evening,Weekday,Urban,0,1274.61,synthetic_rule_based
+SP03251,SCN0273,customer_to_provider,Plumber,High,4.96,20.09,2,Normal,Medium,4.99,Afternoon,Weekday,Rural,0,4183.89,synthetic_rule_based
+SP03260,SCN0512,customer_to_provider,Plumber,Medium,5.35,7.13,1,Emergency,Low,15.47,Afternoon,Weekday,Urban,0,3164.17,synthetic_rule_based
+SP03274,SCN0402,customer_to_provider,Electrician,Low,1.87,18.67,1,Urgent,Low,15.82,Morning,Weekend,Rural,0,976.35,synthetic_rule_based
+SP03296,SCN1100,customer_to_helper,Cleaning Assistance,Low,0.89,12.6,1,Emergency,Low,11.01,Evening,Weekday,Urban,1,426.57,synthetic_rule_based
+SP03301,SCN0559,provider_to_helper,Painting Assistance,High,3.2,21.27,4,Urgent,Medium,12.72,Afternoon,Weekday,Semi-Urban,0,4661.92,synthetic_rule_based
+SP03308,SCN0922,customer_to_provider,AC Technician,High,7.6,19.86,1,Urgent,High,16.91,Afternoon,Weekend,Semi-Urban,0,7259.91,synthetic_rule_based
+SP03315,SCN0445,customer_to_provider,Painter,High,4.36,7.69,1,Normal,Medium,8.69,Morning,Weekend,Urban,1,2270.55,synthetic_rule_based
+SP03332,SCN1100,customer_to_helper,Cleaning Assistance,Low,0.96,24.15,1,Urgent,Low,14.65,Evening,Weekend,Urban,1,643.8,synthetic_rule_based
+SP03333,SCN1024,provider_to_helper,Event Setup,Medium,4.98,7.09,4,Normal,Medium,8.78,Afternoon,Weekday,Semi-Urban,0,3803.63,synthetic_rule_based
+SP03348,SCN0827,provider_to_helper,General Labour,Medium,3.65,1.28,6,Urgent,Medium,13.55,Evening,Weekday,Rural,1,4198.26,synthetic_rule_based
+SP03351,SCN0031,customer_to_helper,General Labour,Low,1.89,18.78,1,Normal,High,17.4,Morning,Weekday,Urban,1,807.46,synthetic_rule_based
+SP03361,SCN0302,customer_to_provider,Electrician,Medium,3.65,3.66,1,Normal,High,3.6,Evening,Weekday,Rural,0,1471.64,synthetic_rule_based
+SP03364,SCN0496,customer_to_provider,Cleaning Service,High,9.66,24.87,2,Normal,Medium,1.48,Afternoon,Weekend,Semi-Urban,0,7877.54,synthetic_rule_based
+SP03368,SCN0785,customer_to_provider,Carpenter,Low,0.81,9.92,2,Normal,High,16.33,Evening,Weekday,Urban,1,1057.16,synthetic_rule_based
+SP03370,SCN0548,customer_to_provider,Cleaning Service,Medium,4.2,6.24,2,Normal,Low,2.42,Morning,Weekend,Semi-Urban,1,2493.4,synthetic_rule_based
+SP03374,SCN1111,customer_to_provider,Painter,High,3.15,6.81,1,Urgent,Medium,8.65,Night,Weekday,Rural,0,1709.12,synthetic_rule_based
+SP03377,SCN0755,customer_to_provider,AC Technician,Medium,4.05,8.57,1,Urgent,Low,10.61,Evening,Weekday,Semi-Urban,1,2324.45,synthetic_rule_based
+SP03378,SCN0727,customer_to_helper,Gardening,Low,1.93,21.73,2,Normal,Medium,6.18,Evening,Weekday,Urban,1,1163.46,synthetic_rule_based
+SP03379,SCN0630,provider_to_helper,General Labour,Low,2.18,13.34,2,Urgent,Low,5.45,Morning,Weekend,Urban,0,903.19,synthetic_rule_based
+SP03389,SCN0785,customer_to_provider,Carpenter,Low,1.59,3.5,2,Urgent,Medium,8.81,Morning,Weekday,Urban,0,1360.75,synthetic_rule_based
+SP03390,SCN0362,customer_to_helper,Packing Assistance,High,9.16,2.27,2,Normal,Low,16.91,Morning,Weekday,Urban,1,5663.01,synthetic_rule_based
+SP03397,SCN0785,customer_to_provider,Carpenter,Low,2.18,12.57,1,Normal,High,15.01,Afternoon,Weekday,Urban,0,1136.72,synthetic_rule_based
+SP03398,SCN1100,customer_to_helper,Cleaning Assistance,Low,0.86,21.4,2,Urgent,Medium,13.46,Afternoon,Weekday,Urban,1,809.38,synthetic_rule_based
+SP03400,SCN1161,provider_to_helper,Event Setup,Low,1.65,3.69,5,Normal,Low,15.95,Evening,Weekend,Semi-Urban,0,1564.98,synthetic_rule_based
+SP03406,SCN0948,customer_to_provider,Painter,Medium,4.27,16.44,1,Normal,Medium,0.16,Morning,Weekday,Urban,0,1693.21,synthetic_rule_based
+SP03411,SCN0578,customer_to_helper,Furniture Moving,Low,0.57,6.75,1,Urgent,High,14.88,Morning,Weekday,Urban,0,247.24,synthetic_rule_based
+SP03423,SCN1088,customer_to_provider,Plumber,Medium,3.91,20.95,2,Normal,High,14.93,Afternoon,Weekday,Semi-Urban,1,3971.07,synthetic_rule_based
+SP03426,SCN0103,provider_to_helper,General Labour,Medium,4.35,12.08,1,Normal,Medium,6.08,Evening,Weekday,Rural,1,872.18,synthetic_rule_based
+SP03428,SCN0496,customer_to_provider,Cleaning Service,High,5.04,7.97,1,Normal,Medium,12.18,Night,Weekend,Semi-Urban,0,2879.94,synthetic_rule_based
+SP03437,SCN0744,customer_to_helper,Cleaning Assistance,Medium,3.66,17.79,2,Urgent,Medium,14.89,Afternoon,Weekend,Semi-Urban,0,2204.89,synthetic_rule_based
+SP03440,SCN0601,customer_to_helper,Packing Assistance,High,7.44,18.04,1,Urgent,Medium,8.41,Afternoon,Weekday,Rural,0,2264.15,synthetic_rule_based
+SP03449,SCN0744,customer_to_helper,Cleaning Assistance,Medium,2.6,21.57,3,Urgent,Low,12.71,Afternoon,Weekday,Semi-Urban,0,1859.79,synthetic_rule_based
+SP03450,SCN0214,customer_to_provider,Electrician,Medium,3.64,12.88,1,Normal,Medium,17.28,Evening,Weekday,Semi-Urban,1,1842.66,synthetic_rule_based
+SP03451,SCN0371,customer_to_provider,Painter,Low,1.09,1.64,2,Urgent,Medium,6.53,Evening,Weekday,Semi-Urban,1,918.61,synthetic_rule_based
+SP03454,SCN0307,customer_to_helper,Packing Assistance,High,3.25,7.8,2,Normal,High,13.05,Afternoon,Weekend,Rural,0,2119.19,synthetic_rule_based
+SP03469,SCN0752,customer_to_provider,Painter,Low,2.02,22.59,2,Urgent,Low,3.34,Afternoon,Weekday,Urban,1,1792.36,synthetic_rule_based
+SP03472,SCN0790,customer_to_provider,Painter,Low,1.79,18.23,1,Emergency,Medium,17.52,Afternoon,Weekday,Urban,1,1131.11,synthetic_rule_based
+SP03475,SCN1101,customer_to_helper,Gardening,Medium,2.28,24.35,1,Normal,Medium,4.61,Afternoon,Weekend,Urban,1,932.4,synthetic_rule_based
+SP03487,SCN1242,customer_to_helper,Furniture Moving,High,5.22,16.11,3,Normal,Low,5.19,Afternoon,Weekday,Semi-Urban,0,4340.58,synthetic_rule_based
+SP03489,SCN0936,customer_to_helper,Cleaning Assistance,Medium,4.37,18.07,1,Urgent,Low,0.64,Night,Weekday,Semi-Urban,0,1204.67,synthetic_rule_based
+SP03495,SCN1094,customer_to_provider,Electrician,Low,0.8,19.76,1,Normal,High,7.54,Evening,Weekend,Rural,0,599.42,synthetic_rule_based
+SP03496,SCN0109,customer_to_provider,Electrician,Medium,5.23,14.23,1,Urgent,High,12.12,Afternoon,Weekday,Rural,1,2810.75,synthetic_rule_based
+SP03501,SCN1163,customer_to_helper,General Labour,Low,2.36,1.06,1,Normal,Medium,0.05,Afternoon,Weekday,Urban,0,407.28,synthetic_rule_based
+SP03502,SCN1024,provider_to_helper,Event Setup,Medium,4.58,19.28,2,Normal,Medium,2.2,Morning,Weekday,Semi-Urban,1,1945.12,synthetic_rule_based
+SP03504,SCN0061,customer_to_helper,General Labour,Low,0.76,13.78,2,Normal,Low,0.76,Afternoon,Weekday,Semi-Urban,1,461.34,synthetic_rule_based
+SP03512,SCN0045,customer_to_provider,Painter,Low,2.29,8.32,1,Urgent,Low,14.05,Morning,Weekday,Semi-Urban,0,822.38,synthetic_rule_based
+SP03518,SCN0752,customer_to_provider,Painter,Low,1.98,23.28,1,Urgent,High,16.45,Afternoon,Weekend,Urban,0,1255.96,synthetic_rule_based
+SP03527,SCN0630,provider_to_helper,General Labour,Low,2.41,20.89,2,Emergency,Low,9.32,Evening,Weekday,Urban,1,1397.63,synthetic_rule_based
+SP03538,SCN1169,customer_to_provider,AC Technician,Low,1.05,3.91,1,Normal,High,14.97,Morning,Weekend,Semi-Urban,0,627.5,synthetic_rule_based
+SP03540,SCN1101,customer_to_helper,Gardening,Medium,2.65,0.53,1,Normal,Low,9.8,Afternoon,Weekend,Urban,0,584.91,synthetic_rule_based
+SP03547,SCN1075,customer_to_provider,Electrician,Low,1.26,19.46,1,Normal,Low,16.96,Afternoon,Weekend,Urban,0,743.24,synthetic_rule_based
+SP03552,SCN0926,customer_to_provider,Electrician,Low,2.23,6.71,1,Urgent,Medium,17.87,Afternoon,Weekday,Rural,1,904.04,synthetic_rule_based
+SP03554,SCN0827,provider_to_helper,General Labour,Medium,4.5,9.75,4,Normal,High,17.54,Afternoon,Weekday,Rural,1,3513.16,synthetic_rule_based
+SP03563,SCN1088,customer_to_provider,Plumber,Medium,1.65,17.11,2,Normal,Medium,2.83,Night,Weekday,Semi-Urban,1,1566.69,synthetic_rule_based
+SP03564,SCN0230,provider_to_helper,Event Setup,Medium,4.7,3.59,2,Normal,High,12.57,Afternoon,Weekday,Urban,0,2882.3,synthetic_rule_based
+SP03567,SCN0727,customer_to_helper,Gardening,Low,1.98,19.99,2,Normal,High,6.6,Afternoon,Weekday,Urban,1,1305.17,synthetic_rule_based
+SP03572,SCN0630,provider_to_helper,General Labour,Low,1.79,16.17,2,Normal,Medium,17.88,Morning,Weekend,Urban,1,1058.32,synthetic_rule_based
+SP03574,SCN1004,customer_to_helper,Event Setup,High,8.8,1.64,4,Normal,High,1.79,Evening,Weekday,Rural,0,10548.99,synthetic_rule_based
+SP03577,SCN0549,customer_to_helper,Cleaning Assistance,Medium,4.35,15.7,2,Normal,Low,12.37,Evening,Weekday,Urban,1,2185.84,synthetic_rule_based
+SP03582,SCN0013,customer_to_helper,Furniture Moving,High,3.45,13.71,2,Normal,Medium,15.84,Evening,Weekday,Semi-Urban,0,2246.31,synthetic_rule_based
+SP03585,SCN0549,customer_to_helper,Cleaning Assistance,Medium,2.43,23.44,1,Normal,Medium,5.31,Morning,Weekday,Urban,0,784.71,synthetic_rule_based
+SP03589,SCN0752,customer_to_provider,Painter,Low,1.77,18.99,1,Normal,Medium,12.85,Morning,Weekend,Urban,0,868.07,synthetic_rule_based
+SP03594,SCN0475,customer_to_provider,Electrician,Medium,2.23,6.84,1,Normal,Medium,5.15,Evening,Weekday,Semi-Urban,0,1013.25,synthetic_rule_based
+SP03601,SCN1088,customer_to_provider,Plumber,Medium,3.58,19.98,1,Emergency,Medium,3.29,Afternoon,Weekend,Semi-Urban,0,2229.47,synthetic_rule_based
+SP03604,SCN0117,customer_to_provider,AC Technician,Low,0.57,14.2,2,Normal,Low,10.63,Morning,Weekday,Rural,0,578.02,synthetic_rule_based
+SP03609,SCN0448,customer_to_helper,Cleaning Assistance,Low,2.3,10.37,2,Normal,Low,1.95,Afternoon,Weekend,Urban,0,1145.12,synthetic_rule_based
+SP03616,SCN0060,customer_to_helper,Furniture Moving,Low,1.15,17.41,2,Urgent,Medium,6.09,Night,Weekday,Urban,0,1020.29,synthetic_rule_based
+SP03619,SCN0638,customer_to_provider,Electrician,Medium,1.67,12.9,1,Normal,Medium,16.12,Afternoon,Weekday,Urban,0,971.96,synthetic_rule_based
+SP03624,SCN0216,customer_to_helper,Loading and Unloading,Medium,1.89,13.04,2,Normal,Low,13.03,Morning,Weekend,Urban,0,1030.97,synthetic_rule_based
+SP03625,SCN0744,customer_to_helper,Cleaning Assistance,Medium,4.31,8.77,1,Normal,Medium,10.43,Morning,Weekday,Semi-Urban,0,907.09,synthetic_rule_based
+SP03629,SCN0284,customer_to_helper,Packing Assistance,Medium,5.22,2.29,1,Normal,High,1.75,Afternoon,Weekday,Urban,1,1281.45,synthetic_rule_based
+SP03634,SCN0845,customer_to_helper,Loading and Unloading,Low,1.41,7.88,4,Urgent,Medium,3.99,Morning,Weekday,Urban,0,1477.67,synthetic_rule_based
+SP03639,SCN0898,customer_to_provider,Electrician,Low,2.05,23.19,1,Urgent,Low,2.56,Morning,Weekend,Rural,0,1042.43,synthetic_rule_based
+SP03646,SCN1014,customer_to_helper,Loading and Unloading,High,5.86,11.06,2,Normal,High,2.19,Afternoon,Weekday,Urban,1,4288.77,synthetic_rule_based
+SP03648,SCN0617,customer_to_provider,AC Technician,Medium,2.63,20.59,1,Normal,High,1.16,Morning,Weekday,Urban,0,1520.61,synthetic_rule_based
+SP03651,SCN0809,provider_to_helper,General Labour,Low,1.94,19.27,5,Urgent,High,10.03,Evening,Weekday,Urban,0,2743.55,synthetic_rule_based
+SP03652,SCN0293,provider_to_helper,Loading and Unloading,Medium,5.28,9.76,2,Normal,Low,10.49,Morning,Weekend,Urban,1,2030.4,synthetic_rule_based
+SP03667,SCN0638,customer_to_provider,Electrician,Medium,3.3,19.53,1,Normal,Low,1.88,Afternoon,Weekday,Urban,0,1463.82,synthetic_rule_based
+SP03671,SCN1010,customer_to_helper,Gardening,Low,2.11,8.6,1,Normal,Medium,11.99,Evening,Weekday,Semi-Urban,0,512.8,synthetic_rule_based
+SP03679,SCN0230,provider_to_helper,Event Setup,Medium,3.56,19.97,2,Normal,Medium,0.57,Morning,Weekday,Urban,1,1897.95,synthetic_rule_based
+SP03716,SCN0544,customer_to_provider,Electrician,High,5.89,3.97,1,Emergency,Medium,8.21,Morning,Weekday,Urban,0,4793.83,synthetic_rule_based
+SP03723,SCN1031,customer_to_provider,Painter,Low,2.41,6.9,1,Urgent,High,13.34,Afternoon,Weekday,Urban,1,1207.16,synthetic_rule_based
+SP03725,SCN0686,customer_to_provider,Cleaning Service,Medium,4.2,5.38,1,Normal,Medium,11.78,Afternoon,Weekday,Semi-Urban,1,1543.62,synthetic_rule_based
+SP03728,SCN0376,customer_to_provider,Carpenter,Low,0.96,13.21,1,Normal,Medium,4.71,Morning,Weekday,Semi-Urban,0,510.31,synthetic_rule_based
+SP03729,SCN0921,customer_to_provider,Painter,Medium,3.35,15.37,2,Emergency,Medium,14.46,Morning,Weekday,Semi-Urban,0,3530.06,synthetic_rule_based
+SP03730,SCN0448,customer_to_helper,Cleaning Assistance,Low,2.26,2.48,2,Normal,Medium,0.54,Morning,Weekend,Urban,0,817.32,synthetic_rule_based
+SP03738,SCN0898,customer_to_provider,Electrician,Low,1.17,21.61,1,Urgent,Medium,17.88,Morning,Weekday,Rural,0,733.97,synthetic_rule_based
+SP03740,SCN0031,customer_to_helper,General Labour,Low,2.09,4.51,3,Normal,Low,8.52,Afternoon,Weekend,Urban,0,1220.49,synthetic_rule_based
+SP03746,SCN0474,customer_to_provider,Electrician,High,8.21,9.08,2,Normal,Medium,15.57,Night,Weekend,Urban,1,12427.07,synthetic_rule_based
+SP03759,SCN0565,customer_to_provider,Carpenter,Medium,5.06,1.88,1,Normal,Medium,11.92,Afternoon,Weekday,Rural,0,1978.21,synthetic_rule_based
+SP03763,SCN0776,customer_to_provider,Cleaning Service,High,6.96,14.28,2,Emergency,Low,14.46,Morning,Weekday,Urban,0,9112.38,synthetic_rule_based
+SP03771,SCN0302,customer_to_provider,Electrician,Medium,3.82,21.59,1,Emergency,Medium,0.36,Morning,Weekday,Rural,0,2002.06,synthetic_rule_based
+SP03772,SCN0601,customer_to_helper,Packing Assistance,High,6.98,5.48,1,Emergency,Medium,17.04,Afternoon,Weekday,Rural,0,2745.23,synthetic_rule_based
+SP03773,SCN0596,customer_to_provider,Carpenter,Medium,2.71,11.67,1,Normal,Medium,16.53,Afternoon,Weekend,Urban,0,1530.87,synthetic_rule_based
+SP03777,SCN0329,customer_to_helper,Loading and Unloading,Low,1.37,0.63,1,Normal,Medium,10.91,Morning,Weekend,Rural,0,264.06,synthetic_rule_based
+SP03788,SCN0584,provider_to_helper,General Labour,Medium,2.22,19.93,2,Urgent,Medium,12.86,Afternoon,Weekday,Rural,1,1192.93,synthetic_rule_based
+SP03806,SCN0734,customer_to_provider,Painter,Low,2.43,14.24,1,Normal,Medium,7.06,Afternoon,Weekday,Semi-Urban,0,957.44,synthetic_rule_based
+SP03816,SCN0681,provider_to_helper,Construction Assistance,Low,0.59,5.21,4,Urgent,Medium,2.6,Morning,Weekend,Urban,0,629.92,synthetic_rule_based
+SP03820,SCN0854,customer_to_provider,Painter,Medium,2.09,17.21,1,Normal,Medium,7.74,Evening,Weekday,Urban,0,1013.46,synthetic_rule_based
+SP03823,SCN0243,customer_to_helper,Gardening,High,4.99,16.11,1,Normal,Medium,15.4,Afternoon,Weekend,Urban,0,1856.24,synthetic_rule_based
+SP03826,SCN0584,provider_to_helper,General Labour,Medium,3.83,0.66,5,Normal,Medium,17.16,Morning,Weekday,Rural,1,2957.04,synthetic_rule_based
+SP03841,SCN0464,customer_to_helper,Cleaning Assistance,High,6.08,5.54,2,Normal,Low,12.81,Afternoon,Weekday,Urban,0,3241.34,synthetic_rule_based
+SP03846,SCN0921,customer_to_provider,Painter,Medium,4.22,19.21,1,Emergency,Medium,6.3,Morning,Weekday,Semi-Urban,0,1943.7,synthetic_rule_based
+SP03848,SCN0144,provider_to_helper,Loading and Unloading,High,8.4,3.54,6,Normal,High,12.76,Morning,Weekday,Urban,1,17379.41,synthetic_rule_based
+SP03867,SCN0324,customer_to_helper,Event Setup,Low,2.15,3.94,3,Urgent,Low,1.19,Evening,Weekday,Semi-Urban,0,1338.92,synthetic_rule_based
+SP03874,SCN0548,customer_to_provider,Cleaning Service,Medium,5.26,7.38,1,Urgent,Medium,8.64,Evening,Weekday,Semi-Urban,1,1995.98,synthetic_rule_based
+SP03881,SCN1002,customer_to_helper,Gardening,Medium,5.23,24.73,1,Normal,Medium,3.4,Evening,Weekday,Urban,0,1536.23,synthetic_rule_based
+SP03887,SCN0499,provider_to_helper,Loading and Unloading,Medium,3.25,7.41,1,Normal,Low,7.68,Afternoon,Weekend,Semi-Urban,0,725.0,synthetic_rule_based
+SP03898,SCN0141,customer_to_helper,Gardening,Medium,5.16,0.74,4,Normal,Medium,0.07,Morning,Weekday,Urban,0,3642.24,synthetic_rule_based
+SP03910,SCN1111,customer_to_provider,Painter,High,9.13,20.19,1,Normal,High,13.73,Morning,Weekend,Rural,1,4961.39,synthetic_rule_based
+SP03922,SCN0478,customer_to_provider,Plumber,Medium,1.71,14.62,2,Normal,Medium,12.43,Afternoon,Weekend,Semi-Urban,0,1556.55,synthetic_rule_based
+SP03925,SCN0280,customer_to_provider,Plumber,Medium,5.47,11.17,1,Urgent,Low,7.91,Evening,Weekday,Urban,1,3040.69,synthetic_rule_based
+SP03951,SCN1002,customer_to_helper,Gardening,Medium,2.62,11.28,3,Urgent,Medium,11.1,Morning,Weekday,Urban,1,2494.04,synthetic_rule_based
+SP03957,SCN0936,customer_to_helper,Cleaning Assistance,Medium,4.36,20.75,2,Normal,Medium,4.28,Night,Weekend,Semi-Urban,1,2475.55,synthetic_rule_based
+SP03972,SCN1100,customer_to_helper,Cleaning Assistance,Low,1.15,14.8,1,Normal,High,14.77,Evening,Weekend,Urban,1,528.85,synthetic_rule_based
+SP03989,SCN0003,provider_to_helper,General Labour,Medium,3.48,14.21,3,Urgent,Medium,2.59,Morning,Weekday,Urban,1,2563.04,synthetic_rule_based
+SP03998,SCN0402,customer_to_provider,Electrician,Low,1.9,5.76,1,Normal,High,6.24,Afternoon,Weekday,Rural,0,704.29,synthetic_rule_based
+SP04005,SCN0373,customer_to_helper,Gardening,High,8.56,12.14,1,Urgent,High,4.81,Morning,Weekday,Rural,0,2972.44,synthetic_rule_based
+SP04015,SCN0254,customer_to_provider,Carpenter,Low,0.64,6.36,2,Normal,Medium,1.93,Morning,Weekend,Urban,1,675.08,synthetic_rule_based
+SP04019,SCN0273,customer_to_provider,Plumber,High,5.69,0.66,1,Normal,Medium,9.32,Afternoon,Weekday,Rural,0,2233.71,synthetic_rule_based
+SP04020,SCN0216,customer_to_helper,Loading and Unloading,Medium,3.94,17.74,2,Normal,Low,9.87,Morning,Weekday,Urban,1,1960.35,synthetic_rule_based
+SP04031,SCN0329,customer_to_helper,Loading and Unloading,Low,2.05,19.68,1,Normal,Medium,14.56,Afternoon,Weekend,Rural,0,650.76,synthetic_rule_based
+SP04035,SCN0205,provider_to_helper,Loading and Unloading,Medium,5.39,11.19,5,Urgent,Medium,12.45,Afternoon,Weekday,Urban,0,6400.06,synthetic_rule_based
+SP04049,SCN0727,customer_to_helper,Gardening,Low,2.0,9.7,3,Normal,Medium,1.12,Morning,Weekend,Urban,1,1366.6,synthetic_rule_based
+SP04055,SCN0936,customer_to_helper,Cleaning Assistance,Medium,2.89,20.86,1,Normal,Medium,16.13,Afternoon,Weekend,Semi-Urban,1,987.74,synthetic_rule_based
+SP04062,SCN0630,provider_to_helper,General Labour,Low,1.35,8.2,4,Urgent,Low,12.94,Evening,Weekday,Urban,0,1219.0,synthetic_rule_based
+SP04075,SCN0388,customer_to_provider,Plumber,Medium,3.8,9.47,2,Normal,Low,10.28,Morning,Weekday,Urban,1,2962.39,synthetic_rule_based
+SP04079,SCN1236,customer_to_provider,AC Technician,Low,2.42,14.52,1,Normal,High,10.37,Night,Weekday,Semi-Urban,0,1515.9,synthetic_rule_based
+SP04083,SCN0898,customer_to_provider,Electrician,Low,2.02,8.13,2,Normal,High,8.4,Morning,Weekday,Rural,0,1414.56,synthetic_rule_based
+SP04088,SCN0117,customer_to_provider,AC Technician,Low,0.56,15.31,1,Normal,Medium,0.68,Evening,Weekday,Rural,1,428.99,synthetic_rule_based
+SP04096,SCN0410,customer_to_provider,Carpenter,Low,1.08,19.12,1,Urgent,Medium,6.21,Evening,Weekday,Urban,0,747.45,synthetic_rule_based
+SP04097,SCN1192,customer_to_helper,Furniture Moving,High,3.4,6.41,1,Emergency,High,0.73,Morning,Weekday,Semi-Urban,0,1580.37,synthetic_rule_based
+SP04103,SCN0214,customer_to_provider,Electrician,Medium,5.49,17.41,1,Urgent,High,5.37,Evening,Weekday,Semi-Urban,1,3282.17,synthetic_rule_based
+SP04117,SCN0024,customer_to_provider,Painter,High,3.69,13.24,1,Urgent,Medium,9.26,Morning,Weekend,Urban,0,2525.26,synthetic_rule_based
+SP04125,SCN0790,customer_to_provider,Painter,Low,1.37,17.41,1,Normal,Low,14.46,Night,Weekend,Urban,0,773.08,synthetic_rule_based
+SP04129,SCN0721,customer_to_provider,Carpenter,Medium,2.05,23.59,1,Normal,Low,7.01,Morning,Weekday,Semi-Urban,1,1139.8,synthetic_rule_based
+SP04130,SCN0752,customer_to_provider,Painter,Low,1.96,4.92,2,Urgent,High,10.55,Evening,Weekend,Urban,0,1929.7,synthetic_rule_based
+SP04132,SCN0845,customer_to_helper,Loading and Unloading,Low,2.37,9.16,1,Urgent,High,12.6,Evening,Weekday,Urban,0,853.86,synthetic_rule_based
+SP04141,SCN0281,provider_to_helper,Construction Assistance,Medium,5.03,15.0,2,Normal,Medium,6.15,Afternoon,Weekday,Urban,1,2603.93,synthetic_rule_based
+SP04146,SCN0362,customer_to_helper,Packing Assistance,High,3.94,4.51,1,Normal,Medium,17.87,Afternoon,Weekday,Urban,0,1328.65,synthetic_rule_based
+SP04155,SCN0144,provider_to_helper,Loading and Unloading,High,5.39,1.42,3,Normal,Low,2.95,Afternoon,Weekend,Urban,0,4105.07,synthetic_rule_based
+SP04162,SCN1163,customer_to_helper,General Labour,Low,0.96,5.31,2,Normal,Medium,7.77,Night,Weekend,Urban,0,549.13,synthetic_rule_based
+SP04170,SCN0650,customer_to_helper,Cleaning Assistance,High,7.46,24.03,2,Urgent,Medium,12.43,Afternoon,Weekday,Rural,1,4381.3,synthetic_rule_based
+SP04173,SCN0318,customer_to_provider,Carpenter,Medium,2.21,16.95,2,Urgent,Medium,6.81,Afternoon,Weekend,Semi-Urban,0,2199.03,synthetic_rule_based
+SP04174,SCN0421,provider_to_helper,Event Setup,Low,0.95,1.32,1,Urgent,Medium,12.75,Afternoon,Weekday,Urban,1,301.25,synthetic_rule_based
+SP04179,SCN0046,customer_to_helper,Event Setup,Medium,3.81,24.33,1,Normal,High,6.79,Afternoon,Weekday,Urban,1,1574.4,synthetic_rule_based
+SP04184,SCN0302,customer_to_provider,Electrician,Medium,3.52,13.16,1,Normal,High,12.04,Morning,Weekday,Rural,0,1576.25,synthetic_rule_based
+SP04187,SCN0898,customer_to_provider,Electrician,Low,0.84,5.49,1,Normal,High,7.47,Evening,Weekend,Rural,0,351.71,synthetic_rule_based
+SP04192,SCN0388,customer_to_provider,Plumber,Medium,5.41,24.99,1,Normal,Low,6.89,Afternoon,Weekday,Urban,0,2402.41,synthetic_rule_based
+SP04198,SCN0568,provider_to_helper,Cleaning Assistance,Low,2.18,21.12,3,Normal,High,3.12,Morning,Weekday,Semi-Urban,1,1508.47,synthetic_rule_based
+SP04208,SCN0474,customer_to_provider,Electrician,High,7.7,14.55,1,Normal,Medium,6.11,Evening,Weekday,Urban,0,4283.64,synthetic_rule_based
+SP04212,SCN0003,provider_to_helper,General Labour,Medium,4.75,13.74,4,Emergency,High,14.72,Morning,Weekend,Urban,0,6881.27,synthetic_rule_based
+SP04218,SCN0249,customer_to_provider,Electrician,Medium,5.38,11.07,1,Normal,Medium,14.05,Morning,Weekday,Urban,1,2680.75,synthetic_rule_based
+SP04221,SCN0371,customer_to_provider,Painter,Low,2.28,3.65,1,Normal,Low,8.05,Afternoon,Weekend,Semi-Urban,0,687.62,synthetic_rule_based
+SP04225,SCN0755,customer_to_provider,AC Technician,Medium,4.58,20.63,1,Urgent,Medium,14.92,Morning,Weekend,Semi-Urban,0,3071.64,synthetic_rule_based
+SP04232,SCN0616,provider_to_helper,General Labour,Medium,3.22,15.3,1,Normal,High,14.27,Afternoon,Weekday,Rural,0,855.35,synthetic_rule_based
+SP04234,SCN0566,customer_to_helper,Loading and Unloading,Low,1.72,17.91,3,Emergency,Low,3.42,Morning,Weekday,Rural,0,1284.93,synthetic_rule_based
+SP04236,SCN0391,customer_to_helper,Cleaning Assistance,Low,2.23,21.55,2,Normal,Low,11.84,Night,Weekend,Urban,0,1507.12,synthetic_rule_based
+SP04241,SCN1010,customer_to_helper,Gardening,Low,0.93,12.15,2,Urgent,Low,0.59,Afternoon,Weekday,Semi-Urban,1,645.0,synthetic_rule_based
+SP04248,SCN0382,provider_to_helper,Loading and Unloading,High,5.56,19.38,3,Urgent,Medium,2.92,Night,Weekday,Urban,1,6305.76,synthetic_rule_based
+SP04262,SCN0785,customer_to_provider,Carpenter,Low,1.16,17.62,1,Normal,Medium,4.47,Evening,Weekend,Urban,0,673.45,synthetic_rule_based
+SP04265,SCN0417,customer_to_provider,Carpenter,High,9.57,14.91,1,Normal,Low,13.26,Night,Weekend,Urban,0,7102.98,synthetic_rule_based
+SP04269,SCN0068,provider_to_helper,Cleaning Assistance,Medium,5.38,8.28,1,Urgent,Medium,3.44,Morning,Weekday,Semi-Urban,0,1139.71,synthetic_rule_based
+SP04279,SCN0324,customer_to_helper,Event Setup,Low,1.27,17.4,2,Emergency,Medium,13.7,Afternoon,Weekend,Semi-Urban,1,1023.34,synthetic_rule_based
+SP04285,SCN0365,customer_to_provider,Painter,Low,0.6,4.73,1,Normal,High,6.81,Afternoon,Weekday,Urban,1,352.76,synthetic_rule_based
+SP04290,SCN0578,customer_to_helper,Furniture Moving,Low,1.18,10.35,2,Urgent,Low,4.45,Morning,Weekday,Urban,1,761.21,synthetic_rule_based
+SP04295,SCN0007,customer_to_provider,Electrician,High,6.96,13.29,1,Normal,Medium,11.46,Afternoon,Weekend,Semi-Urban,0,4096.1,synthetic_rule_based
+SP04306,SCN0338,customer_to_helper,Packing Assistance,Low,2.44,3.67,2,Urgent,Medium,14.61,Evening,Weekend,Urban,0,1324.26,synthetic_rule_based
+SP04308,SCN1146,customer_to_provider,Plumber,Medium,4.88,1.32,1,Normal,Medium,3.03,Afternoon,Weekday,Urban,1,1963.12,synthetic_rule_based
+SP04317,SCN0435,customer_to_provider,Carpenter,Medium,2.21,11.22,1,Normal,Low,11.94,Morning,Weekend,Rural,1,1047.68,synthetic_rule_based
+SP04320,SCN1100,customer_to_helper,Cleaning Assistance,Low,2.28,15.15,1,Normal,Medium,15.78,Evening,Weekend,Urban,0,713.68,synthetic_rule_based
+SP04326,SCN0922,customer_to_provider,AC Technician,High,6.89,11.59,1,Emergency,Medium,17.73,Afternoon,Weekday,Semi-Urban,1,6148.84,synthetic_rule_based
+SP04330,SCN0650,customer_to_helper,Cleaning Assistance,High,9.86,24.84,1,Normal,High,17.79,Night,Weekday,Rural,0,3660.05,synthetic_rule_based
+SP04331,SCN0755,customer_to_provider,AC Technician,Medium,3.06,3.01,2,Normal,Medium,10.49,Morning,Weekend,Semi-Urban,1,2836.86,synthetic_rule_based
+SP04337,SCN0854,customer_to_provider,Painter,Medium,2.24,20.72,1,Normal,Medium,9.57,Morning,Weekday,Urban,0,1073.65,synthetic_rule_based
+SP04348,SCN0471,customer_to_helper,Loading and Unloading,Medium,3.45,7.47,2,Urgent,Medium,10.1,Afternoon,Weekday,Rural,0,1546.27,synthetic_rule_based
+SP04368,SCN1075,customer_to_provider,Electrician,Low,1.26,14.36,1,Urgent,High,2.11,Afternoon,Weekday,Urban,0,745.0,synthetic_rule_based
+SP04371,SCN0448,customer_to_helper,Cleaning Assistance,Low,2.39,23.6,1,Normal,Medium,7.26,Afternoon,Weekday,Urban,0,731.62,synthetic_rule_based
+SP04373,SCN0542,customer_to_provider,AC Technician,Low,2.03,13.23,1,Normal,Low,11.07,Afternoon,Weekday,Semi-Urban,0,1027.26,synthetic_rule_based
+SP04374,SCN0776,customer_to_provider,Cleaning Service,High,6.37,6.66,1,Normal,High,4.8,Afternoon,Weekday,Urban,1,3439.9,synthetic_rule_based
+SP04391,SCN1004,customer_to_helper,Event Setup,High,7.82,12.08,2,Normal,Low,5.66,Evening,Weekday,Rural,0,3671.41,synthetic_rule_based
+SP04396,SCN0031,customer_to_helper,General Labour,Low,2.17,3.95,2,Normal,Medium,2.41,Afternoon,Weekday,Urban,1,844.79,synthetic_rule_based
+SP04401,SCN0630,provider_to_helper,General Labour,Low,0.89,2.06,3,Normal,Low,7.51,Afternoon,Weekday,Urban,0,465.17,synthetic_rule_based
+SP04406,SCN1094,customer_to_provider,Electrician,Low,2.33,11.74,1,Emergency,Medium,10.57,Afternoon,Weekend,Rural,0,1241.41,synthetic_rule_based
+SP04409,SCN0320,provider_to_helper,Cleaning Assistance,Low,2.22,15.59,5,Normal,Medium,5.89,Afternoon,Weekday,Rural,1,1733.88,synthetic_rule_based
+SP04414,SCN0478,customer_to_provider,Plumber,Medium,1.86,19.66,1,Normal,High,5.23,Afternoon,Weekday,Semi-Urban,0,1130.49,synthetic_rule_based
+SP04417,SCN0205,provider_to_helper,Loading and Unloading,Medium,2.97,6.73,4,Normal,Medium,7.97,Morning,Weekday,Urban,0,2973.11,synthetic_rule_based
+SP04418,SCN1162,customer_to_provider,AC Technician,Medium,1.58,9.62,1,Normal,Medium,5.63,Afternoon,Weekend,Urban,1,1046.34,synthetic_rule_based
+SP04419,SCN0217,customer_to_provider,Plumber,Low,1.57,7.59,1,Normal,High,1.11,Morning,Weekday,Urban,0,676.9,synthetic_rule_based
+SP04423,SCN0249,customer_to_provider,Electrician,Medium,4.28,18.65,1,Urgent,Low,5.54,Afternoon,Weekday,Urban,1,2567.99,synthetic_rule_based
+SP04432,SCN0007,customer_to_provider,Electrician,High,3.77,23.07,1,Normal,Medium,14.6,Night,Weekend,Semi-Urban,0,2663.56,synthetic_rule_based
+SP04437,SCN0080,customer_to_helper,Event Setup,High,8.41,1.95,1,Normal,Medium,9.86,Afternoon,Weekday,Rural,1,2588.84,synthetic_rule_based
+SP04456,SCN0742,customer_to_provider,Cleaning Service,High,4.11,6.63,2,Urgent,Medium,9.86,Evening,Weekday,Urban,1,4389.33,synthetic_rule_based
+SP04463,SCN0417,customer_to_provider,Carpenter,High,8.11,3.11,1,Normal,Low,1.11,Afternoon,Weekend,Urban,1,4178.02,synthetic_rule_based
+SP04468,SCN0078,customer_to_provider,Electrician,Low,2.46,19.9,1,Normal,Medium,5.24,Afternoon,Weekday,Urban,0,1164.12,synthetic_rule_based
+SP04470,SCN1014,customer_to_helper,Loading and Unloading,High,3.93,6.9,2,Normal,Medium,12.27,Morning,Weekday,Urban,1,2694.4,synthetic_rule_based
+SP04473,SCN0464,customer_to_helper,Cleaning Assistance,High,3.95,5.53,3,Urgent,Low,1.64,Morning,Weekday,Urban,1,3360.33,synthetic_rule_based
+SP04474,SCN0320,provider_to_helper,Cleaning Assistance,Low,2.39,17.66,2,Urgent,Medium,16.07,Afternoon,Weekday,Rural,0,1050.16,synthetic_rule_based
+SP04482,SCN1100,customer_to_helper,Cleaning Assistance,Low,2.32,7.7,1,Normal,Low,2.52,Evening,Weekend,Urban,0,567.91,synthetic_rule_based
+SP04489,SCN0813,customer_to_helper,General Labour,Low,0.71,8.83,2,Normal,Low,5.39,Evening,Weekend,Semi-Urban,0,377.57,synthetic_rule_based
+SP04490,SCN0205,provider_to_helper,Loading and Unloading,Medium,2.86,7.34,3,Normal,Medium,12.27,Afternoon,Weekday,Urban,0,1864.92,synthetic_rule_based
+SP04493,SCN1001,customer_to_provider,Cleaning Service,Low,2.25,13.64,1,Normal,Medium,13.72,Afternoon,Weekday,Semi-Urban,0,750.51,synthetic_rule_based
+SP04494,SCN0734,customer_to_provider,Painter,Low,1.71,0.9,1,Normal,Medium,9.65,Afternoon,Weekday,Semi-Urban,0,570.72,synthetic_rule_based
+SP04500,SCN0284,customer_to_helper,Packing Assistance,Medium,3.89,3.16,3,Normal,Low,11.7,Afternoon,Weekday,Urban,0,2520.65,synthetic_rule_based
+SP04501,SCN0421,provider_to_helper,Event Setup,Low,0.51,4.5,5,Normal,High,17.91,Afternoon,Weekday,Urban,0,629.32,synthetic_rule_based
+SP04502,SCN0324,customer_to_helper,Event Setup,Low,0.72,20.79,2,Normal,Medium,11.53,Afternoon,Weekday,Semi-Urban,1,531.9,synthetic_rule_based
+SP04512,SCN1161,provider_to_helper,Event Setup,Low,0.71,19.89,2,Normal,Low,4.35,Morning,Weekday,Semi-Urban,1,647.88,synthetic_rule_based
+SP04515,SCN0068,provider_to_helper,Cleaning Assistance,Medium,1.99,19.83,1,Normal,Low,12.13,Evening,Weekend,Semi-Urban,0,646.03,synthetic_rule_based
+SP04518,SCN0933,customer_to_provider,Electrician,Low,0.51,9.48,1,Normal,High,11.52,Evening,Weekday,Urban,0,339.76,synthetic_rule_based
+SP04520,SCN0007,customer_to_provider,Electrician,High,5.35,14.09,1,Normal,High,2.67,Night,Weekend,Semi-Urban,1,3908.83,synthetic_rule_based
+SP04535,SCN1094,customer_to_provider,Electrician,Low,2.47,6.22,1,Normal,High,4.49,Night,Weekday,Rural,0,1078.23,synthetic_rule_based
+SP04539,SCN1088,customer_to_provider,Plumber,Medium,4.83,2.16,1,Urgent,High,2.85,Afternoon,Weekday,Semi-Urban,0,2386.27,synthetic_rule_based
+SP04545,SCN0448,customer_to_helper,Cleaning Assistance,Low,1.81,6.75,2,Normal,Low,16.06,Afternoon,Weekday,Urban,0,753.07,synthetic_rule_based
+SP04556,SCN0790,customer_to_provider,Painter,Low,1.71,2.55,1,Normal,Medium,9.87,Morning,Weekday,Urban,1,678.04,synthetic_rule_based
+SP04568,SCN0024,customer_to_provider,Painter,High,7.27,13.5,1,Normal,Medium,4.05,Evening,Weekend,Urban,0,3514.52,synthetic_rule_based
+SP04570,SCN0144,provider_to_helper,Loading and Unloading,High,6.54,4.95,2,Urgent,Medium,17.47,Afternoon,Weekday,Urban,1,5083.68,synthetic_rule_based
+SP04580,SCN0948,customer_to_provider,Painter,Medium,5.43,19.23,1,Urgent,Low,6.5,Morning,Weekday,Urban,0,2426.57,synthetic_rule_based
+SP04582,SCN0246,customer_to_provider,Carpenter,Medium,3.64,18.57,2,Normal,Low,10.93,Afternoon,Weekday,Semi-Urban,1,3139.05,synthetic_rule_based
+SP04586,SCN0141,customer_to_helper,Gardening,Medium,1.57,12.86,2,Normal,Low,1.89,Morning,Weekday,Urban,0,668.21,synthetic_rule_based
+SP04587,SCN0475,customer_to_provider,Electrician,Medium,2.37,21.83,2,Normal,High,2.74,Afternoon,Weekend,Semi-Urban,0,2316.26,synthetic_rule_based
+SP04589,SCN0376,customer_to_provider,Carpenter,Low,1.95,10.82,1,Urgent,Medium,14.18,Evening,Weekday,Semi-Urban,1,1087.29,synthetic_rule_based
+SP04592,SCN0249,customer_to_provider,Electrician,Medium,3.37,18.27,2,Normal,Medium,3.3,Night,Weekday,Urban,0,3688.72,synthetic_rule_based
+SP04604,SCN0885,customer_to_helper,Cleaning Assistance,Low,1.88,5.7,3,Normal,Low,14.56,Night,Weekend,Urban,0,1306.99,synthetic_rule_based
+SP04609,SCN0281,provider_to_helper,Construction Assistance,Medium,3.26,5.09,2,Normal,Medium,8.88,Evening,Weekday,Urban,0,1544.13,synthetic_rule_based
+SP04613,SCN0948,customer_to_provider,Painter,Medium,2.43,18.04,1,Normal,Medium,10.6,Afternoon,Weekday,Urban,0,1156.53,synthetic_rule_based
+SP04617,SCN1010,customer_to_helper,Gardening,Low,1.11,8.03,3,Normal,Medium,13.31,Morning,Weekday,Semi-Urban,0,728.55,synthetic_rule_based
+SP04626,SCN1100,customer_to_helper,Cleaning Assistance,Low,0.72,5.81,3,Normal,Medium,14.76,Morning,Weekday,Urban,1,527.61,synthetic_rule_based
+SP04631,SCN1088,customer_to_provider,Plumber,Medium,1.8,4.59,1,Normal,Low,4.69,Morning,Weekend,Semi-Urban,0,684.94,synthetic_rule_based
+SP04638,SCN0284,customer_to_helper,Packing Assistance,Medium,5.05,12.03,2,Normal,Medium,2.61,Afternoon,Weekday,Urban,1,2493.93,synthetic_rule_based
+SP04646,SCN0045,customer_to_provider,Painter,Low,2.44,24.48,1,Normal,Low,7.04,Afternoon,Weekend,Semi-Urban,0,970.68,synthetic_rule_based
+SP04651,SCN0785,customer_to_provider,Carpenter,Low,0.79,4.15,1,Normal,Medium,1.98,Morning,Weekend,Urban,0,372.3,synthetic_rule_based
+SP04654,SCN0601,customer_to_helper,Packing Assistance,High,4.44,10.57,3,Normal,High,11.43,Afternoon,Weekday,Rural,1,3641.64,synthetic_rule_based
+SP04663,SCN1074,customer_to_provider,AC Technician,Low,0.54,22.39,1,Normal,Low,7.31,Evening,Weekend,Rural,1,522.87,synthetic_rule_based
+SP04666,SCN0243,customer_to_helper,Gardening,High,4.7,17.0,2,Normal,Medium,12.96,Morning,Weekend,Urban,1,3643.8,synthetic_rule_based
+SP04672,SCN0712,customer_to_helper,General Labour,High,5.17,7.36,2,Normal,High,12.87,Night,Weekday,Urban,0,4373.12,synthetic_rule_based
+SP04676,SCN1161,provider_to_helper,Event Setup,Low,0.94,24.36,3,Normal,Low,17.71,Evening,Weekend,Semi-Urban,0,915.24,synthetic_rule_based
+SP04681,SCN1195,provider_to_helper,Painting Assistance,Low,1.97,1.06,3,Urgent,Medium,4.29,Morning,Weekend,Semi-Urban,1,1409.41,synthetic_rule_based
+SP04683,SCN1195,provider_to_helper,Painting Assistance,Low,1.34,2.06,2,Normal,Medium,14.55,Afternoon,Weekday,Semi-Urban,1,580.55,synthetic_rule_based
+SP04694,SCN0246,customer_to_provider,Carpenter,Medium,3.08,17.42,2,Urgent,High,7.68,Evening,Weekday,Semi-Urban,0,3928.68,synthetic_rule_based
+SP04699,SCN0425,customer_to_helper,Event Setup,High,8.48,23.85,1,Normal,Medium,13.57,Evening,Weekday,Urban,1,3561.82,synthetic_rule_based
+SP04716,SCN0790,customer_to_provider,Painter,Low,1.39,4.3,1,Normal,High,8.21,Morning,Weekend,Urban,1,686.37,synthetic_rule_based
+SP04718,SCN0342,provider_to_helper,Loading and Unloading,Low,2.0,11.96,3,Emergency,Medium,9.38,Evening,Weekday,Urban,1,2120.26,synthetic_rule_based
+SP04719,SCN0085,provider_to_helper,Event Setup,High,6.22,1.23,2,Normal,Medium,0.94,Afternoon,Weekday,Semi-Urban,0,2879.03,synthetic_rule_based
+SP04720,SCN0266,customer_to_helper,Loading and Unloading,Medium,4.37,23.91,2,Urgent,High,5.13,Afternoon,Weekday,Urban,0,3025.55,synthetic_rule_based
+SP04724,SCN0162,customer_to_helper,Loading and Unloading,Medium,4.8,17.38,4,Normal,Medium,6.41,Morning,Weekend,Semi-Urban,0,4516.67,synthetic_rule_based
+SP04726,SCN0329,customer_to_helper,Loading and Unloading,Low,2.33,9.03,3,Normal,Low,12.69,Morning,Weekday,Rural,0,1089.38,synthetic_rule_based
+SP04729,SCN0603,provider_to_helper,Loading and Unloading,Low,2.32,13.61,2,Urgent,Low,16.83,Night,Weekday,Urban,0,1391.97,synthetic_rule_based
+SP04732,SCN0915,provider_to_helper,General Labour,High,5.76,0.56,2,Urgent,Medium,2.26,Morning,Weekday,Rural,0,2557.59,synthetic_rule_based
+SP04740,SCN0738,customer_to_provider,Cleaning Service,High,9.46,8.39,1,Normal,Medium,4.14,Evening,Weekday,Urban,0,4429.48,synthetic_rule_based
+SP04748,SCN0471,customer_to_helper,Loading and Unloading,Medium,1.59,23.81,2,Urgent,Low,16.52,Morning,Weekday,Rural,1,1099.33,synthetic_rule_based
+SP04757,SCN0845,customer_to_helper,Loading and Unloading,Low,1.38,18.63,1,Normal,Low,16.54,Evening,Weekend,Urban,0,540.83,synthetic_rule_based
+SP04758,SCN0475,customer_to_provider,Electrician,Medium,4.04,6.71,1,Normal,Low,11.69,Evening,Weekend,Semi-Urban,0,1647.17,synthetic_rule_based
+SP04761,SCN0080,customer_to_helper,Event Setup,High,3.62,5.24,1,Emergency,Low,2.33,Evening,Weekend,Rural,0,1360.36,synthetic_rule_based
+SP04764,SCN0630,provider_to_helper,General Labour,Low,0.59,12.97,3,Normal,Medium,3.42,Night,Weekend,Urban,0,582.16,synthetic_rule_based
+SP04768,SCN1166,customer_to_provider,Carpenter,Medium,4.63,21.19,1,Emergency,Medium,12.07,Morning,Weekend,Urban,0,3339.08,synthetic_rule_based
+SP04769,SCN0752,customer_to_provider,Painter,Low,1.32,10.69,2,Emergency,Medium,12.01,Morning,Weekend,Urban,0,1283.81,synthetic_rule_based
+SP04784,SCN0243,customer_to_helper,Gardening,High,3.44,14.09,1,Urgent,Low,3.95,Night,Weekend,Urban,1,1524.44,synthetic_rule_based
+SP04786,SCN1166,customer_to_provider,Carpenter,Medium,2.32,6.44,1,Normal,High,17.09,Afternoon,Weekday,Urban,0,1259.79,synthetic_rule_based
+SP04798,SCN0560,customer_to_provider,Cleaning Service,High,5.23,19.79,2,Emergency,Medium,9.43,Afternoon,Weekday,Semi-Urban,1,5898.8,synthetic_rule_based
+SP04822,SCN0616,provider_to_helper,General Labour,Medium,2.74,1.17,2,Normal,Medium,8.88,Morning,Weekday,Rural,1,847.01,synthetic_rule_based
+SP04824,SCN0992,provider_to_helper,General Labour,Medium,4.96,9.17,1,Normal,Medium,8.05,Morning,Weekday,Urban,0,1057.07,synthetic_rule_based
+SP04826,SCN0922,customer_to_provider,AC Technician,High,3.88,3.25,1,Emergency,Medium,17.2,Afternoon,Weekday,Semi-Urban,0,3425.53,synthetic_rule_based
+SP04831,SCN0448,customer_to_helper,Cleaning Assistance,Low,1.12,9.37,3,Urgent,High,4.19,Afternoon,Weekday,Urban,0,1030.96,synthetic_rule_based
+SP04841,SCN0936,customer_to_helper,Cleaning Assistance,Medium,2.83,17.13,1,Normal,Low,8.77,Afternoon,Weekend,Semi-Urban,1,838.24,synthetic_rule_based
+SP04845,SCN0464,customer_to_helper,Cleaning Assistance,High,8.45,17.94,2,Normal,Low,5.68,Afternoon,Weekend,Urban,1,4952.57,synthetic_rule_based
+SP04858,SCN0617,customer_to_provider,AC Technician,Medium,4.72,17.95,2,Normal,Low,17.25,Evening,Weekend,Urban,1,5601.4,synthetic_rule_based
+SP04861,SCN1074,customer_to_provider,AC Technician,Low,2.01,24.91,2,Urgent,Medium,10.04,Evening,Weekend,Rural,0,2001.3,synthetic_rule_based
+SP04862,SCN0045,customer_to_provider,Painter,Low,2.42,14.87,1,Normal,Medium,13.07,Afternoon,Weekday,Semi-Urban,1,865.95,synthetic_rule_based
+SP04866,SCN1074,customer_to_provider,AC Technician,Low,2.05,20.67,1,Normal,High,0.57,Evening,Weekend,Rural,1,1258.38,synthetic_rule_based
+SP04871,SCN0249,customer_to_provider,Electrician,Medium,2.56,13.49,1,Normal,Medium,11.07,Afternoon,Weekend,Urban,1,1500.47,synthetic_rule_based
+SP04875,SCN1162,customer_to_provider,AC Technician,Medium,1.59,2.92,1,Normal,High,7.37,Afternoon,Weekend,Urban,1,1060.7,synthetic_rule_based
+SP04879,SCN0410,customer_to_provider,Carpenter,Low,2.31,12.92,1,Urgent,Medium,17.31,Morning,Weekend,Urban,0,1347.58,synthetic_rule_based
+SP04882,SCN0254,customer_to_provider,Carpenter,Low,1.26,19.7,1,Urgent,Medium,9.68,Evening,Weekday,Urban,0,840.72,synthetic_rule_based
+SP04885,SCN0382,provider_to_helper,Loading and Unloading,High,3.14,16.55,1,Normal,Low,16.74,Morning,Weekday,Urban,0,1042.36,synthetic_rule_based
+SP04888,SCN0845,customer_to_helper,Loading and Unloading,Low,1.73,21.01,3,Urgent,Medium,0.04,Afternoon,Weekend,Urban,1,1674.23,synthetic_rule_based
+SP04895,SCN0865,customer_to_provider,Carpenter,Low,0.63,16.38,1,Urgent,Low,9.81,Evening,Weekday,Rural,1,457.9,synthetic_rule_based
+SP04902,SCN0471,customer_to_helper,Loading and Unloading,Medium,2.82,19.36,1,Normal,Low,0.43,Evening,Weekday,Rural,1,716.34,synthetic_rule_based
+SP04905,SCN0421,provider_to_helper,Event Setup,Low,2.36,9.59,5,Normal,Medium,0.82,Morning,Weekend,Urban,1,2627.32,synthetic_rule_based
+SP04922,SCN1160,provider_to_helper,Event Setup,Medium,4.86,14.44,5,Normal,Medium,3.3,Morning,Weekend,Semi-Urban,0,5513.02,synthetic_rule_based
+SP04925,SCN1195,provider_to_helper,Painting Assistance,Low,2.15,0.8,2,Normal,High,2.76,Morning,Weekend,Semi-Urban,0,924.42,synthetic_rule_based
+SP04926,SCN1198,customer_to_provider,Electrician,Medium,3.75,21.86,1,Normal,Low,7.29,Afternoon,Weekday,Semi-Urban,0,1701.48,synthetic_rule_based
+SP04931,SCN0766,customer_to_helper,Gardening,Low,2.06,21.11,2,Urgent,High,14.36,Night,Weekday,Semi-Urban,0,1559.43,synthetic_rule_based
+SP04937,SCN0007,customer_to_provider,Electrician,High,9.35,15.92,1,Normal,Medium,13.1,Evening,Weekday,Semi-Urban,0,5952.39,synthetic_rule_based
+SP04945,SCN0642,customer_to_provider,Electrician,Low,1.06,18.66,1,Emergency,Medium,8.8,Afternoon,Weekend,Urban,1,817.06,synthetic_rule_based
+SP04956,SCN0475,customer_to_provider,Electrician,Medium,2.68,11.38,1,Normal,Medium,1.79,Morning,Weekday,Semi-Urban,1,1109.4,synthetic_rule_based
+SP04960,SCN1088,customer_to_provider,Plumber,Medium,3.31,17.05,2,Normal,Medium,13.88,Afternoon,Weekday,Semi-Urban,1,2666.28,synthetic_rule_based
+SP04961,SCN1166,customer_to_provider,Carpenter,Medium,2.0,23.05,2,Normal,Medium,3.07,Afternoon,Weekday,Urban,1,1853.37,synthetic_rule_based
+SP04974,SCN0324,customer_to_helper,Event Setup,Low,1.58,20.96,1,Normal,High,14.09,Afternoon,Weekend,Semi-Urban,0,616.47,synthetic_rule_based
+SP04980,SCN1169,customer_to_provider,AC Technician,Low,0.86,7.43,2,Emergency,Low,9.87,Morning,Weekday,Semi-Urban,1,1087.98,synthetic_rule_based
+SP04985,SCN0499,provider_to_helper,Loading and Unloading,Medium,3.88,10.33,3,Normal,High,17.5,Morning,Weekday,Semi-Urban,0,2645.54,synthetic_rule_based
+SP04995,SCN0898,customer_to_provider,Electrician,Low,0.88,24.2,1,Normal,Medium,4.33,Night,Weekend,Rural,0,596.24,synthetic_rule_based
+SP04997,SCN0686,customer_to_provider,Cleaning Service,Medium,4.76,15.49,1,Normal,Low,13.09,Afternoon,Weekday,Semi-Urban,1,1908.93,synthetic_rule_based

@@ -1,0 +1,36 @@
+{
+  "raw_input_features": [
+    "skill_match",
+    "distance_km",
+    "availability",
+    "experience_years",
+    "rating",
+    "completed_jobs",
+    "cancellation_rate",
+    "response_time_minutes",
+    "reliability_score",
+    "current_workload",
+    "required_skill"
+  ],
+  "transformed_features": [
+    "num__skill_match",
+    "num__distance_km",
+    "num__availability",
+    "num__experience_years",
+    "num__rating",
+    "num__completed_jobs",
+    "num__cancellation_rate",
+    "num__response_time_minutes",
+    "num__reliability_score",
+    "num__current_workload",
+    "cat__required_skill_Cleaning Assistance",
+    "cat__required_skill_Construction Assistance",
+    "cat__required_skill_Electrical Assistance",
+    "cat__required_skill_Furniture Moving",
+    "cat__required_skill_Gardening",
+    "cat__required_skill_General Labour",
+    "cat__required_skill_Loading and Unloading",
+    "cat__required_skill_Painting Assistance",
+    "cat__required_skill_Plumbing Assistance"
+  ]
+}

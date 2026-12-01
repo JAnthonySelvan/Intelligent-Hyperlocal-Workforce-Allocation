@@ -1,0 +1,266 @@
+{
+  "currency": "INR",
+  "split_sizes": {
+    "train": 3401,
+    "validation": 771,
+    "test": 828
+  },
+  "baselines_test": {
+    "dummy_mean": {
+      "mae_inr": 1409.5,
+      "rmse_inr": 1894.18,
+      "median_ae_inr": 1242.28,
+      "r2": -0.0151,
+      "mean_actual_inr": 2128.64,
+      "mean_predicted_inr": 2359.42
+    },
+    "ridge_regression": {
+      "mae_inr": 487.81,
+      "rmse_inr": 734.24,
+      "median_ae_inr": 345.44,
+      "r2": 0.8475,
+      "mean_actual_inr": 2128.64,
+      "mean_predicted_inr": 2133.23
+    }
+  },
+  "xgboost_validation": {
+    "mae_inr": 172.0,
+    "rmse_inr": 313.71,
+    "median_ae_inr": 93.54,
+    "r2": 0.9779,
+    "mean_actual_inr": 2263.23,
+    "mean_predicted_inr": 2258.77
+  },
+  "xgboost_test": {
+    "mae_inr": 165.83,
+    "rmse_inr": 280.99,
+    "median_ae_inr": 100.03,
+    "r2": 0.9777,
+    "mean_actual_inr": 2128.64,
+    "mean_predicted_inr": 2132.69
+  },
+  "test_by_workflow": {
+    "customer_to_helper": {
+      "mae_inr": 181.23,
+      "rmse_inr": 294.76,
+      "median_ae_inr": 118.5,
+      "r2": 0.9731,
+      "mean_actual_inr": 2037.09,
+      "mean_predicted_inr": 2038.65,
+      "count": 250
+    },
+    "customer_to_provider": {
+      "mae_inr": 148.78,
+      "rmse_inr": 251.77,
+      "median_ae_inr": 84.57,
+      "r2": 0.9818,
+      "mean_actual_inr": 2112.87,
+      "mean_predicted_inr": 2113.1,
+      "count": 413
+    },
+    "provider_to_helper": {
+      "mae_inr": 185.2,
+      "rmse_inr": 325.42,
+      "median_ae_inr": 118.6,
+      "r2": 0.974,
+      "mean_actual_inr": 2306.82,
+      "mean_predicted_inr": 2324.22,
+      "count": 165
+    }
+  },
+  "test_by_category": {
+    "AC Technician": {
+      "mae_inr": 149.92,
+      "rmse_inr": 239.51,
+      "median_ae_inr": 92.83,
+      "r2": 0.9811,
+      "mean_actual_inr": 2151.71,
+      "mean_predicted_inr": 2129.07,
+      "count": 62
+    },
+    "Carpenter": {
+      "mae_inr": 138.54,
+      "rmse_inr": 201.08,
+      "median_ae_inr": 103.41,
+      "r2": 0.9859,
+      "mean_actual_inr": 2084.16,
+      "mean_predicted_inr": 2090.24,
+      "count": 71
+    },
+    "Cleaning Assistance": {
+      "mae_inr": 138.44,
+      "rmse_inr": 178.15,
+      "median_ae_inr": 118.46,
+      "r2": 0.9857,
+      "mean_actual_inr": 1669.35,
+      "mean_predicted_inr": 1711.75,
+      "count": 71
+    },
+    "Cleaning Service": {
+      "mae_inr": 234.68,
+      "rmse_inr": 339.62,
+      "median_ae_inr": 146.32,
+      "r2": 0.9825,
+      "mean_actual_inr": 3248.06,
+      "mean_predicted_inr": 3306.33,
+      "count": 53
+    },
+    "Construction Assistance": {
+      "mae_inr": 160.27,
+      "rmse_inr": 223.63,
+      "median_ae_inr": 117.55,
+      "r2": 0.956,
+      "mean_actual_inr": 1779.78,
+      "mean_predicted_inr": 1780.81,
+      "count": 12
+    },
+    "Electrician": {
+      "mae_inr": 143.22,
+      "rmse_inr": 316.09,
+      "median_ae_inr": 64.82,
+      "r2": 0.9698,
+      "mean_actual_inr": 1831.83,
+      "mean_predicted_inr": 1799.11,
+      "count": 92
+    },
+    "Event Setup": {
+      "mae_inr": 264.97,
+      "rmse_inr": 451.24,
+      "median_ae_inr": 133.53,
+      "r2": 0.9564,
+      "mean_actual_inr": 2579.3,
+      "mean_predicted_inr": 2546.57,
+      "count": 67
+    },
+    "Furniture Moving": {
+      "mae_inr": 152.84,
+      "rmse_inr": 210.98,
+      "median_ae_inr": 84.53,
+      "r2": 0.973,
+      "mean_actual_inr": 1906.28,
+      "mean_predicted_inr": 1952.47,
+      "count": 20
+    },
+    "Gardening": {
+      "mae_inr": 156.13,
+      "rmse_inr": 228.68,
+      "median_ae_inr": 116.91,
+      "r2": 0.9865,
+      "mean_actual_inr": 2122.5,
+      "mean_predicted_inr": 2147.0,
+      "count": 56
+    },
+    "General Labour": {
+      "mae_inr": 154.96,
+      "rmse_inr": 217.55,
+      "median_ae_inr": 106.79,
+      "r2": 0.9684,
+      "mean_actual_inr": 1654.16,
+      "mean_predicted_inr": 1632.69,
+      "count": 65
+    },
+    "Loading and Unloading": {
+      "mae_inr": 200.52,
+      "rmse_inr": 390.21,
+      "median_ae_inr": 116.35,
+      "r2": 0.9706,
+      "mean_actual_inr": 2485.24,
+      "mean_predicted_inr": 2473.35,
+      "count": 90
+    },
+    "Packing Assistance": {
+      "mae_inr": 226.7,
+      "rmse_inr": 284.67,
+      "median_ae_inr": 138.78,
+      "r2": 0.9639,
+      "mean_actual_inr": 2786.31,
+      "mean_predicted_inr": 2928.99,
+      "count": 21
+    },
+    "Painter": {
+      "mae_inr": 118.46,
+      "rmse_inr": 178.52,
+      "median_ae_inr": 61.85,
+      "r2": 0.9901,
+      "mean_actual_inr": 1780.27,
+      "mean_predicted_inr": 1787.7,
+      "count": 83
+    },
+    "Painting Assistance": {
+      "mae_inr": 129.1,
+      "rmse_inr": 174.85,
+      "median_ae_inr": 82.76,
+      "r2": 0.9947,
+      "mean_actual_inr": 2347.26,
+      "mean_predicted_inr": 2316.67,
+      "count": 13
+    },
+    "Plumber": {
+      "mae_inr": 132.08,
+      "rmse_inr": 186.13,
+      "median_ae_inr": 96.09,
+      "r2": 0.9598,
+      "mean_actual_inr": 1976.81,
+      "mean_predicted_inr": 1984.02,
+      "count": 52
+    }
+  },
+  "test_by_urgency": {
+    "Emergency": {
+      "mae_inr": 249.13,
+      "rmse_inr": 369.8,
+      "median_ae_inr": 140.75,
+      "r2": 0.9724,
+      "mean_actual_inr": 2976.51,
+      "mean_predicted_inr": 2900.24,
+      "count": 80
+    },
+    "Normal": {
+      "mae_inr": 162.48,
+      "rmse_inr": 293.2,
+      "median_ae_inr": 92.53,
+      "r2": 0.9756,
+      "mean_actual_inr": 2018.74,
+      "mean_predicted_inr": 2027.63,
+      "count": 527
+    },
+    "Urgent": {
+      "mae_inr": 143.66,
+      "rmse_inr": 203.26,
+      "median_ae_inr": 105.07,
+      "r2": 0.985,
+      "mean_actual_inr": 2083.78,
+      "mean_predicted_inr": 2105.38,
+      "count": 221
+    }
+  },
+  "test_by_location_zone": {
+    "Rural": {
+      "mae_inr": 173.65,
+      "rmse_inr": 310.49,
+      "median_ae_inr": 100.8,
+      "r2": 0.9717,
+      "mean_actual_inr": 2050.86,
+      "mean_predicted_inr": 2085.02,
+      "count": 139
+    },
+    "Semi-Urban": {
+      "mae_inr": 159.98,
+      "rmse_inr": 234.61,
+      "median_ae_inr": 106.89,
+      "r2": 0.9822,
+      "mean_actual_inr": 2027.32,
+      "mean_predicted_inr": 2041.14,
+      "count": 269
+    },
+    "Urban": {
+      "mae_inr": 167.0,
+      "rmse_inr": 297.48,
+      "median_ae_inr": 94.39,
+      "r2": 0.977,
+      "mean_actual_inr": 2219.27,
+      "mean_predicted_inr": 2207.11,
+      "count": 420
+    }
+  }
+}

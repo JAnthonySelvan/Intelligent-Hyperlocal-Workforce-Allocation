@@ -1,0 +1,789 @@
+record_id,task_id,helper_id,required_skill,helper_skills,skill_match,distance_km,availability,experience_years,rating,completed_jobs,cancellation_rate,response_time_minutes,reliability_score,current_workload,suitability_label,label_source
+HS00043,T0077,H0384,Cleaning Assistance,Cleaning Assistance|Construction Assistance|Electrical Assistance,0.9614,6.56,1,11.39,4.3,934,0.0784,28.1,0.8399,15,0,synthetic_rule_policy_v1
+HS00229,T0009,H0384,Furniture Moving,Construction Assistance|Electrical Assistance,0.0445,2.65,1,19.68,4.3,934,0.0784,28.1,0.8399,5,0,synthetic_rule_policy_v1
+HS00257,T0218,H0384,Loading and Unloading,Construction Assistance|Electrical Assistance|Loading and Unloading,0.823,3.25,1,19.68,4.3,934,0.0692,28.1,0.8593,2,1,synthetic_rule_policy_v1
+HS00285,T0145,H0384,General Labour,Construction Assistance|General Labour,0.9475,7.29,1,1.06,4.3,3,0.0054,28.1,0.8409,2,1,synthetic_rule_policy_v1
+HS00329,T0017,H0384,Painting Assistance,Construction Assistance|Electrical Assistance|Furniture Moving,0.553,1.37,1,19.68,4.3,934,0.0784,28.1,0.8399,5,1,synthetic_rule_policy_v1
+HS00498,T0481,H0384,Cleaning Assistance,Cleaning Assistance|Construction Assistance|Electrical Assistance,0.892,4.17,1,19.68,4.3,934,0.011,28.1,0.9487,0,1,synthetic_rule_policy_v1
+HS01015,T0223,H0384,Plumbing Assistance,Construction Assistance|Electrical Assistance|Furniture Moving,0.523,2.08,1,19.68,4.3,934,0.0784,28.1,0.8399,2,1,synthetic_rule_policy_v1
+HS01343,T0443,H0384,Furniture Moving,Construction Assistance|Electrical Assistance|Furniture Moving,0.9277,6.88,1,19.68,4.3,934,0.7042,28.1,0.184,0,0,synthetic_rule_policy_v1
+HS02708,T0557,H0384,Plumbing Assistance,Construction Assistance|Plumbing Assistance,0.8525,6.13,1,0.37,4.3,2,0.0682,28.1,0.7274,2,1,synthetic_rule_policy_v1
+HS02763,T0280,H0384,Loading and Unloading,Construction Assistance|Electrical Assistance|Loading and Unloading,0.8826,4.01,1,14.02,4.3,934,0.0784,28.1,0.8399,12,0,synthetic_rule_policy_v1
+HS02897,T0279,H0384,Loading and Unloading,Construction Assistance|Electrical Assistance|Furniture Moving,0.5778,2.19,1,19.68,4.3,934,0.0784,28.1,0.8399,1,1,synthetic_rule_policy_v1
+HS02965,T0054,H0384,Painting Assistance,Construction Assistance|Electrical Assistance|Painting Assistance,0.9077,27.34,1,19.68,4.3,934,0.0784,28.1,0.8399,1,0,synthetic_rule_policy_v1
+HS03448,T0204,H0384,Plumbing Assistance,Construction Assistance|Plumbing Assistance,0.9313,2.61,1,0.58,4.3,4,0.0583,28.1,0.8521,0,1,synthetic_rule_policy_v1
+HS04040,T0069,H0384,Loading and Unloading,Construction Assistance|Electrical Assistance|Loading and Unloading,0.9723,3.85,1,19.68,4.3,934,0.0253,28.1,0.8188,1,1,synthetic_rule_policy_v1
+HS04074,T0597,H0384,Gardening,Construction Assistance|Electrical Assistance|Furniture Moving,0.135,16.12,0,19.68,4.3,934,0.0784,5.1,0.8399,1,0,synthetic_rule_policy_v1
+HS04167,T0084,H0384,Electrical Assistance,Construction Assistance|Electrical Assistance|Furniture Moving,0.8278,17.24,1,19.68,4.41,934,0.658,28.1,0.326,6,0,synthetic_rule_policy_v1
+HS04414,T0299,H0384,Cleaning Assistance,Construction Assistance|Electrical Assistance|Furniture Moving,0.1707,0.66,1,19.68,4.59,934,0.7202,28.1,0.3264,0,0,synthetic_rule_policy_v1
+HS04707,T0432,H0384,Plumbing Assistance,Construction Assistance|Electrical Assistance|Furniture Moving,0.4511,1.66,1,19.68,4.3,934,0.0784,28.1,0.8399,1,1,synthetic_rule_policy_v1
+HS04734,T0294,H0384,Cleaning Assistance,Cleaning Assistance|Construction Assistance|Electrical Assistance,0.9753,24.34,1,19.68,4.3,934,0.0784,28.1,0.8399,3,0,synthetic_rule_policy_v1
+HS04831,T0381,H0384,Loading and Unloading,Construction Assistance|Electrical Assistance|Loading and Unloading,0.9044,2.64,0,19.68,4.3,934,0.0784,28.1,0.8399,2,0,synthetic_rule_policy_v1
+HS00007,T0271,H0358,Cleaning Assistance,General Labour|Painting Assistance,0.4708,2.42,1,0.34,4.17,0,0.2634,57.4,0.7425,4,1,synthetic_rule_policy_v1
+HS00380,T0155,H0358,Construction Assistance,Cleaning Assistance|General Labour|Painting Assistance,0.6203,5.49,1,0.34,4.17,0,0.5102,57.4,0.282,6,0,synthetic_rule_policy_v1
+HS00629,T0066,H0358,Cleaning Assistance,Cleaning Assistance|General Labour|Painting Assistance,0.8801,25.42,0,0.34,4.17,0,0.2634,59.7,0.7425,9,0,synthetic_rule_policy_v1
+HS00846,T0050,H0358,Electrical Assistance,Cleaning Assistance|General Labour|Painting Assistance,0.5836,5.78,1,0.34,4.17,0,0.799,57.4,0.4,3,0,synthetic_rule_policy_v1
+HS00913,T0516,H0358,Loading and Unloading,Cleaning Assistance|General Labour|Painting Assistance,0.5115,15.66,1,0.34,4.88,0,0.5215,57.4,0.235,1,0,synthetic_rule_policy_v1
+HS00924,T0483,H0358,Cleaning Assistance,Cleaning Assistance|General Labour|Painting Assistance,0.9314,7.41,1,1.05,4.17,2,0.0182,57.4,0.8499,2,1,synthetic_rule_policy_v1
+HS01254,T0393,H0358,Construction Assistance,Cleaning Assistance|General Labour|Painting Assistance,0.6227,11.27,1,0.34,4.97,0,0.7408,57.4,0.2589,1,0,synthetic_rule_policy_v1
+HS01259,T0281,H0358,Cleaning Assistance,Cleaning Assistance|General Labour|Painting Assistance,0.9898,16.07,1,0.34,4.17,0,0.7601,57.4,0.2117,6,0,synthetic_rule_policy_v1
+HS01573,T0588,H0358,Loading and Unloading,Cleaning Assistance|General Labour|Loading and Unloading,0.821,3.51,0,0.34,4.17,0,0.2634,57.4,0.7425,5,0,synthetic_rule_policy_v1
+HS01688,T0049,H0358,Plumbing Assistance,Cleaning Assistance|General Labour|Painting Assistance,0.4758,8.69,1,0.34,4.62,0,0.4518,57.4,0.2834,0,0,synthetic_rule_policy_v1
+HS01709,T0230,H0358,Furniture Moving,Cleaning Assistance|Furniture Moving,0.8375,1.87,1,1.28,4.17,4,0.0787,57.4,0.8064,0,1,synthetic_rule_policy_v1
+HS01933,T0117,H0358,Loading and Unloading,Cleaning Assistance|General Labour|Painting Assistance,0.4975,8.25,1,0.34,4.56,0,0.6706,57.4,0.1735,4,0,synthetic_rule_policy_v1
+HS02311,T0025,H0358,Electrical Assistance,Cleaning Assistance|General Labour|Painting Assistance,0.4593,15.02,1,0.34,4.85,0,0.3524,57.4,0.1673,1,0,synthetic_rule_policy_v1
+HS02694,T0008,H0358,Plumbing Assistance,Cleaning Assistance|General Labour|Plumbing Assistance,0.9665,2.74,1,0.34,4.17,0,0.0524,57.4,0.7979,1,1,synthetic_rule_policy_v1
+HS02785,T0142,H0358,Furniture Moving,Cleaning Assistance|General Labour|Painting Assistance,0.5814,24.77,1,0.34,4.17,0,0.2634,70.7,0.7425,2,0,synthetic_rule_policy_v1
+HS02945,T0052,H0358,Furniture Moving,Cleaning Assistance|Furniture Moving|General Labour,0.914,13.31,1,19.99,4.17,0,0.2634,57.4,0.7425,9,1,synthetic_rule_policy_v1
+HS03452,T0567,H0358,Cleaning Assistance,General Labour|Painting Assistance,0.5731,0.78,1,0.34,4.17,0,0.2634,57.4,0.7425,2,1,synthetic_rule_policy_v1
+HS04643,T0248,H0358,Construction Assistance,Cleaning Assistance|General Labour|Painting Assistance,0.6236,17.15,1,0.34,4.17,0,0.6373,57.4,0.2864,0,0,synthetic_rule_policy_v1
+HS04684,T0577,H0358,General Labour,Cleaning Assistance|General Labour|Painting Assistance,0.9171,1.89,1,0.34,4.17,0,0.8966,57.4,0.302,1,0,synthetic_rule_policy_v1
+HS00447,T0336,H0381,Electrical Assistance,Electrical Assistance|Furniture Moving|Plumbing Assistance,0.9182,27.17,1,17.65,1.93,711,0.5045,47.1,0.7382,5,0,synthetic_rule_policy_v1
+HS00569,T0246,H0381,Loading and Unloading,Electrical Assistance|Furniture Moving|Loading and Unloading,0.919,27.93,1,17.65,1.93,711,0.5045,47.1,0.7382,6,0,synthetic_rule_policy_v1
+HS00610,T0255,H0381,Gardening,Electrical Assistance|Furniture Moving|Gardening,0.8898,24.89,1,17.65,1.93,711,0.5045,47.1,0.7382,5,0,synthetic_rule_policy_v1
+HS00699,T0046,H0381,General Labour,Electrical Assistance|Furniture Moving|Plumbing Assistance,0.5408,25.14,1,17.65,1.93,711,0.5045,167.1,0.7382,10,0,synthetic_rule_policy_v1
+HS00823,T0172,H0381,Loading and Unloading,Electrical Assistance|Furniture Moving|Plumbing Assistance,0.5623,16.24,1,17.65,4.92,711,0.6284,47.1,0.2032,3,0,synthetic_rule_policy_v1
+HS01065,T0102,H0381,Furniture Moving,Electrical Assistance|Furniture Moving|Plumbing Assistance,0.9991,12.78,1,17.65,4.62,711,0.5726,47.1,0.1129,5,0,synthetic_rule_policy_v1
+HS01231,T0338,H0381,Cleaning Assistance,Cleaning Assistance|Electrical Assistance,0.8213,2.06,1,0.16,1.93,4,0.0661,47.1,0.7746,0,1,synthetic_rule_policy_v1
+HS01691,T0402,H0381,Plumbing Assistance,Electrical Assistance|Furniture Moving|Plumbing Assistance,0.9791,3.63,1,14.64,1.93,711,0.5045,47.1,0.7382,14,0,synthetic_rule_policy_v1
+HS01785,T0223,H0381,Plumbing Assistance,Electrical Assistance|Furniture Moving|Plumbing Assistance,0.9084,11.69,1,8.3,1.93,711,0.5045,47.1,0.7382,12,0,synthetic_rule_policy_v1
+HS02395,T0450,H0381,Cleaning Assistance,Cleaning Assistance|Electrical Assistance|Furniture Moving,0.9136,1.53,1,17.65,4.07,401,0.0784,47.1,0.8382,6,1,synthetic_rule_policy_v1
+HS02815,T0375,H0381,Electrical Assistance,Electrical Assistance|Furniture Moving|Plumbing Assistance,0.833,0.33,1,17.65,1.93,711,0.0101,47.1,0.8566,3,1,synthetic_rule_policy_v1
+HS03106,T0270,H0381,Gardening,Electrical Assistance|Furniture Moving|Plumbing Assistance,0.1951,14.87,1,17.65,1.93,711,0.5533,47.1,0.1766,3,0,synthetic_rule_policy_v1
+HS03748,T0512,H0381,Plumbing Assistance,Electrical Assistance|Furniture Moving|Plumbing Assistance,0.8623,15.77,1,17.65,3.46,600,0.1103,47.1,0.8123,4,1,synthetic_rule_policy_v1
+HS04310,T0419,H0381,Cleaning Assistance,Cleaning Assistance|Electrical Assistance|Furniture Moving,0.9965,4.79,1,17.65,3.8,489,0.018,47.1,0.8156,1,1,synthetic_rule_policy_v1
+HS04491,T0119,H0381,Cleaning Assistance,Cleaning Assistance|Electrical Assistance|Furniture Moving,0.8288,7.22,0,17.65,1.93,711,0.5045,47.1,0.7382,5,0,synthetic_rule_policy_v1
+HS04872,T0334,H0381,Electrical Assistance,Electrical Assistance|Furniture Moving|Plumbing Assistance,0.8663,4.26,1,17.65,4.87,711,0.3863,47.1,0.3524,2,1,synthetic_rule_policy_v1
+HS04913,T0444,H0381,Painting Assistance,Electrical Assistance|Furniture Moving|Plumbing Assistance,0.2321,0.71,1,17.65,1.93,711,0.4874,47.1,0.1505,0,0,synthetic_rule_policy_v1
+HS04964,T0324,H0381,General Labour,Electrical Assistance|Furniture Moving|General Labour,0.9216,4.42,1,17.65,1.93,711,0.0082,47.1,0.8256,1,1,synthetic_rule_policy_v1
+HS00056,T0286,H0161,General Labour,Construction Assistance|Gardening|General Labour|Loading and Unloading,0.8243,10.77,1,5.61,3.69,388,0.5006,46.1,0.3112,5,0,synthetic_rule_policy_v1
+HS00577,T0233,H0161,Loading and Unloading,Construction Assistance|Gardening|General Labour|Loading and Unloading,0.8975,3.55,1,0.14,3.69,2,0.0519,46.1,0.8009,2,1,synthetic_rule_policy_v1
+HS00700,T0044,H0161,Construction Assistance,Construction Assistance|Gardening|General Labour|Loading and Unloading,0.9124,3.55,1,0.61,3.69,1,0.0022,46.1,0.8433,2,1,synthetic_rule_policy_v1
+HS00786,T0426,H0161,Furniture Moving,Construction Assistance|Gardening|General Labour|Loading and Unloading,0.5781,8.91,1,5.61,3.69,388,0.1315,141.6,0.9563,2,1,synthetic_rule_policy_v1
+HS01427,T0030,H0161,Construction Assistance,Construction Assistance|Gardening|General Labour|Loading and Unloading,0.8159,6.21,1,15.53,3.69,388,0.1315,46.1,0.9563,9,1,synthetic_rule_policy_v1
+HS01598,T0225,H0161,Plumbing Assistance,Construction Assistance|Gardening|Plumbing Assistance,0.8966,26.42,1,5.61,3.69,388,0.1315,46.1,0.9563,4,0,synthetic_rule_policy_v1
+HS01861,T0158,H0161,Gardening,Construction Assistance|Gardening|General Labour|Loading and Unloading,0.7734,9.96,1,17.12,3.69,388,0.1315,46.1,0.9563,15,0,synthetic_rule_policy_v1
+HS01912,T0490,H0161,Gardening,Construction Assistance|Gardening|General Labour|Loading and Unloading,0.7405,1.36,1,18.34,3.69,388,0.1315,46.1,0.9563,11,0,synthetic_rule_policy_v1
+HS02008,T0212,H0161,Plumbing Assistance,Construction Assistance|Gardening|Plumbing Assistance,0.9943,13.42,1,5.61,4.09,623,0.0117,46.1,0.831,5,1,synthetic_rule_policy_v1
+HS02477,T0576,H0161,Construction Assistance,Construction Assistance|Gardening|General Labour|Loading and Unloading,0.8243,1.46,1,0.48,3.69,0,0.0261,46.1,0.7557,0,1,synthetic_rule_policy_v1
+HS02551,T0132,H0161,Painting Assistance,Construction Assistance|Gardening|Painting Assistance,0.894,7.23,0,5.61,3.69,388,0.1315,46.1,0.9563,3,0,synthetic_rule_policy_v1
+HS03047,T0383,H0161,General Labour,Construction Assistance|Gardening|General Labour|Loading and Unloading,0.7448,9.9,1,5.61,3.82,333,0.0784,46.1,0.8434,5,1,synthetic_rule_policy_v1
+HS03123,T0168,H0161,Furniture Moving,Construction Assistance|Furniture Moving|Gardening,0.9669,4.16,1,15.51,3.69,388,0.1315,46.1,0.9563,9,1,synthetic_rule_policy_v1
+HS03534,T0080,H0161,Plumbing Assistance,Construction Assistance|Gardening|Plumbing Assistance,0.9567,7.42,1,5.61,3.9,351,0.026,46.1,0.8821,2,1,synthetic_rule_policy_v1
+HS04571,T0134,H0161,Gardening,Construction Assistance|Gardening|General Labour|Loading and Unloading,0.8133,3.58,1,5.61,3.69,388,0.0067,46.1,0.7666,2,1,synthetic_rule_policy_v1
+HS04574,T0239,H0161,Cleaning Assistance,Construction Assistance|Gardening|General Labour|Loading and Unloading,0.6631,5.66,1,5.61,4.99,388,0.5283,46.1,0.1837,6,0,synthetic_rule_policy_v1
+HS04633,T0379,H0161,Construction Assistance,Construction Assistance|Gardening|General Labour|Loading and Unloading,0.8321,3.01,0,5.61,3.69,388,0.1315,46.1,0.9563,3,0,synthetic_rule_policy_v1
+HS04962,T0254,H0161,Cleaning Assistance,Cleaning Assistance|Construction Assistance|Gardening,0.9241,15.99,1,6.03,3.69,388,0.1315,46.1,0.9563,10,1,synthetic_rule_policy_v1
+HS00006,T0147,H0270,Loading and Unloading,Plumbing Assistance,0.1326,0.18,1,6.49,2.63,890,0.1608,9.8,0.8689,0,0,synthetic_rule_policy_v1
+HS00008,T0100,H0270,Furniture Moving,Furniture Moving|Plumbing Assistance,0.882,3.82,0,6.49,2.63,890,0.1608,9.8,0.8689,6,0,synthetic_rule_policy_v1
+HS00680,T0176,H0270,Painting Assistance,Plumbing Assistance,0.0288,9.59,1,6.49,2.63,890,0.5239,9.8,0.4258,4,0,synthetic_rule_policy_v1
+HS00683,T0035,H0270,Electrical Assistance,Plumbing Assistance,0.1044,1.64,1,6.49,2.63,890,0.5102,9.8,0.3463,0,0,synthetic_rule_policy_v1
+HS00808,T0116,H0270,Gardening,Plumbing Assistance,0.2319,8.1,1,6.49,4.64,890,0.672,9.8,0.3701,1,0,synthetic_rule_policy_v1
+HS00874,T0484,H0270,Electrical Assistance,Electrical Assistance|Plumbing Assistance,0.9292,1.27,1,6.49,3.75,749,0.0563,9.8,0.8615,5,1,synthetic_rule_policy_v1
+HS01457,T0185,H0270,Painting Assistance,Plumbing Assistance,0.0496,3.72,1,6.49,2.63,890,0.1608,118.1,0.8689,9,0,synthetic_rule_policy_v1
+HS02035,T0004,H0270,Construction Assistance,Construction Assistance|Plumbing Assistance,0.8799,5.41,1,0.53,2.63,2,0.0445,9.8,0.8015,1,1,synthetic_rule_policy_v1
+HS02716,T0383,H0270,General Labour,General Labour|Plumbing Assistance,0.8249,7.78,0,6.49,2.63,890,0.1608,9.8,0.8689,1,0,synthetic_rule_policy_v1
+HS02948,T0274,H0270,General Labour,General Labour|Plumbing Assistance,0.842,1.3,1,6.49,2.63,890,0.0793,9.8,0.9091,3,1,synthetic_rule_policy_v1
+HS03429,T0399,H0270,Cleaning Assistance,Plumbing Assistance,0.2103,3.35,1,6.49,4.87,890,0.5067,9.8,0.3614,2,0,synthetic_rule_policy_v1
+HS03647,T0226,H0270,Cleaning Assistance,Plumbing Assistance,0.1129,8.42,1,6.49,2.63,890,0.7143,9.8,0.3284,2,0,synthetic_rule_policy_v1
+HS03776,T0481,H0270,Cleaning Assistance,Plumbing Assistance,0.2416,10.78,1,6.49,2.63,890,0.1608,115.1,0.8689,8,0,synthetic_rule_policy_v1
+HS03828,T0414,H0270,Furniture Moving,Plumbing Assistance,0.0365,2.98,1,6.49,2.63,890,0.4505,9.8,0.1569,4,0,synthetic_rule_policy_v1
+HS04308,T0461,H0270,Plumbing Assistance,General Labour,0.4671,0.8,1,6.49,2.63,890,0.1608,9.8,0.8689,3,1,synthetic_rule_policy_v1
+HS04474,T0595,H0270,Cleaning Assistance,Cleaning Assistance|Plumbing Assistance,0.9376,11.78,1,11.74,2.63,890,0.1608,9.8,0.8689,12,0,synthetic_rule_policy_v1
+HS04730,T0333,H0270,Cleaning Assistance,Plumbing Assistance,0.0512,20.1,1,6.49,2.63,890,0.1608,146.1,0.8689,5,0,synthetic_rule_policy_v1
+HS00654,T0419,H0223,Cleaning Assistance,Construction Assistance|Electrical Assistance|Furniture Moving|Gardening,0.5335,12.18,0,6.54,3.42,792,0.1792,76.0,0.9688,4,0,synthetic_rule_policy_v1
+HS00668,T0557,H0223,Plumbing Assistance,Construction Assistance|Plumbing Assistance,0.9185,1.12,1,0.03,3.42,4,0.078,117.5,0.7912,0,1,synthetic_rule_policy_v1
+HS00972,T0479,H0223,Gardening,Construction Assistance|Electrical Assistance|Furniture Moving|Gardening,0.9119,11.35,1,6.54,4.82,792,0.5577,117.5,0.184,2,0,synthetic_rule_policy_v1
+HS01176,T0362,H0223,General Labour,Construction Assistance|General Labour,0.9044,4.02,1,0.04,3.42,3,0.0264,117.5,0.7131,1,1,synthetic_rule_policy_v1
+HS01588,T0160,H0223,Electrical Assistance,Construction Assistance|Electrical Assistance|Furniture Moving|Gardening,0.8023,15.99,1,6.54,4.53,792,0.6609,117.5,0.3844,1,0,synthetic_rule_policy_v1
+HS02061,T0162,H0223,Gardening,Construction Assistance|Electrical Assistance|Furniture Moving,0.0294,2.52,1,6.54,3.42,792,0.1792,117.5,0.9688,2,0,synthetic_rule_policy_v1
+HS02116,T0379,H0223,Construction Assistance,Construction Assistance|Electrical Assistance|Furniture Moving|Gardening,0.894,18.56,1,6.54,3.42,792,0.1792,166.8,0.9688,2,1,synthetic_rule_policy_v1
+HS02134,T0117,H0223,Loading and Unloading,Construction Assistance|Electrical Assistance|Furniture Moving|Gardening,0.454,2.46,1,6.54,3.42,792,0.6585,117.5,0.3237,1,0,synthetic_rule_policy_v1
+HS02932,T0202,H0223,General Labour,Construction Assistance|Electrical Assistance|Furniture Moving|Gardening,0.7063,11.59,1,6.54,3.42,792,0.4755,117.5,0.366,0,0,synthetic_rule_policy_v1
+HS02973,T0507,H0223,Painting Assistance,Construction Assistance|Electrical Assistance|Painting Assistance,0.9542,2.86,1,6.54,3.42,792,0.0681,117.5,0.8419,0,1,synthetic_rule_policy_v1
+HS03018,T0227,H0223,Electrical Assistance,Construction Assistance|Electrical Assistance|Furniture Moving|Gardening,0.7675,0.52,1,6.54,3.42,792,0.0826,117.5,0.7609,0,1,synthetic_rule_policy_v1
+HS03924,T0380,H0223,Cleaning Assistance,Construction Assistance|Electrical Assistance|Furniture Moving|Gardening,0.5201,3.13,1,6.54,3.42,792,0.1792,135.5,0.9688,4,1,synthetic_rule_policy_v1
+HS04122,T0593,H0223,Cleaning Assistance,Cleaning Assistance|Construction Assistance|Electrical Assistance,0.9467,5.48,1,19.87,3.42,792,0.1792,117.5,0.9688,12,0,synthetic_rule_policy_v1
+HS04175,T0173,H0223,Plumbing Assistance,Construction Assistance|Electrical Assistance|Plumbing Assistance,0.9323,0.36,1,6.54,3.42,792,0.0796,117.5,0.777,1,1,synthetic_rule_policy_v1
+HS04236,T0576,H0223,Construction Assistance,Construction Assistance|Electrical Assistance|Furniture Moving|Gardening,0.7659,2.97,1,6.54,4.64,792,0.4368,117.5,0.374,4,1,synthetic_rule_policy_v1
+HS04322,T0031,H0223,Painting Assistance,Construction Assistance|Electrical Assistance|Painting Assistance,0.8677,2.53,1,6.54,3.42,792,0.0756,117.5,0.9891,3,1,synthetic_rule_policy_v1
+HS04743,T0005,H0223,Construction Assistance,Construction Assistance|Electrical Assistance|Furniture Moving|Gardening,0.8146,3.54,1,18.93,3.42,792,0.1792,117.5,0.9688,11,0,synthetic_rule_policy_v1
+HS00328,T0095,H0210,General Labour,Electrical Assistance|General Labour,0.998,11.97,1,13.04,3.47,700,0.0311,53.2,0.8375,0,1,synthetic_rule_policy_v1
+HS00501,T0485,H0210,Painting Assistance,Electrical Assistance|Painting Assistance,0.9072,7.22,1,0.17,2.45,3,0.0137,53.2,0.7402,2,1,synthetic_rule_policy_v1
+HS01078,T0269,H0210,Gardening,Electrical Assistance,0.2452,2.14,1,13.04,4.91,954,0.398,53.2,0.3146,4,0,synthetic_rule_policy_v1
+HS01183,T0116,H0210,Gardening,Electrical Assistance,0.0934,15.14,1,13.04,4.5,954,0.4039,53.2,0.3229,3,0,synthetic_rule_policy_v1
+HS01257,T0355,H0210,General Labour,Gardening,0.0642,0.14,1,13.04,2.45,954,0.5187,53.2,0.7573,4,0,synthetic_rule_policy_v1
+HS01397,T0537,H0210,Painting Assistance,Electrical Assistance|Painting Assistance,0.917,4.99,0,13.04,2.45,954,0.5187,53.2,0.7573,1,0,synthetic_rule_policy_v1
+HS01614,T0343,H0210,Gardening,Electrical Assistance,0.2304,2.67,1,13.04,2.45,954,0.5187,53.2,0.7573,0,0,synthetic_rule_policy_v1
+HS01700,T0045,H0210,Loading and Unloading,Electrical Assistance|Loading and Unloading,0.8933,21.24,1,13.04,2.45,954,0.5187,53.2,0.7573,6,0,synthetic_rule_policy_v1
+HS02851,T0397,H0210,Loading and Unloading,Electrical Assistance,0.1313,5.62,1,13.04,4.45,954,0.7383,53.2,0.3108,4,0,synthetic_rule_policy_v1
+HS03373,T0025,H0210,Electrical Assistance,Electrical Assistance,0.9879,16.13,1,13.04,2.45,954,0.5187,104.3,0.7573,5,0,synthetic_rule_policy_v1
+HS03459,T0370,H0210,Plumbing Assistance,Electrical Assistance,0.1705,17.23,1,13.04,2.45,954,0.5187,100.9,0.7573,4,0,synthetic_rule_policy_v1
+HS04030,T0461,H0210,Plumbing Assistance,Electrical Assistance,0.0949,10.87,1,13.04,2.45,954,0.8129,53.2,0.4468,0,0,synthetic_rule_policy_v1
+HS04126,T0428,H0210,Electrical Assistance,Electrical Assistance,0.8665,1.45,1,13.04,2.45,954,0.029,53.2,0.7803,2,1,synthetic_rule_policy_v1
+HS04219,T0167,H0210,Cleaning Assistance,Electrical Assistance,0.054,21.84,1,13.04,2.45,954,0.5187,96.7,0.7573,4,0,synthetic_rule_policy_v1
+HS04644,T0565,H0210,General Labour,Electrical Assistance|General Labour,0.9729,0.95,0,13.04,2.45,954,0.5187,53.2,0.7573,6,0,synthetic_rule_policy_v1
+HS04852,T0225,H0210,Plumbing Assistance,Electrical Assistance|Plumbing Assistance,0.8218,27.09,1,13.04,2.45,954,0.5187,53.2,0.7573,6,0,synthetic_rule_policy_v1
+HS04948,T0128,H0210,Plumbing Assistance,Electrical Assistance,0.2401,6.97,1,13.04,4.74,954,0.7,53.2,0.1732,4,0,synthetic_rule_policy_v1
+HS00102,T0464,H0243,Construction Assistance,Cleaning Assistance|Furniture Moving|Loading and Unloading|Painting Assistance,0.5459,15.82,1,7.43,2.63,955,0.2058,137.1,0.9411,4,1,synthetic_rule_policy_v1
+HS00115,T0430,H0243,Plumbing Assistance,Cleaning Assistance|Furniture Moving|Loading and Unloading|Painting Assistance,0.1518,5.42,1,7.43,4.49,955,0.5411,14.7,0.1497,4,0,synthetic_rule_policy_v1
+HS00549,T0414,H0243,Furniture Moving,Cleaning Assistance|Furniture Moving|Loading and Unloading|Painting Assistance,0.8797,20.26,1,7.43,2.63,955,0.2058,121.3,0.9411,1,0,synthetic_rule_policy_v1
+HS00708,T0212,H0243,Plumbing Assistance,Cleaning Assistance|Furniture Moving|Plumbing Assistance,0.9262,5.58,1,7.43,3.66,749,0.0185,14.7,0.8117,6,1,synthetic_rule_policy_v1
+HS01145,T0431,H0243,Loading and Unloading,Cleaning Assistance|Furniture Moving|Loading and Unloading|Painting Assistance,0.8244,7.78,1,19.71,2.63,955,0.2058,14.7,0.9411,11,0,synthetic_rule_policy_v1
+HS01162,T0179,H0243,General Labour,Cleaning Assistance|Furniture Moving|Loading and Unloading|Painting Assistance,0.72,17.12,0,7.43,2.63,955,0.2058,103.5,0.9411,9,0,synthetic_rule_policy_v1
+HS01864,T0128,H0243,Plumbing Assistance,Cleaning Assistance|Furniture Moving|Plumbing Assistance,0.8348,11.9,1,17.48,2.63,955,0.2058,14.7,0.9411,14,0,synthetic_rule_policy_v1
+HS01900,T0318,H0243,Plumbing Assistance,Cleaning Assistance|Plumbing Assistance,0.8654,7.45,1,0.91,2.63,4,0.0435,14.7,0.7064,0,1,synthetic_rule_policy_v1
+HS01922,T0228,H0243,Gardening,Cleaning Assistance|Furniture Moving|Gardening,0.864,29.23,1,7.43,2.63,955,0.2058,14.7,0.9411,2,0,synthetic_rule_policy_v1
+HS02341,T0319,H0243,General Labour,Cleaning Assistance|General Labour,0.9332,3.6,1,0.34,2.63,4,0.0087,14.7,0.7629,0,1,synthetic_rule_policy_v1
+HS02353,T0117,H0243,Loading and Unloading,Cleaning Assistance|Furniture Moving|Loading and Unloading|Painting Assistance,0.8451,4.52,1,10.21,2.63,955,0.2058,14.7,0.9411,9,1,synthetic_rule_policy_v1
+HS02447,T0340,H0243,General Labour,Cleaning Assistance|Furniture Moving|General Labour,0.9176,3.76,0,7.43,2.63,955,0.2058,14.7,0.9411,5,0,synthetic_rule_policy_v1
+HS02923,T0547,H0243,Construction Assistance,Cleaning Assistance|Construction Assistance|Furniture Moving,0.8311,23.2,1,7.43,2.63,955,0.2058,14.7,0.9411,5,0,synthetic_rule_policy_v1
+HS03977,T0573,H0243,Cleaning Assistance,Cleaning Assistance|Furniture Moving|Loading and Unloading|Painting Assistance,0.8524,0.28,1,7.43,2.63,955,0.0374,14.7,0.7878,2,1,synthetic_rule_policy_v1
+HS04534,T0306,H0243,Furniture Moving,Cleaning Assistance|Furniture Moving|Loading and Unloading|Painting Assistance,0.8206,5.23,1,0.63,2.63,3,0.0568,14.7,0.7147,1,1,synthetic_rule_policy_v1
+HS04836,T0502,H0243,Gardening,Cleaning Assistance|Furniture Moving|Loading and Unloading|Painting Assistance,0.5816,2.64,0,7.43,2.63,955,0.2058,6.4,0.9411,11,0,synthetic_rule_policy_v1
+HS00486,T0084,H0244,Electrical Assistance,Cleaning Assistance|General Labour,0.5791,12.47,1,9.72,3.44,124,0.8334,13.1,0.2249,5,0,synthetic_rule_policy_v1
+HS00718,T0128,H0244,Plumbing Assistance,Cleaning Assistance|General Labour,0.4583,5.38,1,9.72,3.44,124,0.4791,13.1,0.2711,0,0,synthetic_rule_policy_v1
+HS00719,T0325,H0244,General Labour,Cleaning Assistance|General Labour,0.9763,2.18,0,9.72,3.44,124,0.135,13.1,0.8485,4,0,synthetic_rule_policy_v1
+HS00727,T0228,H0244,Gardening,Cleaning Assistance|General Labour,0.6821,0.42,1,9.72,3.44,124,0.135,13.1,0.8485,3,1,synthetic_rule_policy_v1
+HS00837,T0086,H0244,Plumbing Assistance,Cleaning Assistance|General Labour|Plumbing Assistance,0.8314,4.8,0,9.72,3.44,124,0.135,13.1,0.8485,6,0,synthetic_rule_policy_v1
+HS00908,T0540,H0244,Loading and Unloading,Cleaning Assistance|General Labour,0.5056,3.06,1,9.72,3.44,124,0.135,13.1,0.8485,2,1,synthetic_rule_policy_v1
+HS01070,T0278,H0244,Electrical Assistance,Cleaning Assistance|Electrical Assistance|General Labour,0.9456,7.8,1,9.72,3.69,454,0.081,13.1,0.8896,1,1,synthetic_rule_policy_v1
+HS02132,T0095,H0244,General Labour,Cleaning Assistance|General Labour,0.9185,6.19,0,9.72,3.44,124,0.135,13.1,0.8485,0,0,synthetic_rule_policy_v1
+HS02321,T0318,H0244,Plumbing Assistance,Cleaning Assistance|General Labour|Plumbing Assistance,0.8738,1.52,1,16.13,3.44,124,0.135,13.1,0.8485,12,0,synthetic_rule_policy_v1
+HS02438,T0097,H0244,Cleaning Assistance,General Labour,0.5765,3.49,1,9.72,3.44,124,0.135,13.1,0.8485,3,1,synthetic_rule_policy_v1
+HS03075,T0249,H0244,Electrical Assistance,Cleaning Assistance|General Labour,0.4994,3.87,1,9.72,3.44,124,0.6785,13.1,0.4409,2,0,synthetic_rule_policy_v1
+HS03443,T0360,H0244,Plumbing Assistance,Cleaning Assistance|General Labour,0.4849,1.62,1,9.72,3.44,124,0.135,13.1,0.8485,0,1,synthetic_rule_policy_v1
+HS03795,T0332,H0244,Construction Assistance,Cleaning Assistance|Construction Assistance|General Labour,0.8903,5.55,1,9.72,3.44,124,0.0735,13.1,0.846,3,1,synthetic_rule_policy_v1
+HS04786,T0462,H0244,Furniture Moving,Cleaning Assistance|General Labour,0.5932,11.85,1,9.72,3.44,124,0.4952,13.1,0.1739,5,0,synthetic_rule_policy_v1
+HS04827,T0475,H0244,Gardening,Cleaning Assistance|Gardening|General Labour,0.845,6.96,1,7.28,3.44,124,0.135,13.1,0.8485,12,0,synthetic_rule_policy_v1
+HS04849,T0171,H0244,Loading and Unloading,Cleaning Assistance|General Labour,0.6024,3.13,1,9.72,3.44,124,0.135,13.1,0.8485,6,1,synthetic_rule_policy_v1
+HS00236,T0076,H0377,Painting Assistance,Painting Assistance,0.8205,23.1,1,0.95,2.48,465,0.1287,79.8,0.8115,4,0,synthetic_rule_policy_v1
+HS00755,T0322,H0377,Loading and Unloading,Painting Assistance,0.1341,1.88,1,0.95,2.48,465,0.1287,79.8,0.8115,6,0,synthetic_rule_policy_v1
+HS01528,T0588,H0377,Loading and Unloading,Loading and Unloading|Painting Assistance,0.8727,6.52,1,1.3,2.48,4,0.0704,79.8,0.9046,2,1,synthetic_rule_policy_v1
+HS02115,T0061,H0377,General Labour,General Labour|Painting Assistance,0.9093,11.66,1,17.0,2.48,465,0.1287,79.8,0.8115,13,0,synthetic_rule_policy_v1
+HS02345,T0208,H0377,General Labour,General Labour|Painting Assistance,0.8235,6.63,0,0.95,2.48,465,0.1287,79.8,0.8115,0,0,synthetic_rule_policy_v1
+HS02399,T0181,H0377,General Labour,Gardening,0.1187,1.54,1,0.95,2.48,465,0.1287,79.8,0.8115,4,0,synthetic_rule_policy_v1
+HS02550,T0512,H0377,Plumbing Assistance,Painting Assistance|Plumbing Assistance,0.8599,14.72,1,0.95,3.65,586,0.0628,79.8,0.9188,2,1,synthetic_rule_policy_v1
+HS03494,T0101,H0377,Electrical Assistance,Electrical Assistance|Painting Assistance,0.9378,3.69,1,0.95,2.48,465,0.0492,79.8,0.8502,2,1,synthetic_rule_policy_v1
+HS03555,T0586,H0377,General Labour,General Labour|Painting Assistance,0.9947,1.92,0,0.95,2.48,465,0.1287,79.8,0.8115,0,0,synthetic_rule_policy_v1
+HS03686,T0515,H0377,General Labour,General Labour|Painting Assistance,0.8516,4.24,1,0.51,2.48,2,0.0699,79.8,0.9223,1,1,synthetic_rule_policy_v1
+HS03878,T0437,H0377,Gardening,Painting Assistance,0.1469,1.86,1,0.95,4.54,465,0.4164,79.8,0.1147,1,0,synthetic_rule_policy_v1
+HS04046,T0411,H0377,Furniture Moving,Painting Assistance,0.0238,17.76,1,0.95,4.94,465,0.6939,79.8,0.3855,3,0,synthetic_rule_policy_v1
+HS04328,T0599,H0377,Gardening,Painting Assistance,0.2052,2.17,1,0.95,4.99,465,0.5147,79.8,0.3919,6,0,synthetic_rule_policy_v1
+HS04490,T0263,H0377,Cleaning Assistance,Cleaning Assistance|Painting Assistance,0.9817,0.99,0,0.95,2.48,465,0.1287,79.8,0.8115,5,0,synthetic_rule_policy_v1
+HS04567,T0041,H0377,Furniture Moving,Furniture Moving|Painting Assistance,0.8747,2.27,1,15.15,2.48,465,0.1287,79.8,0.8115,10,1,synthetic_rule_policy_v1
+HS04649,T0503,H0377,General Labour,Painting Assistance,0.1298,1.19,1,0.95,2.48,465,0.1287,141.4,0.8115,4,0,synthetic_rule_policy_v1
+HS00133,T0454,H0335,Loading and Unloading,Gardening|General Labour|Loading and Unloading,0.9689,4.54,0,19.07,2.6,893,0.0091,79.5,1.0,6,0,synthetic_rule_policy_v1
+HS00153,T0162,H0335,Gardening,Gardening|General Labour|Painting Assistance,0.8353,17.41,1,19.07,4.09,151,0.076,79.5,0.8462,3,1,synthetic_rule_policy_v1
+HS00357,T0224,H0335,Furniture Moving,Furniture Moving|Gardening|General Labour,0.839,15.83,1,12.46,2.6,893,0.0091,79.5,1.0,10,1,synthetic_rule_policy_v1
+HS00648,T0351,H0335,Painting Assistance,Gardening|General Labour,0.5179,2.06,1,19.07,2.6,893,0.0091,79.5,1.0,1,1,synthetic_rule_policy_v1
+HS01212,T0593,H0335,Cleaning Assistance,Cleaning Assistance|Gardening|General Labour,0.8899,24.77,1,19.07,2.6,893,0.0091,79.5,1.0,6,0,synthetic_rule_policy_v1
+HS01566,T0038,H0335,Electrical Assistance,Gardening|General Labour|Painting Assistance,0.5752,5.4,1,19.07,4.76,893,0.4958,79.5,0.3599,4,0,synthetic_rule_policy_v1
+HS01744,T0124,H0335,Painting Assistance,Gardening|General Labour|Painting Assistance,0.8658,5.38,1,19.07,2.6,893,0.0338,79.5,0.9626,3,1,synthetic_rule_policy_v1
+HS02286,T0003,H0335,Gardening,Gardening|General Labour|Painting Assistance,0.9564,29.1,1,19.07,2.6,893,0.0091,79.5,1.0,5,0,synthetic_rule_policy_v1
+HS02329,T0032,H0335,Cleaning Assistance,Cleaning Assistance|Gardening|General Labour,0.8214,16.62,1,8.36,2.6,893,0.0091,79.5,1.0,11,0,synthetic_rule_policy_v1
+HS02437,T0263,H0335,Cleaning Assistance,Cleaning Assistance|Gardening|General Labour,0.8372,6.95,1,17.15,2.6,893,0.0091,79.5,1.0,15,0,synthetic_rule_policy_v1
+HS02528,T0064,H0335,General Labour,Gardening|General Labour|Painting Assistance,0.8922,10.92,1,19.07,4.79,893,0.5775,79.5,0.3623,6,0,synthetic_rule_policy_v1
+HS02882,T0112,H0335,Electrical Assistance,Gardening|General Labour|Painting Assistance,0.461,9.32,1,19.07,4.94,893,0.3985,79.5,0.1882,0,0,synthetic_rule_policy_v1
+HS03275,T0320,H0335,Plumbing Assistance,Gardening|General Labour|Painting Assistance,0.4807,5.41,1,19.07,4.86,893,0.5511,79.5,0.2581,3,0,synthetic_rule_policy_v1
+HS03344,T0199,H0335,Construction Assistance,Construction Assistance|Gardening|General Labour,0.8302,9.04,1,6.73,2.6,893,0.0091,79.5,1.0,13,0,synthetic_rule_policy_v1
+HS03600,T0273,H0335,Furniture Moving,Furniture Moving|Gardening|General Labour,0.9815,3.93,1,19.07,2.6,893,0.0426,79.5,0.7721,1,1,synthetic_rule_policy_v1
+HS03630,T0289,H0335,Painting Assistance,Gardening|General Labour|Painting Assistance,0.9719,3.69,1,19.07,2.6,893,0.0589,79.5,0.8957,1,1,synthetic_rule_policy_v1
+HS00494,T0452,H0168,General Labour,Furniture Moving|General Labour,0.8755,6.86,1,10.21,4.94,833,0.3624,104.3,0.1948,0,1,synthetic_rule_policy_v1
+HS00857,T0305,H0168,Painting Assistance,Furniture Moving|General Labour|Painting Assistance,0.9997,29.87,1,10.21,2.82,833,0.238,104.3,1.0,6,0,synthetic_rule_policy_v1
+HS00951,T0353,H0168,Cleaning Assistance,Furniture Moving|General Labour,0.5382,2.9,1,10.21,2.82,833,0.6813,104.3,0.1973,0,0,synthetic_rule_policy_v1
+HS00967,T0031,H0168,Painting Assistance,Furniture Moving|General Labour|Painting Assistance,0.8861,4.83,1,10.21,3.78,667,0.1156,104.3,0.9307,3,1,synthetic_rule_policy_v1
+HS01352,T0552,H0168,Construction Assistance,Furniture Moving|General Labour,0.5086,8.78,1,10.21,2.82,833,0.8272,104.3,0.2666,1,0,synthetic_rule_policy_v1
+HS01500,T0128,H0168,Plumbing Assistance,Furniture Moving|General Labour|Plumbing Assistance,0.9576,3.04,1,10.21,2.82,833,0.0766,104.3,0.7738,1,1,synthetic_rule_policy_v1
+HS01570,T0160,H0168,Electrical Assistance,Electrical Assistance|Furniture Moving|General Labour,0.9819,0.29,1,10.21,2.82,833,0.0205,104.3,0.8986,0,1,synthetic_rule_policy_v1
+HS01730,T0598,H0168,Electrical Assistance,Furniture Moving|General Labour,0.6015,7.49,1,10.21,4.57,833,0.607,104.3,0.2107,3,0,synthetic_rule_policy_v1
+HS02041,T0072,H0168,Furniture Moving,Furniture Moving|General Labour,0.914,1.09,1,10.21,4.49,833,0.7459,104.3,0.2132,2,0,synthetic_rule_policy_v1
+HS02810,T0546,H0168,Loading and Unloading,Furniture Moving|General Labour,0.6444,13.65,1,10.21,4.41,833,0.5652,104.3,0.1824,1,0,synthetic_rule_policy_v1
+HS02894,T0416,H0168,Plumbing Assistance,Furniture Moving|General Labour|Plumbing Assistance,0.921,26.24,1,10.21,2.82,833,0.238,104.3,1.0,3,0,synthetic_rule_policy_v1
+HS03272,T0330,H0168,Painting Assistance,Furniture Moving|General Labour,0.5527,8.95,1,10.21,2.82,833,0.238,5.9,1.0,10,1,synthetic_rule_policy_v1
+HS03547,T0517,H0168,Electrical Assistance,Furniture Moving|General Labour,0.5224,20.81,1,10.21,2.82,833,0.238,9.1,1.0,2,0,synthetic_rule_policy_v1
+HS04086,T0095,H0168,General Labour,Furniture Moving|General Labour,0.9942,6.06,1,10.21,4.81,833,0.5174,104.3,0.1134,2,0,synthetic_rule_policy_v1
+HS04252,T0434,H0168,Furniture Moving,Furniture Moving|General Labour,0.8918,21.58,1,10.21,2.82,833,0.238,104.3,1.0,5,0,synthetic_rule_policy_v1
+HS04277,T0386,H0168,Furniture Moving,Furniture Moving|General Labour,0.9129,22.02,1,10.21,2.82,833,0.238,6.5,1.0,7,0,synthetic_rule_policy_v1
+HS00696,T0534,H0321,Cleaning Assistance,Furniture Moving|General Labour|Plumbing Assistance,0.5894,3.01,1,9.94,4.32,491,0.5009,10.6,0.5082,1,0,synthetic_rule_policy_v1
+HS00954,T0114,H0321,Painting Assistance,Furniture Moving|General Labour|Painting Assistance,0.8432,14.69,1,8.39,4.32,491,0.5009,10.6,0.5082,14,0,synthetic_rule_policy_v1
+HS01046,T0111,H0321,Cleaning Assistance,Cleaning Assistance|Furniture Moving|General Labour,0.8998,9.56,1,17.97,4.32,491,0.5009,10.6,0.5082,12,0,synthetic_rule_policy_v1
+HS01482,T0308,H0321,Painting Assistance,Furniture Moving|General Labour|Painting Assistance,0.9209,0.39,1,9.94,4.32,491,0.0378,10.6,0.8515,3,1,synthetic_rule_policy_v1
+HS01526,T0550,H0321,Plumbing Assistance,Furniture Moving|General Labour|Plumbing Assistance,0.8369,14.86,1,9.94,3.47,196,0.108,10.6,0.8848,2,1,synthetic_rule_policy_v1
+HS01875,T0557,H0321,Plumbing Assistance,Furniture Moving|General Labour|Plumbing Assistance,0.9803,4.3,0,9.94,4.32,491,0.5009,10.6,0.5082,6,0,synthetic_rule_policy_v1
+HS02328,T0486,H0321,Cleaning Assistance,Furniture Moving|General Labour|Plumbing Assistance,0.5221,13.16,1,9.94,4.52,491,0.3751,10.6,0.2612,5,0,synthetic_rule_policy_v1
+HS02534,T0160,H0321,Electrical Assistance,Furniture Moving|General Labour|Plumbing Assistance,0.5314,1.7,1,9.94,4.32,491,0.5009,10.6,0.5082,4,0,synthetic_rule_policy_v1
+HS02582,T0593,H0321,Cleaning Assistance,Furniture Moving|General Labour|Plumbing Assistance,0.6053,2.66,1,9.94,4.32,491,0.5009,10.6,0.5082,0,0,synthetic_rule_policy_v1
+HS02592,T0138,H0321,Loading and Unloading,Furniture Moving|General Labour|Loading and Unloading,0.9669,2.72,1,8.79,4.32,491,0.5009,10.6,0.5082,11,0,synthetic_rule_policy_v1
+HS02736,T0290,H0321,Painting Assistance,Furniture Moving|General Labour|Painting Assistance,0.8913,4.87,0,9.94,4.32,491,0.5009,10.6,0.5082,3,0,synthetic_rule_policy_v1
+HS03025,T0159,H0321,Painting Assistance,Furniture Moving|General Labour|Painting Assistance,0.866,2.14,1,9.94,4.32,491,0.0721,10.6,0.9881,1,1,synthetic_rule_policy_v1
+HS03490,T0057,H0321,Painting Assistance,Furniture Moving|General Labour|Plumbing Assistance,0.5571,18.0,1,9.94,4.32,491,0.6432,10.6,0.4326,3,0,synthetic_rule_policy_v1
+HS04197,T0452,H0321,General Labour,Furniture Moving|General Labour|Plumbing Assistance,0.8297,21.08,1,9.94,4.32,491,0.5009,10.6,0.5082,1,0,synthetic_rule_policy_v1
+HS04200,T0499,H0321,General Labour,Furniture Moving|General Labour|Plumbing Assistance,0.8372,1.06,0,9.94,4.32,491,0.5009,10.6,0.5082,3,0,synthetic_rule_policy_v1
+HS04419,T0361,H0321,Electrical Assistance,Electrical Assistance|Furniture Moving|General Labour,0.8468,3.38,0,9.94,4.32,491,0.5009,10.6,0.5082,6,0,synthetic_rule_policy_v1
+HS00141,T0523,H0083,Furniture Moving,Construction Assistance|Furniture Moving|Gardening,0.8237,1.43,0,7.24,1.83,73,0.0831,68.0,0.9379,0,0,synthetic_rule_policy_v1
+HS00398,T0160,H0083,Electrical Assistance,Construction Assistance|Gardening,0.454,11.85,1,7.24,1.83,73,0.0831,153.3,0.9379,11,0,synthetic_rule_policy_v1
+HS00653,T0490,H0083,Gardening,Construction Assistance|Gardening,0.8591,1.79,1,7.24,1.83,73,0.9343,68.0,0.3221,0,0,synthetic_rule_policy_v1
+HS01362,T0357,H0083,Furniture Moving,Construction Assistance|Gardening,0.1742,8.86,1,7.24,4.9,73,0.5189,68.0,0.3875,6,0,synthetic_rule_policy_v1
+HS01547,T0536,H0083,Furniture Moving,Construction Assistance|Furniture Moving|Gardening,0.9281,28.02,1,7.24,1.83,73,0.0831,68.0,0.9379,1,0,synthetic_rule_policy_v1
+HS02650,T0264,H0083,General Labour,Construction Assistance|Gardening,0.6066,22.21,1,7.24,1.83,73,0.0831,129.9,0.9379,10,0,synthetic_rule_policy_v1
+HS02824,T0455,H0083,Gardening,Construction Assistance|Gardening,0.9967,0.85,1,7.24,1.83,73,0.0302,68.0,0.965,2,1,synthetic_rule_policy_v1
+HS02859,T0165,H0083,Construction Assistance,Construction Assistance|Gardening,0.9446,3.54,0,7.24,1.83,73,0.0831,68.0,0.9379,5,0,synthetic_rule_policy_v1
+HS03011,T0116,H0083,Gardening,Construction Assistance,0.1418,0.48,1,7.24,1.83,73,0.0831,68.0,0.9379,2,0,synthetic_rule_policy_v1
+HS03088,T0520,H0083,Gardening,Construction Assistance|Gardening,0.9608,10.15,1,9.4,1.83,73,0.0831,68.0,0.9379,12,0,synthetic_rule_policy_v1
+HS03406,T0575,H0083,Loading and Unloading,Construction Assistance|Gardening,0.2369,10.39,1,7.24,1.83,73,0.4576,68.0,0.4027,0,0,synthetic_rule_policy_v1
+HS03544,T0158,H0083,Gardening,Construction Assistance|Gardening,0.9311,28.11,1,7.24,1.83,73,0.0831,68.0,0.9379,5,0,synthetic_rule_policy_v1
+HS03984,T0558,H0083,Electrical Assistance,Construction Assistance|Gardening,0.5693,2.96,1,7.24,1.83,73,0.0831,68.0,0.9379,6,1,synthetic_rule_policy_v1
+HS04161,T0358,H0083,General Labour,Construction Assistance|Gardening|General Labour,0.855,16.14,1,7.24,3.5,292,0.0354,68.0,0.8934,2,1,synthetic_rule_policy_v1
+HS04749,T0274,H0083,General Labour,Construction Assistance|Gardening|General Labour,0.8552,4.34,1,7.24,1.83,73,0.0539,68.0,0.7834,2,1,synthetic_rule_policy_v1
+HS00358,T0058,H0212,Furniture Moving,Furniture Moving|Painting Assistance,0.8536,6.12,0,15.08,3.1,662,0.1674,50.4,0.9604,4,0,synthetic_rule_policy_v1
+HS00612,T0438,H0212,General Labour,General Labour|Painting Assistance,0.8857,14.66,1,19.78,3.1,662,0.1674,50.4,0.9604,11,0,synthetic_rule_policy_v1
+HS00815,T0297,H0212,Electrical Assistance,Painting Assistance,0.1362,25.72,1,15.08,3.1,662,0.1674,111.8,0.9604,3,0,synthetic_rule_policy_v1
+HS00912,T0032,H0212,Cleaning Assistance,Cleaning Assistance|Painting Assistance,0.9401,1.21,0,15.08,3.1,662,0.1674,50.4,0.9604,5,0,synthetic_rule_policy_v1
+HS01093,T0284,H0212,Painting Assistance,Painting Assistance,0.8294,1.81,1,15.08,4.48,662,0.3599,50.4,0.3281,2,1,synthetic_rule_policy_v1
+HS01126,T0428,H0212,Electrical Assistance,Painting Assistance,0.0881,20.74,1,15.08,3.1,662,0.1674,145.7,0.9604,7,0,synthetic_rule_policy_v1
+HS01752,T0104,H0212,Loading and Unloading,Loading and Unloading|Painting Assistance,0.9188,14.35,1,8.98,3.1,662,0.1674,50.4,0.9604,10,1,synthetic_rule_policy_v1
+HS01872,T0078,H0212,Cleaning Assistance,Painting Assistance,0.1073,5.46,1,15.08,3.1,662,0.1674,170.0,0.9604,8,0,synthetic_rule_policy_v1
+HS02466,T0310,H0212,Loading and Unloading,Loading and Unloading|Painting Assistance,0.9003,7.98,1,1.38,3.1,1,0.017,50.4,0.7606,0,1,synthetic_rule_policy_v1
+HS02801,T0366,H0212,Painting Assistance,General Labour,0.4598,2.91,1,15.08,3.1,662,0.1674,50.4,0.9604,1,1,synthetic_rule_policy_v1
+HS02971,T0338,H0212,Cleaning Assistance,Painting Assistance,0.0779,1.03,1,15.08,3.1,662,0.1674,50.4,0.9604,6,0,synthetic_rule_policy_v1
+HS03529,T0226,H0212,Cleaning Assistance,Painting Assistance,0.1778,14.78,1,15.08,3.1,662,0.9142,50.4,0.3068,2,0,synthetic_rule_policy_v1
+HS03636,T0289,H0212,Painting Assistance,Painting Assistance,0.8227,3.17,1,1.46,3.1,2,0.0103,50.4,0.754,1,1,synthetic_rule_policy_v1
+HS03736,T0098,H0212,Plumbing Assistance,Painting Assistance|Plumbing Assistance,0.9007,7.68,1,1.17,3.1,2,0.0514,50.4,0.885,0,1,synthetic_rule_policy_v1
+HS03856,T0093,H0212,Electrical Assistance,Electrical Assistance|Painting Assistance,0.9892,3.79,1,1.39,3.1,2,0.0532,50.4,0.7344,2,1,synthetic_rule_policy_v1
+HS00514,T0185,H0187,Painting Assistance,Cleaning Assistance|Furniture Moving|Painting Assistance,0.9424,15.59,1,12.07,3.31,118,0.2853,78.9,0.8647,9,1,synthetic_rule_policy_v1
+HS01024,T0515,H0187,General Labour,Cleaning Assistance|Furniture Moving|General Labour|Loading and Unloading,0.8559,17.96,1,13.73,3.31,118,0.6931,78.9,0.3673,6,0,synthetic_rule_policy_v1
+HS01274,T0111,H0187,Cleaning Assistance,Cleaning Assistance|Furniture Moving|General Labour|Loading and Unloading,0.828,1.06,0,13.73,3.31,118,0.2853,78.9,0.8647,2,0,synthetic_rule_policy_v1
+HS01893,T0169,H0187,Construction Assistance,Cleaning Assistance|Construction Assistance|Furniture Moving,0.9319,2.3,0,13.73,3.31,118,0.2853,78.9,0.8647,6,0,synthetic_rule_policy_v1
+HS02154,T0501,H0187,Furniture Moving,Cleaning Assistance|Furniture Moving|General Labour|Loading and Unloading,0.7577,4.14,0,13.73,3.31,118,0.2853,78.9,0.8647,1,0,synthetic_rule_policy_v1
+HS02836,T0002,H0187,Plumbing Assistance,Cleaning Assistance|Furniture Moving|General Labour|Loading and Unloading,0.5301,1.43,1,13.73,3.31,118,0.2853,150.6,0.8647,9,1,synthetic_rule_policy_v1
+HS02877,T0330,H0187,Painting Assistance,Cleaning Assistance|Furniture Moving|Painting Assistance,0.9742,17.85,1,6.39,3.31,118,0.2853,78.9,0.8647,13,0,synthetic_rule_policy_v1
+HS03569,T0476,H0187,Electrical Assistance,Cleaning Assistance|Electrical Assistance|Furniture Moving,0.8251,4.57,1,13.73,3.31,118,0.0351,78.9,0.7841,0,1,synthetic_rule_policy_v1
+HS03611,T0366,H0187,Painting Assistance,Cleaning Assistance|Furniture Moving|General Labour|Loading and Unloading,0.4582,13.94,1,13.73,4.95,118,0.4016,78.9,0.1724,3,0,synthetic_rule_policy_v1
+HS03723,T0539,H0187,Painting Assistance,Cleaning Assistance|Furniture Moving|General Labour|Loading and Unloading,0.5697,12.07,1,13.73,3.31,118,0.6435,78.9,0.4315,4,0,synthetic_rule_policy_v1
+HS03742,T0137,H0187,Gardening,Cleaning Assistance|Furniture Moving|General Labour|Loading and Unloading,0.72,15.59,0,13.73,3.31,118,0.2853,118.3,0.8647,7,0,synthetic_rule_policy_v1
+HS03939,T0041,H0187,Furniture Moving,Cleaning Assistance|Furniture Moving|General Labour|Loading and Unloading,0.9028,14.94,1,13.73,3.67,576,0.1043,78.9,0.8149,3,1,synthetic_rule_policy_v1
+HS04355,T0052,H0187,Furniture Moving,Cleaning Assistance|Furniture Moving|General Labour|Loading and Unloading,0.8231,5.78,0,13.73,3.31,118,0.2853,78.9,0.8647,2,0,synthetic_rule_policy_v1
+HS04851,T0391,H0187,Plumbing Assistance,Cleaning Assistance|Furniture Moving|General Labour|Loading and Unloading,0.4704,4.25,1,13.73,3.31,118,0.7884,78.9,0.3167,1,0,synthetic_rule_policy_v1
+HS04882,T0319,H0187,General Labour,Cleaning Assistance|Furniture Moving|General Labour|Loading and Unloading,0.8392,1.8,1,13.73,3.31,118,0.552,78.9,0.2375,2,0,synthetic_rule_policy_v1
+HS00076,T0091,H0029,Construction Assistance,Plumbing Assistance,0.012,12.14,1,13.6,2.33,403,0.5813,71.2,0.3634,0,0,synthetic_rule_policy_v1
+HS01262,T0118,H0029,Furniture Moving,Furniture Moving|Plumbing Assistance,0.832,17.71,1,13.6,3.81,644,0.038,71.2,0.9435,1,1,synthetic_rule_policy_v1
+HS01298,T0344,H0029,Painting Assistance,Plumbing Assistance,0.0666,25.42,0,13.6,2.33,403,0.0011,30.5,0.9744,10,0,synthetic_rule_policy_v1
+HS01712,T0577,H0029,General Labour,General Labour|Plumbing Assistance,0.8454,3.95,1,1.05,2.33,4,0.0142,71.2,0.7177,0,1,synthetic_rule_policy_v1
+HS01871,T0017,H0029,Painting Assistance,Plumbing Assistance,0.0898,14.68,0,13.6,2.33,403,0.0011,122.4,0.9744,10,0,synthetic_rule_policy_v1
+HS02036,T0167,H0029,Cleaning Assistance,Cleaning Assistance|Plumbing Assistance,0.875,5.85,1,13.6,2.33,403,0.0475,71.2,0.8123,1,1,synthetic_rule_policy_v1
+HS02284,T0315,H0029,Cleaning Assistance,Plumbing Assistance,0.1736,3.05,1,13.6,2.33,403,0.0011,71.2,0.9744,1,0,synthetic_rule_policy_v1
+HS03077,T0413,H0029,Cleaning Assistance,Cleaning Assistance|Plumbing Assistance,0.9831,28.23,1,13.6,2.33,403,0.0011,71.2,0.9744,1,0,synthetic_rule_policy_v1
+HS03892,T0353,H0029,Cleaning Assistance,Cleaning Assistance|Plumbing Assistance,0.873,13.0,1,13.6,3.59,346,0.0837,71.2,0.8289,0,1,synthetic_rule_policy_v1
+HS03920,T0024,H0029,General Labour,General Labour|Plumbing Assistance,0.9517,24.31,1,13.6,2.33,403,0.0011,71.2,0.9744,4,0,synthetic_rule_policy_v1
+HS04029,T0400,H0029,Cleaning Assistance,Cleaning Assistance|Plumbing Assistance,0.8351,7.31,0,13.6,2.33,403,0.0011,71.2,0.9744,0,0,synthetic_rule_policy_v1
+HS04136,T0156,H0029,Gardening,Plumbing Assistance,0.1347,3.78,1,13.6,4.67,403,0.4201,71.2,0.3866,0,0,synthetic_rule_policy_v1
+HS04140,T0362,H0029,General Labour,General Labour|Plumbing Assistance,0.918,4.87,1,6.48,2.33,403,0.0011,71.2,0.9744,14,0,synthetic_rule_policy_v1
+HS04585,T0083,H0029,Furniture Moving,Plumbing Assistance,0.1438,2.1,1,13.6,4.8,403,0.6057,71.2,0.3148,1,0,synthetic_rule_policy_v1
+HS04697,T0578,H0029,Painting Assistance,Painting Assistance|Plumbing Assistance,0.8324,4.28,1,0.8,2.33,0,0.0522,71.2,0.8521,2,1,synthetic_rule_policy_v1
+HS00059,T0512,H0367,Plumbing Assistance,Cleaning Assistance,0.1297,21.11,1,6.08,1.63,553,0.0825,151.6,0.9673,8,0,synthetic_rule_policy_v1
+HS00142,T0274,H0367,General Labour,Cleaning Assistance,0.5271,5.88,1,6.08,1.63,553,0.0825,77.2,0.9673,10,1,synthetic_rule_policy_v1
+HS00361,T0254,H0367,Cleaning Assistance,General Labour,0.4762,2.53,1,6.08,1.63,553,0.0825,24.4,0.9673,6,1,synthetic_rule_policy_v1
+HS00678,T0049,H0367,Plumbing Assistance,Cleaning Assistance,0.0222,15.48,1,6.08,1.63,553,0.5679,24.4,0.3622,2,0,synthetic_rule_policy_v1
+HS00711,T0537,H0367,Painting Assistance,Cleaning Assistance,0.1874,5.98,1,6.08,1.63,553,0.752,24.4,0.2815,5,0,synthetic_rule_policy_v1
+HS01510,T0105,H0367,Electrical Assistance,Cleaning Assistance|Electrical Assistance,0.9662,4.82,1,6.08,1.63,553,0.0013,24.4,0.856,1,1,synthetic_rule_policy_v1
+HS01978,T0508,H0367,Cleaning Assistance,General Labour,0.5876,0.27,1,6.08,1.63,553,0.0825,24.4,0.9673,3,1,synthetic_rule_policy_v1
+HS02278,T0492,H0367,Electrical Assistance,Cleaning Assistance,0.1553,15.54,1,6.08,1.63,553,0.0825,7.4,0.9673,10,0,synthetic_rule_policy_v1
+HS03414,T0442,H0367,Cleaning Assistance,Cleaning Assistance,0.9763,3.9,1,6.08,3.89,249,0.1125,24.4,0.8377,1,1,synthetic_rule_policy_v1
+HS03957,T0560,H0367,Electrical Assistance,Cleaning Assistance,0.1939,2.57,1,6.08,1.63,553,0.0825,24.4,0.9673,0,0,synthetic_rule_policy_v1
+HS04047,T0429,H0367,Loading and Unloading,Cleaning Assistance|Loading and Unloading,0.991,2.1,1,0.85,1.63,0,0.0654,24.4,0.8454,0,1,synthetic_rule_policy_v1
+HS04127,T0393,H0367,Construction Assistance,Cleaning Assistance,0.139,4.72,1,6.08,1.63,553,0.7138,24.4,0.2135,5,0,synthetic_rule_policy_v1
+HS04272,T0593,H0367,Cleaning Assistance,Cleaning Assistance,0.9804,11.63,1,18.77,1.63,553,0.0825,24.4,0.9673,14,0,synthetic_rule_policy_v1
+HS04669,T0551,H0367,Electrical Assistance,Cleaning Assistance|Electrical Assistance,0.9911,16.96,1,6.08,3.59,636,0.0655,24.4,0.9484,1,1,synthetic_rule_policy_v1
+HS04837,T0056,H0367,Loading and Unloading,Cleaning Assistance,0.0842,16.93,1,6.08,1.63,553,0.724,24.4,0.3789,5,0,synthetic_rule_policy_v1
+HS01285,T0172,H0272,Loading and Unloading,Electrical Assistance|Loading and Unloading,0.8465,6.03,0,0.04,4.6,0,0.151,60.6,0.9468,0,0,synthetic_rule_policy_v1
+HS01762,T0336,H0272,Electrical Assistance,Electrical Assistance,0.9467,5.43,1,0.04,4.6,0,0.0638,60.6,0.763,2,1,synthetic_rule_policy_v1
+HS02038,T0115,H0272,Painting Assistance,Electrical Assistance|Painting Assistance,0.8783,21.62,1,0.04,4.6,0,0.151,60.6,0.9468,2,0,synthetic_rule_policy_v1
+HS02486,T0226,H0272,Cleaning Assistance,Cleaning Assistance|Electrical Assistance,0.8747,27.3,1,0.04,4.6,0,0.151,60.6,0.9468,2,0,synthetic_rule_policy_v1
+HS02682,T0171,H0272,Loading and Unloading,Electrical Assistance|Loading and Unloading,0.9899,6.27,1,0.77,4.6,3,0.025,60.6,0.708,1,1,synthetic_rule_policy_v1
+HS03053,T0236,H0272,Plumbing Assistance,Electrical Assistance|Plumbing Assistance,0.8489,4.66,0,0.04,4.6,0,0.151,60.6,0.9468,5,0,synthetic_rule_policy_v1
+HS03436,T0034,H0272,Painting Assistance,Electrical Assistance,0.2001,8.91,1,0.04,4.6,0,0.4753,60.6,0.2868,3,0,synthetic_rule_policy_v1
+HS03623,T0089,H0272,Plumbing Assistance,Electrical Assistance|Plumbing Assistance,0.8944,27.16,1,0.04,4.6,0,0.151,60.6,0.9468,4,0,synthetic_rule_policy_v1
+HS03670,T0233,H0272,Loading and Unloading,Electrical Assistance,0.1477,2.32,1,0.04,4.6,0,0.151,60.6,0.9468,1,0,synthetic_rule_policy_v1
+HS03778,T0418,H0272,Furniture Moving,Electrical Assistance,0.1319,16.89,1,0.04,4.45,0,0.5095,60.6,0.2403,4,0,synthetic_rule_policy_v1
+HS03875,T0011,H0272,Painting Assistance,Electrical Assistance,0.2152,1.35,1,0.04,4.6,0,0.8852,60.6,0.2161,6,0,synthetic_rule_policy_v1
+HS03881,T0134,H0272,Gardening,Electrical Assistance|Gardening,0.8446,1.3,1,0.04,3.56,818,0.0699,60.6,0.8503,2,1,synthetic_rule_policy_v1
+HS04202,T0457,H0272,Furniture Moving,Electrical Assistance,0.009,4.8,1,0.04,4.6,0,0.5092,60.6,0.2641,4,0,synthetic_rule_policy_v1
+HS04593,T0077,H0272,Cleaning Assistance,Electrical Assistance,0.1631,2.72,1,0.04,4.6,0,0.151,60.6,0.9468,0,0,synthetic_rule_policy_v1
+HS00253,T0505,H0009,Cleaning Assistance,Gardening|Loading and Unloading|Painting Assistance,0.5162,1.54,1,6.04,1.87,779,0.1372,29.7,0.8896,0,1,synthetic_rule_policy_v1
+HS00385,T0544,H0009,Furniture Moving,Gardening|Loading and Unloading|Painting Assistance,0.5188,11.21,1,6.04,1.87,779,0.5996,29.7,0.3611,6,0,synthetic_rule_policy_v1
+HS00416,T0144,H0009,Construction Assistance,Construction Assistance|Gardening,0.8688,6.01,1,0.95,1.87,2,0.0701,29.7,0.7608,0,1,synthetic_rule_policy_v1
+HS00604,T0054,H0009,Painting Assistance,Gardening|Loading and Unloading|Painting Assistance,0.826,16.62,1,6.04,1.87,779,0.1372,179.1,0.8896,10,0,synthetic_rule_policy_v1
+HS01769,T0577,H0009,General Labour,Gardening,0.2057,1.32,1,6.04,1.87,779,0.1372,29.7,0.8896,4,0,synthetic_rule_policy_v1
+HS01883,T0010,H0009,Loading and Unloading,Gardening|Loading and Unloading|Painting Assistance,0.8958,11.6,1,6.04,1.87,779,0.1372,89.9,0.8896,11,0,synthetic_rule_policy_v1
+HS02252,T0020,H0009,Painting Assistance,Gardening|Loading and Unloading|Painting Assistance,0.8418,26.6,1,6.04,1.87,779,0.1372,29.7,0.8896,6,0,synthetic_rule_policy_v1
+HS02288,T0426,H0009,Furniture Moving,Gardening|Loading and Unloading|Painting Assistance,0.5379,2.43,1,6.04,1.87,779,0.1372,29.7,0.8896,6,1,synthetic_rule_policy_v1
+HS03548,T0174,H0009,Plumbing Assistance,Gardening|Loading and Unloading|Plumbing Assistance,0.8873,28.96,1,6.04,1.87,779,0.1372,29.7,0.8896,4,0,synthetic_rule_policy_v1
+HS03979,T0151,H0009,Electrical Assistance,Gardening|Loading and Unloading|Painting Assistance,0.2055,3.04,1,6.04,1.87,779,0.1372,29.7,0.8896,4,0,synthetic_rule_policy_v1
+HS04015,T0383,H0009,General Labour,Gardening|General Labour|Loading and Unloading,0.9078,24.02,1,6.04,1.87,779,0.1372,29.7,0.8896,2,0,synthetic_rule_policy_v1
+HS04099,T0342,H0009,Cleaning Assistance,Gardening|Loading and Unloading|Painting Assistance,0.5863,4.87,1,6.04,1.87,779,0.4604,29.7,0.4338,0,0,synthetic_rule_policy_v1
+HS04292,T0514,H0009,Electrical Assistance,Electrical Assistance|Gardening|Loading and Unloading,0.9946,29.86,1,6.04,1.87,779,0.1372,29.7,0.8896,1,0,synthetic_rule_policy_v1
+HS04476,T0354,H0009,Construction Assistance,Gardening|Loading and Unloading|Painting Assistance,0.6094,15.56,1,6.04,4.41,779,0.3604,29.7,0.2879,6,0,synthetic_rule_policy_v1
+HS00096,T0144,H0099,Construction Assistance,Electrical Assistance|Gardening|Painting Assistance|Plumbing Assistance,0.5548,10.86,1,17.2,2.72,771,0.215,65.2,0.9286,11,0,synthetic_rule_policy_v1
+HS00245,T0116,H0099,Gardening,Electrical Assistance|Painting Assistance|Plumbing Assistance,0.0343,2.42,1,17.2,2.72,771,0.215,51.6,0.9286,3,0,synthetic_rule_policy_v1
+HS00551,T0270,H0099,Gardening,Electrical Assistance|Gardening|Painting Assistance|Plumbing Assistance,0.7988,14.13,1,17.2,3.58,274,0.0657,51.6,0.9285,0,1,synthetic_rule_policy_v1
+HS00665,T0153,H0099,General Labour,Gardening,0.2003,0.95,1,17.2,2.72,771,0.215,51.6,0.9286,2,0,synthetic_rule_policy_v1
+HS00728,T0064,H0099,General Labour,Electrical Assistance|Gardening|Painting Assistance|Plumbing Assistance,0.2315,9.48,1,17.2,4.49,771,0.374,51.6,0.2502,1,0,synthetic_rule_policy_v1
+HS00932,T0177,H0099,Plumbing Assistance,Electrical Assistance|Gardening|Painting Assistance|Plumbing Assistance,0.819,4.99,1,17.2,2.72,771,0.0592,51.6,0.9277,0,1,synthetic_rule_policy_v1
+HS01286,T0511,H0099,General Labour,Electrical Assistance|Gardening|Painting Assistance|Plumbing Assistance,0.1482,13.2,1,17.2,4.43,771,0.5284,51.6,0.138,4,0,synthetic_rule_policy_v1
+HS01660,T0299,H0099,Cleaning Assistance,Electrical Assistance|Gardening|Painting Assistance|Plumbing Assistance,0.5746,2.06,1,17.2,2.72,771,0.215,51.6,0.9286,0,1,synthetic_rule_policy_v1
+HS01705,T0279,H0099,Loading and Unloading,Electrical Assistance|Loading and Unloading,0.9343,4.49,1,0.85,2.72,2,0.0258,51.6,0.9378,2,1,synthetic_rule_policy_v1
+HS02092,T0293,H0099,General Labour,Electrical Assistance|Gardening|Painting Assistance|Plumbing Assistance,0.0673,6.81,1,17.2,4.73,771,0.7281,51.6,0.3087,5,0,synthetic_rule_policy_v1
+HS02659,T0455,H0099,Gardening,Electrical Assistance|Gardening|Painting Assistance|Plumbing Assistance,0.8959,5.12,1,17.2,4.66,771,0.6733,51.6,0.345,2,0,synthetic_rule_policy_v1
+HS04563,T0286,H0099,General Labour,Electrical Assistance|Gardening|General Labour,0.9694,28.2,1,17.2,2.72,771,0.215,51.6,0.9286,2,0,synthetic_rule_policy_v1
+HS04729,T0326,H0099,Cleaning Assistance,Electrical Assistance|Gardening|Painting Assistance|Plumbing Assistance,0.567,1.05,1,17.2,2.72,771,0.215,51.6,0.9286,1,1,synthetic_rule_policy_v1
+HS04932,T0395,H0099,Plumbing Assistance,Electrical Assistance|Gardening|Painting Assistance|Plumbing Assistance,0.801,1.99,0,17.2,2.72,771,0.215,51.6,0.9286,2,0,synthetic_rule_policy_v1
+HS00132,T0443,H0215,Furniture Moving,Furniture Moving,0.8821,17.45,1,9.09,3.64,149,0.3763,75.1,0.7761,13,0,synthetic_rule_policy_v1
+HS00339,T0161,H0215,General Labour,Furniture Moving,0.5276,17.71,1,12.54,4.45,149,0.6072,75.1,0.3724,4,0,synthetic_rule_policy_v1
+HS00430,T0048,H0215,General Labour,Furniture Moving|General Labour,0.9381,2.13,1,8.1,3.64,149,0.3763,75.1,0.7761,15,0,synthetic_rule_policy_v1
+HS01166,T0040,H0215,Gardening,Furniture Moving|Gardening,0.9691,12.65,1,15.38,3.64,149,0.3763,75.1,0.7761,11,0,synthetic_rule_policy_v1
+HS01319,T0147,H0215,Loading and Unloading,Furniture Moving,0.5728,3.44,1,12.54,3.64,149,0.5245,75.1,0.1584,0,0,synthetic_rule_policy_v1
+HS01622,T0449,H0215,Painting Assistance,Furniture Moving|Painting Assistance,0.8659,1.83,1,12.54,3.64,149,0.0302,75.1,0.9772,0,1,synthetic_rule_policy_v1
+HS02387,T0410,H0215,Loading and Unloading,Furniture Moving|Loading and Unloading,0.878,7.61,1,1.12,3.64,4,0.0428,75.1,0.7849,2,1,synthetic_rule_policy_v1
+HS03380,T0504,H0215,Electrical Assistance,Furniture Moving,0.2007,17.54,1,12.54,4.49,149,0.5579,75.1,0.1237,0,0,synthetic_rule_policy_v1
+HS03651,T0324,H0215,General Labour,Furniture Moving|General Labour,0.9797,8.58,1,12.54,3.4,499,0.0836,75.1,0.8345,1,1,synthetic_rule_policy_v1
+HS04081,T0130,H0215,Gardening,Furniture Moving|Gardening,0.9766,29.81,1,12.54,3.64,149,0.3763,75.1,0.7761,1,0,synthetic_rule_policy_v1
+HS04105,T0187,H0215,Furniture Moving,Furniture Moving,0.85,1.85,1,12.54,3.64,149,0.8001,75.1,0.2411,2,0,synthetic_rule_policy_v1
+HS04660,T0475,H0215,Gardening,Furniture Moving,0.1877,2.35,1,12.54,3.64,149,0.5449,75.1,0.2267,6,0,synthetic_rule_policy_v1
+HS04689,T0255,H0215,Gardening,Furniture Moving|Gardening,0.9121,4.75,1,1.36,3.64,4,0.0229,75.1,0.8476,0,1,synthetic_rule_policy_v1
+HS04880,T0263,H0215,Cleaning Assistance,Cleaning Assistance|Furniture Moving,0.9762,7.21,1,0.74,3.64,1,0.0389,75.1,0.9218,1,1,synthetic_rule_policy_v1
+HS00666,T0279,H0267,Loading and Unloading,Electrical Assistance|Loading and Unloading,0.9779,1.39,1,14.25,4.28,475,0.0587,106.8,0.793,1,1,synthetic_rule_policy_v1
+HS01778,T0084,H0267,Electrical Assistance,Electrical Assistance|Loading and Unloading,0.9089,26.66,1,14.25,4.28,475,0.2995,106.8,0.8521,0,0,synthetic_rule_policy_v1
+HS01850,T0073,H0267,Painting Assistance,Electrical Assistance|Loading and Unloading|Painting Assistance,0.9852,5.98,1,14.25,4.28,475,0.0549,106.8,0.8721,1,1,synthetic_rule_policy_v1
+HS01988,T0077,H0267,Cleaning Assistance,Cleaning Assistance|Electrical Assistance|Loading and Unloading,0.9178,17.52,1,14.25,3.56,871,0.0101,106.8,0.8565,1,1,synthetic_rule_policy_v1
+HS02062,T0470,H0267,General Labour,Electrical Assistance|General Labour|Loading and Unloading,0.9115,2.03,1,14.25,4.28,475,0.096,106.8,0.8463,1,1,synthetic_rule_policy_v1
+HS02611,T0392,H0267,Furniture Moving,Electrical Assistance|Furniture Moving|Loading and Unloading,0.9955,14.22,1,10.01,4.28,475,0.2995,106.8,0.8521,13,0,synthetic_rule_policy_v1
+HS03180,T0013,H0267,Plumbing Assistance,Electrical Assistance|Loading and Unloading|Plumbing Assistance,0.9546,9.57,1,14.25,3.77,679,0.0797,106.8,0.843,4,1,synthetic_rule_policy_v1
+HS03277,T0592,H0267,General Labour,Electrical Assistance|Loading and Unloading,0.5354,17.32,1,14.25,4.55,475,0.5706,106.8,0.2102,0,0,synthetic_rule_policy_v1
+HS03908,T0220,H0267,General Labour,Electrical Assistance|Loading and Unloading,0.5398,4.92,1,14.25,4.77,475,0.4207,106.8,0.3997,3,1,synthetic_rule_policy_v1
+HS04511,T0109,H0267,Painting Assistance,Electrical Assistance|Loading and Unloading,0.0389,0.7,1,14.25,4.28,475,0.5916,106.8,0.4336,5,0,synthetic_rule_policy_v1
+HS04695,T0143,H0267,Cleaning Assistance,Cleaning Assistance|Electrical Assistance|Loading and Unloading,0.9607,23.55,1,14.25,4.28,475,0.2995,106.8,0.8521,2,0,synthetic_rule_policy_v1
+HS04829,T0133,H0267,Loading and Unloading,Electrical Assistance,0.1517,2.0,1,14.25,4.28,475,0.2995,106.8,0.8521,2,0,synthetic_rule_policy_v1
+HS04886,T0215,H0267,Plumbing Assistance,Electrical Assistance|Loading and Unloading,0.1472,9.63,1,14.25,4.28,475,0.798,106.8,0.2936,2,0,synthetic_rule_policy_v1
+HS04936,T0406,H0267,Painting Assistance,Electrical Assistance|Loading and Unloading,0.1622,14.2,1,14.25,4.28,475,0.8444,106.8,0.323,5,0,synthetic_rule_policy_v1
+HS00425,T0422,H0075,Plumbing Assistance,Construction Assistance|Plumbing Assistance,0.9303,1.98,1,1.19,3.43,1,0.0673,72.6,0.7606,0,1,synthetic_rule_policy_v1
+HS00457,T0530,H0075,General Labour,Construction Assistance|Furniture Moving|Gardening|General Labour,0.8164,1.46,1,0.23,3.43,4,0.01,72.6,0.8032,0,1,synthetic_rule_policy_v1
+HS01559,T0120,H0075,Furniture Moving,Construction Assistance|Furniture Moving|Gardening|General Labour,0.9094,23.41,1,14.83,3.43,9,0.4907,72.6,0.5039,1,0,synthetic_rule_policy_v1
+HS02081,T0113,H0075,Gardening,Construction Assistance|Furniture Moving|Gardening|General Labour,0.773,2.99,1,0.6,3.43,3,0.0179,72.6,0.8083,1,1,synthetic_rule_policy_v1
+HS02263,T0197,H0075,Construction Assistance,Construction Assistance|Furniture Moving|Gardening|General Labour,0.9088,26.67,1,14.83,3.43,9,0.4907,72.6,0.5039,2,0,synthetic_rule_policy_v1
+HS02865,T0167,H0075,Cleaning Assistance,Construction Assistance|Furniture Moving|Gardening|General Labour,0.6034,0.48,0,14.83,3.43,9,0.4907,115.6,0.5039,1,0,synthetic_rule_policy_v1
+HS02905,T0248,H0075,Construction Assistance,Furniture Moving|Gardening|General Labour,0.4617,3.41,1,14.83,3.43,9,0.4907,72.6,0.5039,6,0,synthetic_rule_policy_v1
+HS02941,T0175,H0075,Plumbing Assistance,Construction Assistance|Furniture Moving|Plumbing Assistance,0.9364,2.88,0,14.83,3.43,9,0.4907,72.6,0.5039,1,0,synthetic_rule_policy_v1
+HS03031,T0226,H0075,Cleaning Assistance,Cleaning Assistance|Construction Assistance|Furniture Moving,0.8848,1.29,0,14.83,3.43,9,0.4907,72.6,0.5039,5,0,synthetic_rule_policy_v1
+HS03142,T0474,H0075,Painting Assistance,Construction Assistance|Furniture Moving|Painting Assistance,0.9552,1.88,0,14.83,3.43,9,0.4907,72.6,0.5039,3,0,synthetic_rule_policy_v1
+HS03227,T0463,H0075,Plumbing Assistance,Construction Assistance|Furniture Moving|Plumbing Assistance,0.8394,2.87,1,14.83,3.43,9,0.0403,72.6,0.7545,0,1,synthetic_rule_policy_v1
+HS03520,T0204,H0075,Plumbing Assistance,Construction Assistance|Furniture Moving|Plumbing Assistance,0.8662,4.2,0,14.83,3.43,9,0.4907,72.6,0.5039,6,0,synthetic_rule_policy_v1
+HS04213,T0571,H0075,General Labour,Construction Assistance|Furniture Moving|Gardening|General Labour,0.9003,2.48,0,14.83,3.43,9,0.4907,72.6,0.5039,2,0,synthetic_rule_policy_v1
+HS04498,T0041,H0075,Furniture Moving,Construction Assistance|Furniture Moving|Gardening|General Labour,0.8731,22.47,1,14.83,3.43,9,0.4907,72.6,0.5039,6,0,synthetic_rule_policy_v1
+HS00017,T0157,H0018,Furniture Moving,Furniture Moving|Plumbing Assistance,0.9553,4.09,1,1.23,4.5,0,0.0206,44.4,0.7155,0,1,synthetic_rule_policy_v1
+HS01027,T0110,H0018,Plumbing Assistance,Furniture Moving|Plumbing Assistance,0.868,3.81,0,0.79,4.5,438,0.3642,44.4,0.7016,6,0,synthetic_rule_policy_v1
+HS01492,T0500,H0018,Construction Assistance,Construction Assistance|Furniture Moving|Plumbing Assistance,0.9578,7.03,1,18.73,4.5,438,0.3642,44.4,0.7016,10,1,synthetic_rule_policy_v1
+HS01780,T0490,H0018,Gardening,Furniture Moving|Plumbing Assistance,0.1556,6.99,1,0.79,4.5,438,0.7549,44.4,0.2568,1,0,synthetic_rule_policy_v1
+HS02016,T0552,H0018,Construction Assistance,Construction Assistance|Furniture Moving|Plumbing Assistance,0.98,2.23,0,0.79,4.5,438,0.3642,44.4,0.7016,4,0,synthetic_rule_policy_v1
+HS02039,T0442,H0018,Cleaning Assistance,Cleaning Assistance|Furniture Moving|Plumbing Assistance,0.8774,14.03,1,12.29,4.5,438,0.3642,44.4,0.7016,12,0,synthetic_rule_policy_v1
+HS02226,T0378,H0018,Plumbing Assistance,Furniture Moving|Plumbing Assistance,0.8733,23.11,1,0.79,4.5,438,0.3642,44.4,0.7016,6,0,synthetic_rule_policy_v1
+HS02535,T0179,H0018,General Labour,Gardening,0.1134,0.74,1,0.79,4.5,438,0.3642,44.4,0.7016,1,0,synthetic_rule_policy_v1
+HS02769,T0218,H0018,Loading and Unloading,Furniture Moving|Plumbing Assistance,0.5046,18.56,1,0.79,4.5,438,0.3642,44.1,0.7016,1,0,synthetic_rule_policy_v1
+HS03329,T0461,H0018,Plumbing Assistance,Furniture Moving|Plumbing Assistance,0.9507,7.81,1,15.15,4.5,438,0.3642,44.4,0.7016,11,0,synthetic_rule_policy_v1
+HS04078,T0158,H0018,Gardening,Furniture Moving|Gardening|Plumbing Assistance,0.9793,2.18,1,0.79,4.5,438,0.0888,44.4,0.8197,3,1,synthetic_rule_policy_v1
+HS04103,T0132,H0018,Painting Assistance,Furniture Moving|Painting Assistance|Plumbing Assistance,0.9848,5.33,0,0.79,4.5,438,0.3642,44.4,0.7016,6,0,synthetic_rule_policy_v1
+HS04259,T0297,H0018,Electrical Assistance,Electrical Assistance|Furniture Moving|Plumbing Assistance,0.9767,6.25,0,0.79,4.5,438,0.3642,44.4,0.7016,0,0,synthetic_rule_policy_v1
+HS04620,T0445,H0018,Painting Assistance,Furniture Moving|Painting Assistance|Plumbing Assistance,0.8745,15.01,1,0.79,4.08,859,0.0549,44.4,0.9467,2,1,synthetic_rule_policy_v1
+HS00291,T0493,H0303,Plumbing Assistance,Cleaning Assistance|Construction Assistance|Plumbing Assistance,0.877,12.78,1,19.1,4.08,876,0.0943,7.5,0.8294,4,1,synthetic_rule_policy_v1
+HS00890,T0313,H0303,Furniture Moving,Cleaning Assistance|Construction Assistance|Furniture Moving,0.8593,5.7,1,19.1,2.01,434,0.0492,7.5,0.8832,1,1,synthetic_rule_policy_v1
+HS00933,T0024,H0303,General Labour,Cleaning Assistance|Construction Assistance|General Labour,0.9679,2.73,1,19.1,3.95,791,0.081,7.5,0.8701,5,1,synthetic_rule_policy_v1
+HS01617,T0301,H0303,Construction Assistance,Cleaning Assistance|Construction Assistance|Loading and Unloading|Painting Assistance,0.7806,13.71,1,19.1,4.59,434,0.5932,7.5,0.1102,4,0,synthetic_rule_policy_v1
+HS01908,T0002,H0303,Plumbing Assistance,Cleaning Assistance|Construction Assistance|Plumbing Assistance,0.9569,1.6,0,19.1,2.01,434,0.0767,7.5,0.9508,1,0,synthetic_rule_policy_v1
+HS01928,T0479,H0303,Gardening,Cleaning Assistance|Construction Assistance|Gardening,0.8894,1.86,1,19.1,3.54,785,0.0751,7.5,0.9123,1,1,synthetic_rule_policy_v1
+HS02779,T0469,H0303,Furniture Moving,Cleaning Assistance|Construction Assistance|Loading and Unloading|Painting Assistance,0.4624,1.2,1,19.1,2.01,434,0.0767,7.5,0.9508,5,1,synthetic_rule_policy_v1
+HS03122,T0216,H0303,Cleaning Assistance,Cleaning Assistance|Construction Assistance|Loading and Unloading|Painting Assistance,0.7475,7.25,1,19.1,2.01,434,0.7194,7.5,0.1709,2,0,synthetic_rule_policy_v1
+HS03325,T0169,H0303,Construction Assistance,Cleaning Assistance|Construction Assistance|Loading and Unloading|Painting Assistance,0.827,3.18,1,0.18,2.01,1,0.0323,7.5,0.8015,2,1,synthetic_rule_policy_v1
+HS03889,T0140,H0303,Construction Assistance,Cleaning Assistance|Construction Assistance|Loading and Unloading|Painting Assistance,0.8895,1.0,1,19.1,3.69,391,0.0816,7.5,0.8907,5,1,synthetic_rule_policy_v1
+HS03955,T0399,H0303,Cleaning Assistance,Cleaning Assistance|Construction Assistance|Loading and Unloading|Painting Assistance,0.8186,22.41,1,19.1,2.01,434,0.0767,7.5,0.9508,3,0,synthetic_rule_policy_v1
+HS04091,T0510,H0303,Cleaning Assistance,Cleaning Assistance|Construction Assistance|Loading and Unloading|Painting Assistance,0.8011,5.11,1,19.1,2.01,434,0.0767,149.6,0.9508,2,1,synthetic_rule_policy_v1
+HS04972,T0047,H0303,Painting Assistance,Cleaning Assistance|Construction Assistance|Loading and Unloading|Painting Assistance,0.9068,13.56,0,19.1,2.01,434,0.0767,131.8,0.9508,3,0,synthetic_rule_policy_v1
+HS00078,T0161,H0250,General Labour,Cleaning Assistance|General Labour|Loading and Unloading,0.8529,10.57,1,12.28,4.46,709,0.4906,113.4,0.2804,1,0,synthetic_rule_policy_v1
+HS00083,T0370,H0250,Plumbing Assistance,Cleaning Assistance|General Labour|Loading and Unloading,0.5134,9.75,1,12.28,4.46,709,0.1546,156.3,0.8622,6,1,synthetic_rule_policy_v1
+HS00682,T0313,H0250,Furniture Moving,Cleaning Assistance|General Labour|Loading and Unloading,0.6118,2.78,1,12.28,4.78,709,0.5727,113.4,0.296,3,0,synthetic_rule_policy_v1
+HS00796,T0080,H0250,Plumbing Assistance,Cleaning Assistance|Plumbing Assistance,0.9653,3.1,1,1.27,4.46,3,0.0779,113.4,0.8272,0,1,synthetic_rule_policy_v1
+HS01014,T0092,H0250,Electrical Assistance,Cleaning Assistance|Electrical Assistance|General Labour,0.9408,15.52,1,12.28,3.84,235,0.0836,113.4,0.8821,0,1,synthetic_rule_policy_v1
+HS01218,T0272,H0250,Loading and Unloading,Cleaning Assistance|General Labour|Loading and Unloading,0.889,0.62,1,12.28,4.46,709,0.0831,113.4,0.7859,0,1,synthetic_rule_policy_v1
+HS02433,T0462,H0250,Furniture Moving,Cleaning Assistance|General Labour|Loading and Unloading,0.5792,9.98,1,12.28,4.46,709,0.8287,113.4,0.1815,5,0,synthetic_rule_policy_v1
+HS02554,T0521,H0250,Construction Assistance,Cleaning Assistance|Construction Assistance|General Labour,0.9488,3.7,0,12.28,4.46,709,0.1546,113.4,0.8622,4,0,synthetic_rule_policy_v1
+HS03140,T0437,H0250,Gardening,Cleaning Assistance|Gardening|General Labour,0.9133,1.97,1,12.28,4.46,709,0.0397,113.4,0.8322,0,1,synthetic_rule_policy_v1
+HS03916,T0071,H0250,Electrical Assistance,Cleaning Assistance|Electrical Assistance|General Labour,0.9011,17.74,1,12.28,3.66,582,0.0543,113.4,0.858,5,1,synthetic_rule_policy_v1
+HS04043,T0580,H0250,Loading and Unloading,Cleaning Assistance|General Labour|Loading and Unloading,0.9907,6.32,1,12.28,4.85,709,0.5651,113.4,0.3749,1,0,synthetic_rule_policy_v1
+HS04089,T0278,H0250,Electrical Assistance,Cleaning Assistance|General Labour|Loading and Unloading,0.4936,17.8,1,12.28,4.46,709,0.1546,179.5,0.8622,9,0,synthetic_rule_policy_v1
+HS04385,T0079,H0250,Gardening,Cleaning Assistance|General Labour|Loading and Unloading,0.5714,17.85,1,12.28,4.66,709,0.6157,113.4,0.3617,5,0,synthetic_rule_policy_v1
+HS00146,T0382,H0332,General Labour,Gardening,0.0722,0.87,1,18.73,4.49,814,0.0792,8.0,0.8894,2,0,synthetic_rule_policy_v1
+HS00731,T0091,H0332,Construction Assistance,Cleaning Assistance|Electrical Assistance|Furniture Moving|Painting Assistance,0.5599,3.4,1,18.73,4.61,814,0.3991,8.0,0.1712,6,1,synthetic_rule_policy_v1
+HS00742,T0330,H0332,Painting Assistance,Cleaning Assistance|Electrical Assistance|Furniture Moving|Painting Assistance,0.7642,12.34,1,16.42,4.49,814,0.0792,8.0,0.8894,12,0,synthetic_rule_policy_v1
+HS01206,T0053,H0332,Construction Assistance,Cleaning Assistance|Construction Assistance,0.859,4.25,1,1.0,4.49,4,0.0644,8.0,0.7373,0,1,synthetic_rule_policy_v1
+HS01236,T0232,H0332,Electrical Assistance,Cleaning Assistance|Electrical Assistance|Furniture Moving|Painting Assistance,0.7732,5.22,0,18.73,4.49,814,0.0792,8.0,0.8894,1,0,synthetic_rule_policy_v1
+HS01654,T0087,H0332,Loading and Unloading,Cleaning Assistance|Electrical Assistance|Loading and Unloading,0.9084,0.89,0,18.73,4.49,814,0.0792,8.0,0.8894,1,0,synthetic_rule_policy_v1
+HS02246,T0391,H0332,Plumbing Assistance,Cleaning Assistance|Electrical Assistance|Plumbing Assistance,0.9645,17.32,1,10.24,4.49,814,0.0792,8.0,0.8894,15,0,synthetic_rule_policy_v1
+HS02484,T0163,H0332,Construction Assistance,Cleaning Assistance|Electrical Assistance|Furniture Moving|Painting Assistance,0.4716,8.97,1,18.73,4.98,814,0.662,8.0,0.1349,3,0,synthetic_rule_policy_v1
+HS02783,T0224,H0332,Furniture Moving,Cleaning Assistance|Electrical Assistance|Furniture Moving|Painting Assistance,0.7952,29.92,1,18.73,4.49,814,0.0792,8.0,0.8894,2,0,synthetic_rule_policy_v1
+HS03305,T0367,H0332,Painting Assistance,Cleaning Assistance|Electrical Assistance|Furniture Moving|Painting Assistance,0.7975,6.91,1,1.44,4.49,0,0.0217,8.0,0.8034,2,1,synthetic_rule_policy_v1
+HS03495,T0266,H0332,Gardening,Cleaning Assistance|Electrical Assistance|Furniture Moving|Painting Assistance,0.6069,1.26,1,18.73,4.49,814,0.0792,8.0,0.8894,1,1,synthetic_rule_policy_v1
+HS04744,T0343,H0332,Gardening,Cleaning Assistance|Electrical Assistance|Gardening,0.9085,5.69,1,18.73,3.52,850,0.1163,8.0,0.93,1,1,synthetic_rule_policy_v1
+HS04969,T0599,H0332,Gardening,Cleaning Assistance|Electrical Assistance|Furniture Moving|Painting Assistance,0.5676,4.03,1,18.73,4.49,814,0.4566,8.0,0.3915,0,0,synthetic_rule_policy_v1
+HS00160,T0114,H0186,Painting Assistance,Construction Assistance|Electrical Assistance,0.5746,11.13,1,6.73,4.86,970,0.7174,34.9,0.1979,4,0,synthetic_rule_policy_v1
+HS00284,T0451,H0186,General Labour,Construction Assistance|General Labour,0.9502,7.34,1,0.39,2.53,0,0.078,34.9,0.7772,2,1,synthetic_rule_policy_v1
+HS00431,T0231,H0186,Painting Assistance,Construction Assistance|Painting Assistance,0.9919,3.19,1,0.46,2.53,4,0.0756,34.9,0.8559,1,1,synthetic_rule_policy_v1
+HS00835,T0195,H0186,General Labour,Construction Assistance|General Labour,0.8671,6.63,1,0.6,2.53,2,0.0619,34.9,0.8694,1,1,synthetic_rule_policy_v1
+HS00935,T0345,H0186,General Labour,Construction Assistance|Electrical Assistance|General Labour,0.8837,1.36,1,6.73,2.53,970,0.0051,34.9,0.8638,3,1,synthetic_rule_policy_v1
+HS01568,T0273,H0186,Furniture Moving,Construction Assistance|Electrical Assistance,0.0688,1.17,1,6.73,2.53,970,0.2753,34.9,0.9058,6,0,synthetic_rule_policy_v1
+HS01679,T0546,H0186,Loading and Unloading,Construction Assistance|Electrical Assistance|Loading and Unloading,0.9493,27.84,1,6.73,2.53,970,0.2753,34.9,0.9058,2,0,synthetic_rule_policy_v1
+HS01944,T0443,H0186,Furniture Moving,Construction Assistance|Electrical Assistance,0.0608,9.6,1,6.73,2.53,970,0.2753,159.7,0.9058,4,0,synthetic_rule_policy_v1
+HS02431,T0508,H0186,Cleaning Assistance,Construction Assistance|Electrical Assistance,0.117,14.34,1,6.73,4.93,970,0.729,34.9,0.3434,0,0,synthetic_rule_policy_v1
+HS02646,T0032,H0186,Cleaning Assistance,Cleaning Assistance|Construction Assistance|Electrical Assistance,0.9322,15.04,1,15.58,2.53,970,0.2753,34.9,0.9058,15,0,synthetic_rule_policy_v1
+HS02688,T0012,H0186,General Labour,Construction Assistance|Electrical Assistance,0.5344,9.95,1,6.73,2.53,970,0.6853,34.9,0.1742,0,0,synthetic_rule_policy_v1
+HS02719,T0144,H0186,Construction Assistance,Construction Assistance|Electrical Assistance,0.9856,4.13,1,6.73,3.56,451,0.0485,34.9,0.9033,4,1,synthetic_rule_policy_v1
+HS03933,T0207,H0186,Plumbing Assistance,Construction Assistance|Electrical Assistance|Plumbing Assistance,0.9856,2.7,0,6.73,2.53,970,0.2753,34.9,0.9058,6,0,synthetic_rule_policy_v1
+HS00030,T0446,H0162,Gardening,Cleaning Assistance|Electrical Assistance,0.591,2.36,1,15.98,3.0,353,0.1596,67.9,0.8894,2,1,synthetic_rule_policy_v1
+HS00386,T0533,H0162,Furniture Moving,Cleaning Assistance|Furniture Moving,0.8317,4.8,1,0.77,3.0,4,0.0789,67.9,0.9243,2,1,synthetic_rule_policy_v1
+HS00636,T0324,H0162,General Labour,Cleaning Assistance|Electrical Assistance,0.5299,4.09,1,15.98,3.0,353,0.1596,128.9,0.8894,8,1,synthetic_rule_policy_v1
+HS01190,T0015,H0162,Plumbing Assistance,Cleaning Assistance|Electrical Assistance,0.1626,0.71,1,15.98,3.0,353,0.1596,67.9,0.8894,5,0,synthetic_rule_policy_v1
+HS01907,T0401,H0162,General Labour,Cleaning Assistance|Electrical Assistance,0.565,15.82,1,15.98,3.0,353,0.6605,67.9,0.2597,6,0,synthetic_rule_policy_v1
+HS02155,T0383,H0162,General Labour,Cleaning Assistance|Electrical Assistance|General Labour,0.8578,4.08,1,15.98,3.0,353,0.0315,67.9,0.8208,1,1,synthetic_rule_policy_v1
+HS02379,T0392,H0162,Furniture Moving,Cleaning Assistance|Electrical Assistance|Furniture Moving,0.8746,14.24,1,6.38,3.0,353,0.1596,67.9,0.8894,11,0,synthetic_rule_policy_v1
+HS02559,T0194,H0162,Construction Assistance,Cleaning Assistance|Electrical Assistance,0.0859,5.98,1,15.98,4.99,353,0.7468,67.9,0.2715,2,0,synthetic_rule_policy_v1
+HS03616,T0003,H0162,Gardening,Cleaning Assistance|Electrical Assistance,0.5396,7.55,1,15.98,3.0,353,0.6835,67.9,0.4073,0,0,synthetic_rule_policy_v1
+HS03672,T0473,H0162,Construction Assistance,Cleaning Assistance|Construction Assistance|Electrical Assistance,0.8996,26.27,1,15.98,3.0,353,0.1596,67.9,0.8894,5,0,synthetic_rule_policy_v1
+HS04455,T0351,H0162,Painting Assistance,Cleaning Assistance|Electrical Assistance,0.2056,1.3,1,15.98,3.0,353,0.1596,67.9,0.8894,4,0,synthetic_rule_policy_v1
+HS04521,T0551,H0162,Electrical Assistance,Cleaning Assistance|Electrical Assistance,0.843,5.96,1,15.98,3.89,626,0.0518,67.9,0.8114,3,1,synthetic_rule_policy_v1
+HS04701,T0225,H0162,Plumbing Assistance,Cleaning Assistance|Electrical Assistance|Plumbing Assistance,0.9949,2.82,1,15.98,3.0,353,0.0608,67.9,0.8943,2,1,synthetic_rule_policy_v1
+HS00382,T0391,H0086,Plumbing Assistance,Cleaning Assistance|Gardening|Loading and Unloading|Painting Assistance,0.007,3.17,1,10.18,4.88,217,0.0314,105.5,0.8113,6,0,synthetic_rule_policy_v1
+HS00401,T0351,H0086,Painting Assistance,Cleaning Assistance|Gardening|Loading and Unloading|Painting Assistance,0.8395,4.46,0,10.18,4.88,217,0.0314,105.5,0.8113,6,0,synthetic_rule_policy_v1
+HS00992,T0003,H0086,Gardening,Cleaning Assistance|Gardening|Loading and Unloading|Painting Assistance,0.8007,21.88,1,10.18,4.88,217,0.0314,105.5,0.8113,0,0,synthetic_rule_policy_v1
+HS01246,T0139,H0086,Construction Assistance,Cleaning Assistance|Gardening|Loading and Unloading|Painting Assistance,0.4805,6.58,1,10.18,4.88,217,0.7685,105.5,0.3144,4,0,synthetic_rule_policy_v1
+HS01267,T0204,H0086,Plumbing Assistance,Cleaning Assistance|Gardening|Plumbing Assistance,0.8505,21.37,1,10.18,4.88,217,0.0314,105.5,0.8113,0,0,synthetic_rule_policy_v1
+HS01525,T0599,H0086,Gardening,Cleaning Assistance|Gardening|Loading and Unloading|Painting Assistance,0.8105,0.45,1,10.18,4.88,217,0.8846,105.5,0.1667,5,0,synthetic_rule_policy_v1
+HS01620,T0147,H0086,Loading and Unloading,Cleaning Assistance|Gardening|Loading and Unloading|Painting Assistance,0.7697,1.41,1,10.18,4.88,217,0.7177,105.5,0.2006,5,0,synthetic_rule_policy_v1
+HS02205,T0215,H0086,Plumbing Assistance,Cleaning Assistance|Gardening|Loading and Unloading|Painting Assistance,0.0658,14.15,1,10.18,4.88,217,0.0314,100.8,0.8113,5,0,synthetic_rule_policy_v1
+HS02386,T0167,H0086,Cleaning Assistance,Cleaning Assistance|Gardening|Loading and Unloading|Painting Assistance,0.8631,15.98,1,10.18,4.88,217,0.0314,110.6,0.8113,5,1,synthetic_rule_policy_v1
+HS02440,T0450,H0086,Cleaning Assistance,Cleaning Assistance|Gardening|Loading and Unloading|Painting Assistance,0.9039,1.59,1,1.32,4.88,1,0.0298,105.5,0.9028,0,1,synthetic_rule_policy_v1
+HS02827,T0336,H0086,Electrical Assistance,Cleaning Assistance|Electrical Assistance|Gardening,0.9022,5.69,1,10.18,3.99,516,0.0882,105.5,0.9384,3,1,synthetic_rule_policy_v1
+HS03929,T0053,H0086,Construction Assistance,Cleaning Assistance|Gardening|Loading and Unloading|Painting Assistance,0.4686,9.15,1,10.18,4.44,217,0.6446,105.5,0.3099,3,0,synthetic_rule_policy_v1
+HS04496,T0151,H0086,Electrical Assistance,Cleaning Assistance|Gardening|Loading and Unloading|Painting Assistance,0.1114,17.58,1,10.18,4.88,217,0.5664,105.5,0.2192,4,0,synthetic_rule_policy_v1
+HS00139,T0432,H0024,Plumbing Assistance,Cleaning Assistance|Furniture Moving,0.0332,24.68,1,9.24,2.58,27,0.0229,160.9,0.8676,5,0,synthetic_rule_policy_v1
+HS00646,T0576,H0024,Construction Assistance,Cleaning Assistance|Construction Assistance,0.9691,3.34,1,0.07,2.58,0,0.0525,76.4,0.8532,1,1,synthetic_rule_policy_v1
+HS00966,T0510,H0024,Cleaning Assistance,Cleaning Assistance|Furniture Moving,0.8246,23.17,1,9.24,2.58,27,0.0229,76.4,0.8676,5,0,synthetic_rule_policy_v1
+HS01390,T0220,H0024,General Labour,Cleaning Assistance|Furniture Moving,0.6387,5.13,1,9.24,2.58,27,0.9048,76.4,0.1653,3,0,synthetic_rule_policy_v1
+HS01836,T0232,H0024,Electrical Assistance,Cleaning Assistance|Electrical Assistance,0.8926,4.11,1,0.43,2.58,3,0.0662,76.4,0.7501,1,1,synthetic_rule_policy_v1
+HS02202,T0488,H0024,Painting Assistance,Cleaning Assistance|Furniture Moving|Painting Assistance,0.8885,2.01,1,14.87,2.58,27,0.0229,76.4,0.8676,14,0,synthetic_rule_policy_v1
+HS02687,T0179,H0024,General Labour,Cleaning Assistance|Furniture Moving|General Labour,0.9147,17.07,1,17.47,2.58,27,0.0229,76.4,0.8676,14,0,synthetic_rule_policy_v1
+HS03411,T0493,H0024,Plumbing Assistance,Cleaning Assistance|Furniture Moving,0.2254,1.75,1,9.24,2.58,27,0.0229,76.4,0.8676,4,0,synthetic_rule_policy_v1
+HS03464,T0240,H0024,Gardening,Cleaning Assistance|Furniture Moving|Gardening,0.902,6.77,0,9.24,2.58,27,0.0229,76.4,0.8676,2,0,synthetic_rule_policy_v1
+HS03861,T0419,H0024,Cleaning Assistance,Cleaning Assistance|Furniture Moving,0.8229,0.89,1,9.24,2.58,27,0.02,76.4,0.8762,0,1,synthetic_rule_policy_v1
+HS03944,T0333,H0024,Cleaning Assistance,Cleaning Assistance|Furniture Moving,0.8793,17.28,1,16.53,2.58,27,0.0229,76.4,0.8676,14,0,synthetic_rule_policy_v1
+HS04028,T0278,H0024,Electrical Assistance,Cleaning Assistance|Furniture Moving,0.0164,12.15,1,9.24,4.74,27,0.4468,76.4,0.2027,5,0,synthetic_rule_policy_v1
+HS04487,T0572,H0024,Construction Assistance,Cleaning Assistance|Furniture Moving,0.232,4.77,1,9.24,2.58,27,0.7643,76.4,0.2948,3,0,synthetic_rule_policy_v1
+HS00081,T0449,H0051,Painting Assistance,Cleaning Assistance|Painting Assistance,0.9805,2.43,0,15.41,4.66,304,0.3414,17.4,0.8606,6,0,synthetic_rule_policy_v1
+HS01204,T0244,H0051,Gardening,Cleaning Assistance|Gardening,0.908,6.26,0,15.41,4.66,304,0.3414,17.4,0.8606,1,0,synthetic_rule_policy_v1
+HS01499,T0425,H0051,Construction Assistance,Cleaning Assistance|Construction Assistance,0.9238,4.64,1,0.45,4.66,2,0.0695,17.4,0.9339,1,1,synthetic_rule_policy_v1
+HS01689,T0185,H0051,Painting Assistance,Cleaning Assistance,0.2316,15.69,1,15.41,4.9,304,0.6655,17.4,0.2592,5,0,synthetic_rule_policy_v1
+HS01921,T0301,H0051,Construction Assistance,Cleaning Assistance|Construction Assistance,0.9165,0.76,0,15.41,4.66,304,0.3414,17.4,0.8606,4,0,synthetic_rule_policy_v1
+HS02527,T0062,H0051,Plumbing Assistance,Cleaning Assistance,0.1847,21.44,1,15.41,4.66,304,0.3414,60.5,0.8606,6,0,synthetic_rule_policy_v1
+HS03676,T0173,H0051,Plumbing Assistance,Cleaning Assistance,0.0401,3.02,1,15.41,4.66,304,0.5176,17.4,0.415,6,0,synthetic_rule_policy_v1
+HS03751,T0073,H0051,Painting Assistance,Cleaning Assistance|Painting Assistance,0.8808,15.29,1,10.3,4.66,304,0.3414,17.4,0.8606,13,0,synthetic_rule_policy_v1
+HS03832,T0125,H0051,Electrical Assistance,Cleaning Assistance|Electrical Assistance,0.945,5.04,1,15.41,4.66,304,0.0407,17.4,0.8625,0,1,synthetic_rule_policy_v1
+HS03848,T0504,H0051,Electrical Assistance,Cleaning Assistance|Electrical Assistance,0.9941,14.16,1,15.41,3.54,494,0.0625,17.4,0.9238,6,1,synthetic_rule_policy_v1
+HS04128,T0411,H0051,Furniture Moving,Cleaning Assistance,0.0804,4.09,1,15.41,4.66,304,0.3414,85.0,0.8606,3,0,synthetic_rule_policy_v1
+HS04974,T0541,H0051,Plumbing Assistance,Cleaning Assistance|Plumbing Assistance,0.8922,15.66,1,18.01,4.66,304,0.3414,17.4,0.8606,15,0,synthetic_rule_policy_v1
+HS00075,T0206,H0294,Cleaning Assistance,Construction Assistance|Electrical Assistance|Furniture Moving,0.1052,1.34,1,4.79,4.58,381,0.4219,81.4,0.2264,5,0,synthetic_rule_policy_v1
+HS00499,T0245,H0294,Gardening,Construction Assistance|Electrical Assistance|Gardening,0.9698,10.33,1,15.41,3.03,381,0.3256,81.4,0.8593,15,0,synthetic_rule_policy_v1
+HS00691,T0445,H0294,Painting Assistance,Construction Assistance|Electrical Assistance|Furniture Moving,0.5691,2.77,1,4.79,3.03,381,0.3256,81.4,0.8593,6,1,synthetic_rule_policy_v1
+HS01247,T0056,H0294,Loading and Unloading,Construction Assistance|Electrical Assistance|Loading and Unloading,0.8399,10.06,1,4.79,3.87,491,0.0327,81.4,0.9148,3,1,synthetic_rule_policy_v1
+HS01484,T0483,H0294,Cleaning Assistance,Cleaning Assistance|Construction Assistance|Electrical Assistance,0.9021,5.81,0,4.79,3.03,381,0.3256,81.4,0.8593,4,0,synthetic_rule_policy_v1
+HS02485,T0084,H0294,Electrical Assistance,Construction Assistance|Electrical Assistance|Furniture Moving,0.9339,4.04,1,1.32,3.03,2,0.0045,81.4,0.7016,1,1,synthetic_rule_policy_v1
+HS02765,T0327,H0294,Cleaning Assistance,Cleaning Assistance|Construction Assistance,0.9301,6.9,1,0.2,3.03,2,0.023,81.4,0.9101,1,1,synthetic_rule_policy_v1
+HS03604,T0211,H0294,Cleaning Assistance,Cleaning Assistance|Construction Assistance|Electrical Assistance,0.9249,2.3,0,4.79,3.03,381,0.3256,81.4,0.8593,3,0,synthetic_rule_policy_v1
+HS03787,T0317,H0294,Plumbing Assistance,Construction Assistance|Electrical Assistance|Plumbing Assistance,0.9085,7.68,1,11.4,3.03,381,0.3256,81.4,0.8593,11,0,synthetic_rule_policy_v1
+HS03890,T0297,H0294,Electrical Assistance,Construction Assistance|Electrical Assistance|Furniture Moving,0.9184,29.4,1,4.79,3.03,381,0.3256,81.4,0.8593,6,0,synthetic_rule_policy_v1
+HS04351,T0558,H0294,Electrical Assistance,Construction Assistance|Electrical Assistance|Furniture Moving,0.9299,9.93,1,4.79,4.91,381,0.5136,81.4,0.3428,4,0,synthetic_rule_policy_v1
+HS04843,T0058,H0294,Furniture Moving,Construction Assistance|Electrical Assistance|Furniture Moving,0.99,17.37,1,4.79,3.03,381,0.3256,162.6,0.8593,1,1,synthetic_rule_policy_v1
+HS01740,T0076,H0346,Painting Assistance,Electrical Assistance|General Labour|Painting Assistance,0.9476,22.1,1,15.63,1.89,865,0.236,119.5,0.9626,4,0,synthetic_rule_policy_v1
+HS02177,T0558,H0346,Electrical Assistance,Electrical Assistance|General Labour|Plumbing Assistance,0.8252,7.41,1,0.15,1.89,1,0.0351,119.5,0.9382,0,1,synthetic_rule_policy_v1
+HS02183,T0264,H0346,General Labour,Electrical Assistance|General Labour|Plumbing Assistance,0.8497,17.65,1,15.63,1.89,865,0.6058,119.5,0.2129,6,0,synthetic_rule_policy_v1
+HS02439,T0436,H0346,Furniture Moving,Electrical Assistance|Furniture Moving|General Labour,0.861,6.91,1,15.01,1.89,865,0.236,119.5,0.9626,9,1,synthetic_rule_policy_v1
+HS02605,T0572,H0346,Construction Assistance,Construction Assistance|Electrical Assistance|General Labour,0.9543,14.0,1,15.63,3.61,404,0.03,119.5,0.8487,4,1,synthetic_rule_policy_v1
+HS02637,T0568,H0346,Cleaning Assistance,Cleaning Assistance|Electrical Assistance|General Labour,0.839,20.89,1,15.63,1.89,865,0.236,119.5,0.9626,4,0,synthetic_rule_policy_v1
+HS02792,T0166,H0346,Electrical Assistance,Electrical Assistance|General Labour|Plumbing Assistance,0.9198,2.27,0,15.63,1.89,865,0.236,119.5,0.9626,5,0,synthetic_rule_policy_v1
+HS03605,T0528,H0346,Furniture Moving,Electrical Assistance|Furniture Moving|General Labour,0.8831,11.57,1,15.5,1.89,865,0.236,119.5,0.9626,15,0,synthetic_rule_policy_v1
+HS03867,T0377,H0346,Plumbing Assistance,Electrical Assistance|General Labour|Plumbing Assistance,0.9476,1.65,1,15.63,1.89,865,0.5276,119.5,0.2294,0,0,synthetic_rule_policy_v1
+HS04332,T0376,H0346,Loading and Unloading,Electrical Assistance|General Labour|Plumbing Assistance,0.4568,11.02,1,15.63,1.89,865,0.236,159.0,0.9626,1,1,synthetic_rule_policy_v1
+HS04552,T0180,H0346,Painting Assistance,Electrical Assistance|General Labour|Painting Assistance,0.9146,4.89,1,15.63,3.8,498,0.0263,119.5,0.9107,4,1,synthetic_rule_policy_v1
+HS04608,T0599,H0346,Gardening,Electrical Assistance|Gardening|General Labour,0.9629,1.68,1,16.22,1.89,865,0.236,119.5,0.9626,12,0,synthetic_rule_policy_v1
+HS00047,T0286,H0109,General Labour,Construction Assistance|General Labour,0.9002,25.61,1,5.43,4.2,777,0.1978,69.0,0.6844,5,0,synthetic_rule_policy_v1
+HS00258,T0263,H0109,Cleaning Assistance,Cleaning Assistance|Construction Assistance,0.8945,2.74,1,5.43,4.2,777,0.0799,69.0,0.7696,1,1,synthetic_rule_policy_v1
+HS00955,T0261,H0109,Electrical Assistance,Construction Assistance,0.4989,7.96,1,5.43,4.2,777,0.1978,107.9,0.6844,0,1,synthetic_rule_policy_v1
+HS01194,T0268,H0109,Construction Assistance,Construction Assistance,0.8636,3.13,0,5.43,4.2,777,0.1978,69.0,0.6844,4,0,synthetic_rule_policy_v1
+HS01661,T0542,H0109,Loading and Unloading,Construction Assistance|Loading and Unloading,0.9463,2.38,0,5.43,4.2,777,0.1978,69.0,0.6844,6,0,synthetic_rule_policy_v1
+HS02056,T0046,H0109,General Labour,Construction Assistance|General Labour,0.974,4.14,1,1.17,4.2,0,0.007,69.0,0.767,1,1,synthetic_rule_policy_v1
+HS02117,T0085,H0109,Gardening,Construction Assistance|Gardening,0.8921,2.54,1,5.43,3.88,254,0.0225,69.0,0.7993,1,1,synthetic_rule_policy_v1
+HS02340,T0516,H0109,Loading and Unloading,Construction Assistance,0.028,14.11,1,5.43,4.67,777,0.6777,69.0,0.3727,6,0,synthetic_rule_policy_v1
+HS02348,T0580,H0109,Loading and Unloading,Construction Assistance|Loading and Unloading,0.8728,5.56,0,5.43,4.2,777,0.1978,69.0,0.6844,0,0,synthetic_rule_policy_v1
+HS02912,T0461,H0109,Plumbing Assistance,Construction Assistance,0.6011,12.35,1,5.43,4.2,777,0.6002,69.0,0.4256,4,0,synthetic_rule_policy_v1
+HS03076,T0567,H0109,Cleaning Assistance,Cleaning Assistance|Construction Assistance,0.8443,8.82,1,10.04,4.2,777,0.1978,69.0,0.6844,15,0,synthetic_rule_policy_v1
+HS04464,T0370,H0109,Plumbing Assistance,Construction Assistance|Plumbing Assistance,0.8591,29.25,1,5.43,4.2,777,0.1978,69.0,0.6844,4,0,synthetic_rule_policy_v1
+HS00186,T0095,H0355,General Labour,Cleaning Assistance|Furniture Moving|General Labour,0.9472,4.49,0,6.96,2.89,436,0.0668,84.3,0.8342,0,0,synthetic_rule_policy_v1
+HS00644,T0253,H0355,Furniture Moving,Cleaning Assistance|Furniture Moving|General Labour,0.8708,14.05,1,6.96,2.89,436,0.4978,84.3,0.3721,2,0,synthetic_rule_policy_v1
+HS01163,T0140,H0355,Construction Assistance,Cleaning Assistance|Furniture Moving|General Labour,0.5288,0.51,1,6.96,2.89,436,0.0668,84.3,0.8342,6,1,synthetic_rule_policy_v1
+HS01245,T0234,H0355,Plumbing Assistance,Cleaning Assistance|Furniture Moving|General Labour,0.5614,14.51,1,6.96,2.89,436,0.0668,120.5,0.8342,7,1,synthetic_rule_policy_v1
+HS02533,T0029,H0355,Painting Assistance,Cleaning Assistance|Furniture Moving|General Labour,0.5247,7.34,1,6.96,2.89,436,0.883,84.3,0.2574,2,0,synthetic_rule_policy_v1
+HS02652,T0402,H0355,Plumbing Assistance,Cleaning Assistance|Furniture Moving|General Labour,0.5544,5.86,1,6.96,4.8,436,0.6213,84.3,0.2015,6,0,synthetic_rule_policy_v1
+HS03197,T0182,H0355,Furniture Moving,Cleaning Assistance|Furniture Moving|General Labour,0.9977,7.09,1,0.67,2.89,1,0.0254,84.3,0.8931,1,1,synthetic_rule_policy_v1
+HS03603,T0406,H0355,Painting Assistance,Cleaning Assistance|Furniture Moving|Painting Assistance,0.8956,16.28,1,8.68,2.89,436,0.0668,84.3,0.8342,11,0,synthetic_rule_policy_v1
+HS03746,T0101,H0355,Electrical Assistance,Cleaning Assistance|Furniture Moving|General Labour,0.5413,8.47,1,6.96,2.89,436,0.5167,84.3,0.4336,4,0,synthetic_rule_policy_v1
+HS04654,T0504,H0355,Electrical Assistance,Cleaning Assistance|Electrical Assistance|Furniture Moving,0.8965,14.03,1,6.96,4.04,436,0.102,84.3,0.8326,6,1,synthetic_rule_policy_v1
+HS04908,T0410,H0355,Loading and Unloading,Cleaning Assistance|Furniture Moving|Loading and Unloading,0.9927,24.61,1,6.96,2.89,436,0.0668,84.3,0.8342,0,0,synthetic_rule_policy_v1
+HS04990,T0135,H0355,Electrical Assistance,Cleaning Assistance|Furniture Moving|General Labour,0.5947,22.41,0,6.96,2.89,436,0.0668,112.7,0.8342,0,0,synthetic_rule_policy_v1
+HS00217,T0006,H0060,Electrical Assistance,Electrical Assistance|Furniture Moving|Loading and Unloading,0.8579,13.61,1,0.45,3.5,160,0.0816,44.6,0.9117,1,1,synthetic_rule_policy_v1
+HS00482,T0098,H0060,Plumbing Assistance,Furniture Moving|Loading and Unloading|Plumbing Assistance,0.9809,26.27,1,0.45,4.45,0,0.0776,44.6,1.0,4,0,synthetic_rule_policy_v1
+HS00765,T0105,H0060,Electrical Assistance,Electrical Assistance|Furniture Moving,0.9955,7.78,1,0.05,4.45,1,0.0186,44.6,0.7349,1,1,synthetic_rule_policy_v1
+HS01289,T0570,H0060,Gardening,Furniture Moving|Gardening|Loading and Unloading,0.96,1.91,0,0.45,4.45,0,0.0776,44.6,1.0,3,0,synthetic_rule_policy_v1
+HS02108,T0137,H0060,Gardening,Furniture Moving|Loading and Unloading|Plumbing Assistance,0.1443,21.19,1,0.45,4.45,0,0.0776,151.6,1.0,3,0,synthetic_rule_policy_v1
+HS02463,T0420,H0060,Painting Assistance,Furniture Moving|Loading and Unloading|Painting Assistance,0.8996,7.77,0,0.45,4.45,0,0.0776,44.6,1.0,6,0,synthetic_rule_policy_v1
+HS03059,T0116,H0060,Gardening,Furniture Moving|Gardening,0.9748,1.06,1,0.71,4.45,0,0.0386,44.6,0.8721,2,1,synthetic_rule_policy_v1
+HS03124,T0533,H0060,Furniture Moving,Furniture Moving|Loading and Unloading|Plumbing Assistance,0.8492,17.72,1,0.45,4.45,0,0.5844,44.6,0.3692,3,0,synthetic_rule_policy_v1
+HS03489,T0271,H0060,Cleaning Assistance,Furniture Moving|Loading and Unloading|Plumbing Assistance,0.1997,12.55,1,0.45,4.45,0,0.6271,44.6,0.1886,6,0,synthetic_rule_policy_v1
+HS03729,T0571,H0060,General Labour,Furniture Moving|General Labour|Loading and Unloading,0.9989,7.5,0,0.45,4.45,0,0.0776,44.6,1.0,3,0,synthetic_rule_policy_v1
+HS04411,T0216,H0060,Cleaning Assistance,Cleaning Assistance|Furniture Moving|Loading and Unloading,0.9552,5.19,1,7.36,4.45,0,0.0776,44.6,1.0,13,0,synthetic_rule_policy_v1
+HS04791,T0001,H0060,Loading and Unloading,Furniture Moving|Loading and Unloading|Plumbing Assistance,0.8657,5.04,0,0.45,4.45,0,0.0776,44.6,1.0,6,0,synthetic_rule_policy_v1
+HS00744,T0068,H0391,Construction Assistance,Loading and Unloading|Painting Assistance,0.5406,0.48,1,1.41,4.62,10,0.4219,106.3,0.2861,0,1,synthetic_rule_policy_v1
+HS00847,T0354,H0391,Construction Assistance,Construction Assistance|Loading and Unloading,0.9,2.49,1,1.22,3.34,4,0.058,106.3,0.7579,1,1,synthetic_rule_policy_v1
+HS00974,T0442,H0391,Cleaning Assistance,Cleaning Assistance|Loading and Unloading|Painting Assistance,0.9978,0.62,0,1.41,3.34,10,0.0412,106.3,0.9937,5,0,synthetic_rule_policy_v1
+HS01242,T0006,H0391,Electrical Assistance,Loading and Unloading|Painting Assistance,0.1051,0.3,1,1.41,3.34,10,0.5797,106.3,0.2738,3,0,synthetic_rule_policy_v1
+HS01624,T0544,H0391,Furniture Moving,Furniture Moving|Loading and Unloading,0.9334,7.51,1,1.37,3.34,0,0.0662,106.3,0.7758,0,1,synthetic_rule_policy_v1
+HS01626,T0356,H0391,General Labour,General Labour|Loading and Unloading|Painting Assistance,0.9689,4.33,1,1.41,3.34,10,0.0302,106.3,0.8951,0,1,synthetic_rule_policy_v1
+HS02079,T0066,H0391,Cleaning Assistance,Loading and Unloading|Painting Assistance,0.1382,10.64,1,1.41,4.81,10,0.7054,106.3,0.2229,6,0,synthetic_rule_policy_v1
+HS02203,T0411,H0391,Furniture Moving,Furniture Moving|Loading and Unloading|Painting Assistance,0.8266,26.13,1,1.41,3.34,10,0.0412,106.3,0.9937,2,0,synthetic_rule_policy_v1
+HS02617,T0361,H0391,Electrical Assistance,Electrical Assistance|Loading and Unloading|Painting Assistance,0.9771,13.69,1,10.45,3.34,10,0.0412,106.3,0.9937,14,0,synthetic_rule_policy_v1
+HS03407,T0427,H0391,Electrical Assistance,Loading and Unloading|Painting Assistance,0.1435,17.93,1,1.41,3.34,10,0.0412,150.3,0.9937,7,0,synthetic_rule_policy_v1
+HS04111,T0304,H0391,General Labour,General Labour|Loading and Unloading|Painting Assistance,0.9281,13.89,1,14.54,3.34,10,0.0412,106.3,0.9937,14,0,synthetic_rule_policy_v1
+HS04790,T0125,H0391,Electrical Assistance,Electrical Assistance|Loading and Unloading|Painting Assistance,0.8694,28.56,1,1.41,3.34,10,0.0412,106.3,0.9937,2,0,synthetic_rule_policy_v1
+HS00210,T0334,H0144,Electrical Assistance,Electrical Assistance|Loading and Unloading,0.8923,28.73,1,0.6,4.27,0,0.1814,117.7,0.8369,4,0,synthetic_rule_policy_v1
+HS00970,T0460,H0144,Loading and Unloading,Electrical Assistance|Loading and Unloading,0.8814,3.49,0,0.6,4.27,0,0.1814,117.7,0.8369,5,0,synthetic_rule_policy_v1
+HS01349,T0122,H0144,Plumbing Assistance,Electrical Assistance|Loading and Unloading,0.1312,3.15,1,0.6,4.27,0,0.1814,117.7,0.8369,2,0,synthetic_rule_policy_v1
+HS02100,T0161,H0144,General Labour,Electrical Assistance|Loading and Unloading,0.4667,15.28,1,0.6,4.27,0,0.91,117.7,0.1566,2,0,synthetic_rule_policy_v1
+HS02473,T0278,H0144,Electrical Assistance,Electrical Assistance|Loading and Unloading,0.9877,11.51,1,0.6,4.4,0,0.5669,117.7,0.3368,6,0,synthetic_rule_policy_v1
+HS02498,T0434,H0144,Furniture Moving,Electrical Assistance|Loading and Unloading,0.5443,6.2,1,0.6,4.27,0,0.6627,117.7,0.4469,0,0,synthetic_rule_policy_v1
+HS02633,T0107,H0144,Electrical Assistance,Electrical Assistance|Loading and Unloading,0.8763,16.15,1,0.6,4.27,0,0.1814,103.1,0.8369,4,1,synthetic_rule_policy_v1
+HS02812,T0426,H0144,Furniture Moving,Electrical Assistance|Furniture Moving,0.949,7.28,1,0.92,4.27,3,0.0412,117.7,0.9115,1,1,synthetic_rule_policy_v1
+HS04344,T0366,H0144,Painting Assistance,Electrical Assistance|Loading and Unloading,0.2149,7.08,1,0.6,4.27,0,0.9282,117.7,0.2502,2,0,synthetic_rule_policy_v1
+HS04395,T0307,H0144,Cleaning Assistance,Cleaning Assistance|Electrical Assistance|Loading and Unloading,0.849,6.49,0,0.6,4.27,0,0.1814,117.7,0.8369,4,0,synthetic_rule_policy_v1
+HS04711,T0245,H0144,Gardening,Electrical Assistance|Loading and Unloading,0.2275,6.68,1,0.6,4.27,0,0.8282,117.7,0.4006,6,0,synthetic_rule_policy_v1
+HS01053,T0181,H0253,General Labour,Furniture Moving|Painting Assistance|Plumbing Assistance,0.4745,22.31,1,11.91,2.6,865,0.0993,65.8,0.9748,11,0,synthetic_rule_policy_v1
+HS01430,T0495,H0253,Cleaning Assistance,Furniture Moving|Painting Assistance|Plumbing Assistance,0.1928,12.64,1,11.91,4.61,865,0.3876,53.5,0.1004,2,0,synthetic_rule_policy_v1
+HS01981,T0330,H0253,Painting Assistance,Furniture Moving|Painting Assistance|Plumbing Assistance,0.8204,6.08,1,11.91,4.57,865,0.6952,53.5,0.3057,2,0,synthetic_rule_policy_v1
+HS02261,T0534,H0253,Cleaning Assistance,Cleaning Assistance|Furniture Moving|Painting Assistance,0.9899,12.71,1,11.91,3.54,594,0.0954,53.5,0.8481,0,1,synthetic_rule_policy_v1
+HS02264,T0600,H0253,Gardening,Furniture Moving|Gardening|Painting Assistance,0.8783,14.55,1,11.91,3.93,794,0.0653,53.5,0.8657,2,1,synthetic_rule_policy_v1
+HS02323,T0342,H0253,Cleaning Assistance,Furniture Moving|Painting Assistance|Plumbing Assistance,0.1005,16.49,1,11.91,4.42,865,0.6515,53.5,0.3751,2,0,synthetic_rule_policy_v1
+HS02531,T0052,H0253,Furniture Moving,Furniture Moving|Painting Assistance|Plumbing Assistance,0.9134,2.61,1,11.91,2.6,865,0.0028,53.5,0.8453,2,1,synthetic_rule_policy_v1
+HS02705,T0081,H0253,General Labour,Furniture Moving|General Labour|Painting Assistance,0.9313,16.61,1,11.91,3.79,808,0.0393,53.5,0.7928,5,1,synthetic_rule_policy_v1
+HS04053,T0479,H0253,Gardening,Furniture Moving|Gardening,0.8694,3.52,1,1.21,2.6,0,0.0677,53.5,0.8449,0,1,synthetic_rule_policy_v1
+HS04561,T0448,H0253,General Labour,Furniture Moving|General Labour,0.8571,2.39,1,0.92,2.6,1,0.0781,53.5,0.9163,0,1,synthetic_rule_policy_v1
+HS04995,T0518,H0253,Loading and Unloading,Furniture Moving|Loading and Unloading|Painting Assistance,0.9241,7.48,1,11.91,3.41,583,0.0779,53.5,0.932,4,1,synthetic_rule_policy_v1
+HS00181,T0455,H0156,Gardening,Electrical Assistance|Furniture Moving|Gardening,0.9943,15.14,1,13.85,2.09,927,0.1727,14.7,0.9106,14,0,synthetic_rule_policy_v1
+HS00491,T0101,H0156,Electrical Assistance,Electrical Assistance|Furniture Moving|Loading and Unloading|Painting Assistance,0.7415,24.69,1,3.27,2.09,927,0.1727,83.2,0.9106,2,0,synthetic_rule_policy_v1
+HS00869,T0397,H0156,Loading and Unloading,Electrical Assistance|Furniture Moving|Loading and Unloading|Painting Assistance,0.7529,5.64,1,15.84,2.09,927,0.1727,14.7,0.9106,13,0,synthetic_rule_policy_v1
+HS01063,T0578,H0156,Painting Assistance,Electrical Assistance|Furniture Moving|Loading and Unloading|Painting Assistance,0.883,2.36,1,16.32,2.09,927,0.1727,14.7,0.9106,10,1,synthetic_rule_policy_v1
+HS01077,T0568,H0156,Cleaning Assistance,Cleaning Assistance|Electrical Assistance,0.9676,4.56,1,0.3,2.09,3,0.0718,14.7,0.7091,2,1,synthetic_rule_policy_v1
+HS01716,T0046,H0156,General Labour,Electrical Assistance|Furniture Moving|General Labour,0.8291,5.63,0,3.27,2.09,927,0.1727,14.7,0.9106,6,0,synthetic_rule_policy_v1
+HS01767,T0198,H0156,Furniture Moving,Electrical Assistance|Furniture Moving|Loading and Unloading|Painting Assistance,0.7603,12.78,1,3.27,2.09,927,0.5688,14.7,0.1884,4,0,synthetic_rule_policy_v1
+HS02270,T0164,H0156,Construction Assistance,Construction Assistance|Electrical Assistance|Furniture Moving,0.952,14.18,1,9.36,2.09,927,0.1727,14.7,0.9106,9,1,synthetic_rule_policy_v1
+HS02898,T0136,H0156,Cleaning Assistance,Cleaning Assistance|Electrical Assistance|Furniture Moving,0.884,11.92,1,3.27,3.79,772,0.0259,14.7,0.9471,3,1,synthetic_rule_policy_v1
+HS03361,T0478,H0156,Loading and Unloading,Electrical Assistance|Furniture Moving|Loading and Unloading|Painting Assistance,0.905,7.62,1,3.27,4.94,927,0.7065,14.7,0.3485,4,0,synthetic_rule_policy_v1
+HS04158,T0492,H0156,Electrical Assistance,Electrical Assistance|Furniture Moving|Loading and Unloading|Painting Assistance,0.7791,6.54,1,3.27,3.74,463,0.0834,14.7,0.8817,4,1,synthetic_rule_policy_v1
+HS00137,T0492,H0222,Electrical Assistance,Electrical Assistance|Gardening,0.9737,5.42,0,14.46,3.65,613,0.1101,29.7,0.9959,1,0,synthetic_rule_policy_v1
+HS00901,T0561,H0222,Painting Assistance,Gardening|Painting Assistance,0.9089,28.35,1,14.46,3.65,613,0.1101,29.7,0.9959,3,0,synthetic_rule_policy_v1
+HS01175,T0244,H0222,Gardening,Gardening,0.8443,1.46,1,0.69,3.65,3,0.0261,29.7,0.7269,0,1,synthetic_rule_policy_v1
+HS01250,T0578,H0222,Painting Assistance,Gardening|Painting Assistance,0.8645,3.55,0,14.46,3.65,613,0.1101,29.7,0.9959,3,0,synthetic_rule_policy_v1
+HS02406,T0167,H0222,Cleaning Assistance,Cleaning Assistance|Gardening,0.8651,1.86,1,7.5,3.65,613,0.1101,29.7,0.9959,12,0,synthetic_rule_policy_v1
+HS03725,T0572,H0222,Construction Assistance,Construction Assistance|Gardening,0.9265,4.75,1,0.72,3.65,3,0.0282,29.7,0.9309,0,1,synthetic_rule_policy_v1
+HS03834,T0394,H0222,Gardening,Gardening,0.9263,25.03,1,14.46,3.65,613,0.1101,23.0,0.9959,11,0,synthetic_rule_policy_v1
+HS04211,T0430,H0222,Plumbing Assistance,Gardening,0.2081,16.65,1,14.46,3.65,613,0.1101,115.4,0.9959,0,0,synthetic_rule_policy_v1
+HS04484,T0598,H0222,Electrical Assistance,Electrical Assistance|Gardening,0.9305,2.42,1,14.46,3.65,613,0.0716,29.7,0.8247,1,1,synthetic_rule_policy_v1
+HS04506,T0260,H0222,Gardening,Gardening,0.8663,3.41,1,0.11,3.65,1,0.031,29.7,0.8295,1,1,synthetic_rule_policy_v1
+HS04646,T0175,H0222,Plumbing Assistance,Gardening,0.2303,1.3,1,14.46,3.65,613,0.1101,29.7,0.9959,3,0,synthetic_rule_policy_v1
+HS00596,T0109,H0017,Painting Assistance,Gardening|Painting Assistance|Plumbing Assistance,0.9951,16.82,1,12.5,3.23,801,0.1504,34.4,0.931,14,0,synthetic_rule_policy_v1
+HS01098,T0489,H0017,Plumbing Assistance,Gardening|Painting Assistance|Plumbing Assistance,0.8563,17.23,1,16.83,3.23,801,0.5881,34.4,0.3385,6,0,synthetic_rule_policy_v1
+HS01238,T0283,H0017,Plumbing Assistance,Gardening|Painting Assistance|Plumbing Assistance,0.9926,2.26,0,16.83,3.23,801,0.1504,34.4,0.931,6,0,synthetic_rule_policy_v1
+HS01627,T0060,H0017,Plumbing Assistance,Gardening|Painting Assistance|Plumbing Assistance,0.9747,12.2,1,6.25,3.23,801,0.1504,34.4,0.931,15,0,synthetic_rule_policy_v1
+HS02919,T0333,H0017,Cleaning Assistance,Cleaning Assistance|Gardening|Painting Assistance,0.9638,21.23,1,16.83,3.23,801,0.1504,34.4,0.931,5,0,synthetic_rule_policy_v1
+HS03007,T0583,H0017,Loading and Unloading,Gardening|Loading and Unloading|Painting Assistance,0.8925,8.24,1,16.83,3.77,317,0.1127,34.4,0.9294,1,1,synthetic_rule_policy_v1
+HS03206,T0588,H0017,Loading and Unloading,Gardening|Painting Assistance|Plumbing Assistance,0.1909,3.75,1,16.83,4.52,801,0.6662,34.4,0.2547,5,0,synthetic_rule_policy_v1
+HS03333,T0073,H0017,Painting Assistance,Gardening|Painting Assistance|Plumbing Assistance,0.977,0.85,1,16.83,4.58,801,0.4964,34.4,0.1241,5,0,synthetic_rule_policy_v1
+HS03455,T0372,H0017,Gardening,Gardening|Painting Assistance|Plumbing Assistance,0.855,7.06,1,16.83,4.73,801,0.4739,34.4,0.3108,3,0,synthetic_rule_policy_v1
+HS03480,T0031,H0017,Painting Assistance,Gardening|Painting Assistance|Plumbing Assistance,0.8497,2.2,1,16.83,3.23,801,0.0947,34.4,0.956,0,1,synthetic_rule_policy_v1
+HS04203,T0199,H0017,Construction Assistance,Construction Assistance|Gardening|Painting Assistance,0.9945,14.51,1,16.83,3.74,310,0.0917,34.4,0.901,3,1,synthetic_rule_policy_v1
+HS00565,T0108,H0062,Gardening,Electrical Assistance|Furniture Moving|Gardening|Painting Assistance,0.7854,15.63,1,4.36,3.82,328,0.1154,33.7,0.8083,0,1,synthetic_rule_policy_v1
+HS00773,T0539,H0062,Painting Assistance,Electrical Assistance|Furniture Moving|Gardening,0.1976,1.76,1,4.36,4.22,22,0.0257,33.7,0.9551,0,0,synthetic_rule_policy_v1
+HS00934,T0048,H0062,General Labour,Electrical Assistance|Furniture Moving|General Labour,0.9152,4.49,1,9.5,4.22,22,0.0257,33.7,0.9551,12,0,synthetic_rule_policy_v1
+HS01101,T0322,H0062,Loading and Unloading,Electrical Assistance|Furniture Moving|Gardening|Painting Assistance,0.5043,15.85,1,4.36,4.67,22,0.5006,33.7,0.3005,3,0,synthetic_rule_policy_v1
+HS01109,T0568,H0062,Cleaning Assistance,Cleaning Assistance|Electrical Assistance|Furniture Moving,0.9106,16.62,1,9.27,4.22,22,0.0257,33.7,0.9551,14,0,synthetic_rule_policy_v1
+HS01197,T0405,H0062,Painting Assistance,Electrical Assistance|Furniture Moving|Gardening|Painting Assistance,0.791,28.46,1,4.36,4.22,22,0.0257,33.7,0.9551,6,0,synthetic_rule_policy_v1
+HS03551,T0323,H0062,Gardening,Electrical Assistance|Furniture Moving|Painting Assistance,0.1932,0.98,1,4.36,4.22,22,0.0257,33.7,0.9551,5,0,synthetic_rule_policy_v1
+HS03589,T0345,H0062,General Labour,Gardening,0.205,2.35,1,4.36,4.22,22,0.0257,33.7,0.9551,0,0,synthetic_rule_policy_v1
+HS03849,T0474,H0062,Painting Assistance,Electrical Assistance|Furniture Moving|Gardening|Painting Assistance,0.818,4.79,0,4.36,4.22,22,0.0257,33.7,0.9551,2,0,synthetic_rule_policy_v1
+HS04102,T0242,H0062,Gardening,Electrical Assistance|Furniture Moving|Gardening|Painting Assistance,0.7536,7.54,1,11.25,4.22,22,0.0257,33.7,0.9551,12,0,synthetic_rule_policy_v1
+HS00140,T0588,H0258,Loading and Unloading,Electrical Assistance|General Labour|Loading and Unloading,0.9863,15.14,1,13.35,2.04,112,0.5258,98.8,0.185,0,0,synthetic_rule_policy_v1
+HS00709,T0596,H0258,Electrical Assistance,Electrical Assistance|General Labour|Loading and Unloading,0.9237,4.03,1,13.35,2.04,112,0.0384,98.8,0.8725,2,1,synthetic_rule_policy_v1
+HS00710,T0595,H0258,Cleaning Assistance,Cleaning Assistance|Electrical Assistance|General Labour,0.9922,14.33,1,13.35,3.87,887,0.0247,98.8,0.9308,5,1,synthetic_rule_policy_v1
+HS00870,T0061,H0258,General Labour,Electrical Assistance|General Labour|Loading and Unloading,0.853,13.16,1,13.35,3.65,348,0.0215,98.8,0.9523,0,1,synthetic_rule_policy_v1
+HS01505,T0535,H0258,Gardening,Electrical Assistance|General Labour|Loading and Unloading,0.4878,7.51,1,13.35,4.77,112,0.3623,98.8,0.2209,1,1,synthetic_rule_policy_v1
+HS02101,T0006,H0258,Electrical Assistance,General Labour|Loading and Unloading,0.4882,0.98,1,13.35,2.04,112,0.1909,98.8,0.8019,3,1,synthetic_rule_policy_v1
+HS02188,T0503,H0258,General Labour,Electrical Assistance|General Labour|Loading and Unloading,0.8479,6.38,0,13.35,2.04,112,0.1909,98.8,0.8019,5,0,synthetic_rule_policy_v1
+HS03666,T0288,H0258,Gardening,Electrical Assistance|General Labour|Loading and Unloading,0.5878,2.45,1,13.35,4.47,112,0.575,98.8,0.3579,2,0,synthetic_rule_policy_v1
+HS03784,T0042,H0258,Plumbing Assistance,Electrical Assistance|General Labour|Loading and Unloading,0.5873,13.03,1,13.35,4.85,112,0.4705,98.8,0.1341,4,0,synthetic_rule_policy_v1
+HS04467,T0207,H0258,Plumbing Assistance,Electrical Assistance|General Labour|Plumbing Assistance,0.9338,9.15,1,13.35,3.55,796,0.0398,98.8,0.9115,5,1,synthetic_rule_policy_v1
+HS00724,T0573,H0285,Cleaning Assistance,Cleaning Assistance|Furniture Moving|Loading and Unloading,0.9271,1.19,1,2.26,2.38,114,0.0851,61.9,0.8631,2,1,synthetic_rule_policy_v1
+HS01026,T0471,H0285,Plumbing Assistance,Furniture Moving|Loading and Unloading|Plumbing Assistance,0.8362,22.84,1,2.26,2.38,114,0.1532,61.9,0.7662,4,0,synthetic_rule_policy_v1
+HS01178,T0295,H0285,Painting Assistance,Furniture Moving|Loading and Unloading,0.037,14.07,1,2.26,2.38,114,0.5847,61.9,0.3462,5,0,synthetic_rule_policy_v1
+HS01863,T0420,H0285,Painting Assistance,Furniture Moving|Loading and Unloading|Painting Assistance,0.8616,0.57,0,2.26,2.38,114,0.1532,61.9,0.7662,3,0,synthetic_rule_policy_v1
+HS02869,T0159,H0285,Painting Assistance,Furniture Moving|Loading and Unloading|Painting Assistance,0.8888,3.2,1,2.26,2.38,114,0.0335,61.9,0.8325,2,1,synthetic_rule_policy_v1
+HS03803,T0518,H0285,Loading and Unloading,Furniture Moving|Loading and Unloading,0.937,13.48,1,2.26,4.58,114,0.6572,61.9,0.2386,1,0,synthetic_rule_policy_v1
+HS03973,T0432,H0285,Plumbing Assistance,Furniture Moving|Loading and Unloading,0.0532,13.07,1,2.26,2.38,114,0.1532,70.0,0.7662,8,0,synthetic_rule_policy_v1
+HS04299,T0522,H0285,Furniture Moving,Furniture Moving|Loading and Unloading,0.8462,5.29,0,2.26,2.38,114,0.1532,61.9,0.7662,2,0,synthetic_rule_policy_v1
+HS04420,T0323,H0285,Gardening,Furniture Moving|Gardening|Loading and Unloading,0.952,8.38,1,2.26,3.43,675,0.0181,61.9,0.8708,5,1,synthetic_rule_policy_v1
+HS04792,T0133,H0285,Loading and Unloading,Furniture Moving|Loading and Unloading,0.9801,9.31,1,2.26,3.79,610,0.0981,61.9,0.7839,4,1,synthetic_rule_policy_v1
+HS00811,T0409,H0208,General Labour,Gardening,0.0209,1.7,1,0.56,3.6,0,0.224,81.8,0.913,2,0,synthetic_rule_policy_v1
+HS00903,T0238,H0208,Construction Assistance,Construction Assistance,0.8791,10.09,1,17.87,3.6,0,0.224,81.8,0.913,12,0,synthetic_rule_policy_v1
+HS00980,T0030,H0208,Construction Assistance,Construction Assistance,0.9716,3.21,1,17.3,3.6,0,0.224,81.8,0.913,14,0,synthetic_rule_policy_v1
+HS02051,T0242,H0208,Gardening,Construction Assistance,0.1359,2.07,1,0.56,3.6,0,0.224,81.8,0.913,3,0,synthetic_rule_policy_v1
+HS02668,T0417,H0208,General Labour,Construction Assistance|General Labour,0.9653,28.03,1,0.56,3.6,0,0.224,81.8,0.913,6,0,synthetic_rule_policy_v1
+HS02816,T0466,H0208,General Labour,Construction Assistance,0.5385,2.51,0,0.56,3.6,0,0.224,64.3,0.913,8,0,synthetic_rule_policy_v1
+HS02886,T0264,H0208,General Labour,Construction Assistance|General Labour,0.8955,2.25,1,13.07,3.6,0,0.224,81.8,0.913,14,0,synthetic_rule_policy_v1
+HS03763,T0465,H0208,Loading and Unloading,Construction Assistance,0.1151,0.44,1,0.56,3.6,0,0.224,81.8,0.913,6,0,synthetic_rule_policy_v1
+HS03927,T0455,H0208,Gardening,Construction Assistance|Gardening,0.8828,1.28,0,0.56,3.6,0,0.224,81.8,0.913,3,0,synthetic_rule_policy_v1
+HS04012,T0530,H0208,General Labour,Construction Assistance|General Labour,0.9954,4.06,1,0.69,3.6,2,0.0491,81.8,0.7635,1,1,synthetic_rule_policy_v1
+HS00813,T0346,H0106,Cleaning Assistance,Electrical Assistance|Gardening,0.4507,20.45,0,15.96,4.47,111,0.0572,110.3,0.9516,5,0,synthetic_rule_policy_v1
+HS02571,T0178,H0106,Furniture Moving,Electrical Assistance|Furniture Moving|Gardening,0.9508,8.96,1,15.96,3.8,552,0.1177,48.8,0.8862,3,1,synthetic_rule_policy_v1
+HS02830,T0374,H0106,Construction Assistance,Electrical Assistance|Gardening,0.0061,16.18,1,15.96,4.85,111,0.6658,48.8,0.3648,4,0,synthetic_rule_policy_v1
+HS03404,T0237,H0106,Gardening,Electrical Assistance|Gardening,0.9263,3.95,1,0.12,4.47,3,0.0364,48.8,0.8894,1,1,synthetic_rule_policy_v1
+HS03753,T0263,H0106,Cleaning Assistance,Electrical Assistance|Gardening,0.5301,25.12,1,15.96,4.47,111,0.0572,107.4,0.9516,11,0,synthetic_rule_policy_v1
+HS03888,T0498,H0106,Construction Assistance,Construction Assistance|Electrical Assistance|Gardening,0.863,1.51,0,15.96,4.47,111,0.0572,48.8,0.9516,6,0,synthetic_rule_policy_v1
+HS04367,T0586,H0106,General Labour,Electrical Assistance|Gardening|General Labour,0.9639,2.46,1,15.96,4.47,111,0.0897,48.8,0.7981,2,1,synthetic_rule_policy_v1
+HS04497,T0458,H0106,Gardening,Electrical Assistance|Gardening,0.9343,9.38,1,15.96,4.69,111,0.4461,48.8,0.3451,5,1,synthetic_rule_policy_v1
+HS04769,T0106,H0106,Electrical Assistance,Gardening,0.1914,1.64,1,15.96,4.47,111,0.0572,48.8,0.9516,6,0,synthetic_rule_policy_v1
+HS04912,T0062,H0106,Plumbing Assistance,Electrical Assistance|Gardening,0.165,11.66,1,15.96,4.47,111,0.475,48.8,0.1789,1,0,synthetic_rule_policy_v1
+HS00272,T0538,H0103,Furniture Moving,Painting Assistance,0.2489,1.71,1,5.19,4.65,341,0.7314,38.3,0.1605,4,0,synthetic_rule_policy_v1
+HS01450,T0572,H0103,Construction Assistance,Painting Assistance,0.4564,14.49,0,5.19,2.12,341,0.2301,91.0,0.8495,10,0,synthetic_rule_policy_v1
+HS01858,T0393,H0103,Construction Assistance,Painting Assistance,0.5846,1.76,1,5.19,2.12,341,0.8142,38.3,0.3827,2,0,synthetic_rule_policy_v1
+HS02360,T0508,H0103,Cleaning Assistance,Painting Assistance,0.1734,8.69,1,5.19,2.12,341,0.6308,38.3,0.1975,5,0,synthetic_rule_policy_v1
+HS02545,T0061,H0103,General Labour,Painting Assistance,0.1918,8.91,1,5.19,2.12,341,0.5041,38.3,0.441,2,0,synthetic_rule_policy_v1
+HS02635,T0563,H0103,Painting Assistance,General Labour,0.5679,3.28,1,5.19,2.12,341,0.2301,38.3,0.8495,0,1,synthetic_rule_policy_v1
+HS02920,T0496,H0103,Construction Assistance,Painting Assistance,0.5684,21.66,1,5.19,2.12,341,0.2301,74.2,0.8495,4,0,synthetic_rule_policy_v1
+HS03783,T0409,H0103,General Labour,General Labour|Painting Assistance,0.8355,15.38,1,5.19,4.09,832,0.0747,38.3,0.8018,0,1,synthetic_rule_policy_v1
+HS04032,T0124,H0103,Painting Assistance,Painting Assistance,0.8526,15.69,1,5.19,4.58,341,0.5272,38.3,0.1373,1,0,synthetic_rule_policy_v1
+HS04625,T0178,H0103,Furniture Moving,Furniture Moving|Painting Assistance,0.9265,12.28,1,7.14,2.12,341,0.2301,38.3,0.8495,14,0,synthetic_rule_policy_v1
+HS00364,T0375,H0323,Electrical Assistance,Cleaning Assistance|Electrical Assistance|Plumbing Assistance,0.8269,11.86,1,4.45,3.95,64,0.6911,23.1,0.3217,0,0,synthetic_rule_policy_v1
+HS01103,T0113,H0323,Gardening,Cleaning Assistance|Electrical Assistance|Plumbing Assistance,0.596,1.69,1,4.45,3.95,64,0.0552,23.1,0.9097,5,1,synthetic_rule_policy_v1
+HS01353,T0103,H0323,Electrical Assistance,Cleaning Assistance|Plumbing Assistance,0.1619,2.45,1,4.45,3.95,64,0.0552,23.1,0.9097,4,0,synthetic_rule_policy_v1
+HS01493,T0289,H0323,Painting Assistance,Cleaning Assistance|Electrical Assistance|Plumbing Assistance,0.1413,2.04,1,4.45,3.95,64,0.8969,23.1,0.2773,2,0,synthetic_rule_policy_v1
+HS01739,T0366,H0323,Painting Assistance,Cleaning Assistance|Electrical Assistance|Plumbing Assistance,0.189,0.17,1,4.45,3.95,64,0.0552,23.1,0.9097,1,0,synthetic_rule_policy_v1
+HS02006,T0174,H0323,Plumbing Assistance,Cleaning Assistance|Electrical Assistance|Plumbing Assistance,0.8813,18.73,1,4.45,3.95,64,0.0552,10.3,0.9097,11,0,synthetic_rule_policy_v1
+HS02082,T0343,H0323,Gardening,Cleaning Assistance|Electrical Assistance|Plumbing Assistance,0.5998,13.34,1,4.45,3.95,64,0.8057,23.1,0.16,1,0,synthetic_rule_policy_v1
+HS02752,T0363,H0323,Cleaning Assistance,Cleaning Assistance|Electrical Assistance|Plumbing Assistance,0.8597,29.23,1,4.45,3.95,64,0.0552,23.1,0.9097,2,0,synthetic_rule_policy_v1
+HS03423,T0565,H0323,General Labour,Cleaning Assistance|Electrical Assistance|Plumbing Assistance,0.4895,3.75,1,4.45,3.95,64,0.0552,35.1,0.9097,5,1,synthetic_rule_policy_v1
+HS00027,T0025,H0306,Electrical Assistance,Cleaning Assistance|Construction Assistance,0.457,3.04,1,11.0,2.14,853,0.0051,32.4,1.0,5,1,synthetic_rule_policy_v1
+HS00033,T0435,H0306,Construction Assistance,Cleaning Assistance|Construction Assistance,0.9372,26.75,1,11.0,2.14,853,0.0051,32.4,1.0,2,0,synthetic_rule_policy_v1
+HS00312,T0230,H0306,Furniture Moving,Cleaning Assistance|Construction Assistance,0.0727,3.05,1,11.0,2.14,853,0.0051,32.4,1.0,2,0,synthetic_rule_policy_v1
+HS00356,T0487,H0306,Construction Assistance,Cleaning Assistance|Construction Assistance,0.9385,26.15,1,11.0,2.14,853,0.0051,32.4,1.0,5,0,synthetic_rule_policy_v1
+HS00414,T0047,H0306,Painting Assistance,Cleaning Assistance|Construction Assistance|Painting Assistance,0.8882,22.62,1,11.0,2.14,853,0.0051,32.4,1.0,2,0,synthetic_rule_policy_v1
+HS00797,T0251,H0306,Furniture Moving,Cleaning Assistance|Furniture Moving,0.9799,0.52,1,0.33,2.14,2,0.0155,32.4,0.759,1,1,synthetic_rule_policy_v1
+HS01597,T0196,H0306,Loading and Unloading,Cleaning Assistance|Construction Assistance,0.1422,17.97,1,11.0,4.5,853,0.5783,32.4,0.1806,6,0,synthetic_rule_policy_v1
+HS04588,T0591,H0306,Electrical Assistance,Cleaning Assistance|Construction Assistance,0.5119,11.48,1,11.0,2.14,853,0.9026,32.4,0.2179,6,0,synthetic_rule_policy_v1
+HS04939,T0216,H0306,Cleaning Assistance,Construction Assistance,0.1599,1.27,1,11.0,2.14,853,0.0051,32.4,1.0,4,0,synthetic_rule_policy_v1
+HS00393,T0197,H0295,Construction Assistance,Cleaning Assistance|Furniture Moving|Painting Assistance|Plumbing Assistance,0.5894,4.79,1,9.61,4.63,259,0.6301,114.4,0.1951,3,0,synthetic_rule_policy_v1
+HS00429,T0018,H0295,Furniture Moving,Cleaning Assistance|Furniture Moving|Painting Assistance|Plumbing Assistance,0.8586,1.36,1,9.61,3.61,419,0.0877,114.4,0.8195,4,1,synthetic_rule_policy_v1
+HS00950,T0040,H0295,Gardening,Cleaning Assistance|Furniture Moving|Gardening,0.8297,7.75,0,9.61,2.8,259,0.0575,114.4,0.9203,0,0,synthetic_rule_policy_v1
+HS01601,T0064,H0295,General Labour,Cleaning Assistance|Furniture Moving|General Labour,0.9174,2.34,1,9.61,2.8,259,0.0228,114.4,0.8721,3,1,synthetic_rule_policy_v1
+HS01641,T0540,H0295,Loading and Unloading,Cleaning Assistance|Furniture Moving|Painting Assistance|Plumbing Assistance,0.4837,14.91,1,9.61,2.8,259,0.4609,114.4,0.1664,5,0,synthetic_rule_policy_v1
+HS01653,T0369,H0295,Loading and Unloading,Cleaning Assistance|Furniture Moving|Painting Assistance|Plumbing Assistance,0.5818,9.01,1,9.61,2.8,259,0.0575,123.2,0.9203,4,1,synthetic_rule_policy_v1
+HS02826,T0143,H0295,Cleaning Assistance,Cleaning Assistance|Furniture Moving|Painting Assistance|Plumbing Assistance,0.8795,6.77,1,9.61,4.4,259,0.728,114.4,0.2155,3,0,synthetic_rule_policy_v1
+HS02939,T0282,H0295,Painting Assistance,Cleaning Assistance|Furniture Moving|Painting Assistance|Plumbing Assistance,0.8684,2.28,1,1.45,2.8,2,0.0339,114.4,0.7371,0,1,synthetic_rule_policy_v1
+HS03491,T0390,H0295,Furniture Moving,Cleaning Assistance|Furniture Moving|Painting Assistance|Plumbing Assistance,0.8961,23.24,1,9.61,2.8,259,0.0575,114.4,0.9203,6,0,synthetic_rule_policy_v1
+HS00131,T0083,H0115,Furniture Moving,Cleaning Assistance|Electrical Assistance|General Labour|Loading and Unloading,0.578,1.41,1,8.2,4.25,507,0.0704,63.2,0.8253,4,1,synthetic_rule_policy_v1
+HS00937,T0035,H0115,Electrical Assistance,Cleaning Assistance|Electrical Assistance|General Labour|Loading and Unloading,0.7974,2.72,1,8.2,3.79,633,0.0304,63.2,0.7889,0,1,synthetic_rule_policy_v1
+HS01608,T0332,H0115,Construction Assistance,Cleaning Assistance|Construction Assistance,0.8263,4.57,1,0.0,4.25,0,0.0514,63.2,0.8207,1,1,synthetic_rule_policy_v1
+HS02240,T0092,H0115,Electrical Assistance,Cleaning Assistance|Electrical Assistance|General Labour|Loading and Unloading,0.8144,15.99,1,13.97,4.25,507,0.0704,63.2,0.8253,11,0,synthetic_rule_policy_v1
+HS02821,T0543,H0115,Furniture Moving,Cleaning Assistance|Electrical Assistance|General Labour|Loading and Unloading,0.718,6.97,1,8.2,4.25,507,0.8683,63.2,0.2887,5,0,synthetic_rule_policy_v1
+HS03056,T0406,H0115,Painting Assistance,Cleaning Assistance|Electrical Assistance|Painting Assistance,0.9326,1.05,0,8.2,4.25,507,0.0704,63.2,0.8253,5,0,synthetic_rule_policy_v1
+HS03231,T0560,H0115,Electrical Assistance,Cleaning Assistance|Electrical Assistance|General Labour|Loading and Unloading,0.7799,6.68,1,8.2,4.07,643,0.088,63.2,0.9175,5,1,synthetic_rule_policy_v1
+HS03793,T0491,H0115,General Labour,Cleaning Assistance|Electrical Assistance|General Labour|Loading and Unloading,0.9093,4.38,1,8.2,4.25,507,0.0063,63.2,0.9445,3,1,synthetic_rule_policy_v1
+HS04370,T0160,H0115,Electrical Assistance,Cleaning Assistance|Electrical Assistance|General Labour|Loading and Unloading,0.873,9.62,1,8.2,4.02,166,0.0119,63.2,0.9487,5,1,synthetic_rule_policy_v1
+HS00199,T0324,H0326,General Labour,Electrical Assistance|Gardening|Painting Assistance,0.0487,3.98,1,10.42,2.42,530,0.4512,41.5,0.3074,1,0,synthetic_rule_policy_v1
+HS00760,T0572,H0326,Construction Assistance,Construction Assistance|Electrical Assistance|Gardening,0.9928,10.43,1,18.94,2.42,530,0.0093,41.5,0.9387,9,1,synthetic_rule_policy_v1
+HS01821,T0110,H0326,Plumbing Assistance,Electrical Assistance|Gardening|Painting Assistance,0.1919,4.45,0,10.42,2.42,530,0.0093,85.8,0.9387,7,0,synthetic_rule_policy_v1
+HS02968,T0437,H0326,Gardening,Electrical Assistance|Gardening|Painting Assistance,0.8261,14.99,1,10.42,4.8,530,0.5342,41.5,0.114,5,0,synthetic_rule_policy_v1
+HS03028,T0557,H0326,Plumbing Assistance,Electrical Assistance|Gardening|Plumbing Assistance,0.8213,5.51,0,10.42,2.42,530,0.0093,41.5,0.9387,1,0,synthetic_rule_policy_v1
+HS03809,T0190,H0326,Cleaning Assistance,Cleaning Assistance|Electrical Assistance|Gardening,0.8649,4.17,1,10.42,2.42,530,0.059,41.5,0.8763,1,1,synthetic_rule_policy_v1
+HS04307,T0326,H0326,Cleaning Assistance,Electrical Assistance|Gardening|Painting Assistance,0.5312,23.1,1,10.42,2.42,530,0.0093,57.3,0.9387,0,0,synthetic_rule_policy_v1
+HS04558,T0117,H0326,Loading and Unloading,Electrical Assistance|Gardening|Loading and Unloading,0.932,4.66,0,10.42,2.42,530,0.0093,41.5,0.9387,4,0,synthetic_rule_policy_v1
+HS04728,T0500,H0326,Construction Assistance,Construction Assistance|Electrical Assistance|Gardening,0.8207,13.96,1,10.42,4.01,724,0.022,41.5,0.9522,4,1,synthetic_rule_policy_v1
+HS00559,T0447,H0193,Cleaning Assistance,Construction Assistance|Furniture Moving|General Labour,0.4514,8.85,1,16.55,4.01,379,0.1066,115.5,1.0,0,1,synthetic_rule_policy_v1
+HS01136,T0124,H0193,Painting Assistance,Construction Assistance|Painting Assistance,0.989,1.28,1,0.49,4.01,2,0.0321,105.9,0.7507,2,1,synthetic_rule_policy_v1
+HS01168,T0208,H0193,General Labour,Construction Assistance|Furniture Moving|General Labour,0.8665,21.95,1,16.55,4.01,379,0.1066,105.9,1.0,2,0,synthetic_rule_policy_v1
+HS01755,T0406,H0193,Painting Assistance,Construction Assistance|Furniture Moving|Painting Assistance,0.8335,21.35,1,16.55,4.01,379,0.1066,105.9,1.0,3,0,synthetic_rule_policy_v1
+HS01771,T0374,H0193,Construction Assistance,Construction Assistance|Furniture Moving|General Labour,0.8241,0.42,1,16.55,4.56,379,0.3945,105.9,0.2625,4,1,synthetic_rule_policy_v1
+HS03001,T0470,H0193,General Labour,Construction Assistance|Furniture Moving|General Labour,0.9105,13.44,1,16.55,4.43,379,0.5349,105.9,0.2228,0,0,synthetic_rule_policy_v1
+HS03337,T0049,H0193,Plumbing Assistance,Construction Assistance|Furniture Moving|Plumbing Assistance,0.9856,1.56,1,16.55,4.01,379,0.0709,105.9,0.9791,0,1,synthetic_rule_policy_v1
+HS03470,T0218,H0193,Loading and Unloading,Construction Assistance|Furniture Moving|Loading and Unloading,0.9313,16.91,1,16.55,3.42,704,0.0956,105.9,0.8888,5,1,synthetic_rule_policy_v1
+HS00459,T0588,H0242,Loading and Unloading,Loading and Unloading|Plumbing Assistance,0.8427,25.99,1,3.21,3.87,789,0.2158,14.3,0.8279,2,0,synthetic_rule_policy_v1
+HS00469,T0453,H0242,Painting Assistance,Plumbing Assistance,0.1282,4.83,1,3.21,4.52,789,0.3871,14.3,0.3479,4,0,synthetic_rule_policy_v1
+HS01028,T0349,H0242,Furniture Moving,Plumbing Assistance,0.2284,9.6,1,3.21,3.87,789,0.7675,14.3,0.1547,6,0,synthetic_rule_policy_v1
+HS01192,T0413,H0242,Cleaning Assistance,Plumbing Assistance,0.1769,23.23,1,3.21,3.87,789,0.2158,82.1,0.8279,3,0,synthetic_rule_policy_v1
+HS01219,T0088,H0242,Cleaning Assistance,Cleaning Assistance|Plumbing Assistance,0.8922,25.88,1,3.21,3.87,789,0.2158,14.3,0.8279,5,0,synthetic_rule_policy_v1
+HS02418,T0065,H0242,Construction Assistance,Construction Assistance|Plumbing Assistance,0.9006,3.39,1,3.21,3.87,789,0.0954,14.3,0.9644,3,1,synthetic_rule_policy_v1
+HS02754,T0404,H0242,General Labour,General Labour|Plumbing Assistance,0.9011,4.73,1,3.21,3.87,789,0.0706,14.3,0.8637,3,1,synthetic_rule_policy_v1
+HS03730,T0396,H0242,Electrical Assistance,Plumbing Assistance,0.0057,15.01,1,3.21,3.87,789,0.676,14.3,0.3421,2,0,synthetic_rule_policy_v1
+HS00793,T0111,H0123,Cleaning Assistance,Cleaning Assistance|Furniture Moving|Gardening,0.8963,2.22,1,2.02,2.58,882,0.0666,68.7,0.7647,1,1,synthetic_rule_policy_v1
+HS01810,T0130,H0123,Gardening,Furniture Moving|Gardening|General Labour|Plumbing Assistance,0.9012,27.02,1,2.02,2.58,882,0.2849,68.7,0.8885,6,0,synthetic_rule_policy_v1
+HS01942,T0280,H0123,Loading and Unloading,Furniture Moving|Gardening|Loading and Unloading,0.9017,7.14,0,2.02,2.58,882,0.2849,68.7,0.8885,4,0,synthetic_rule_policy_v1
+HS02042,T0357,H0123,Furniture Moving,Furniture Moving|Gardening|General Labour|Plumbing Assistance,0.7438,1.5,1,2.02,2.58,882,0.0425,68.7,0.9815,2,1,synthetic_rule_policy_v1
+HS02067,T0102,H0123,Furniture Moving,Furniture Moving|Gardening|General Labour|Plumbing Assistance,0.8674,12.09,1,2.02,2.58,882,0.5693,68.7,0.3658,5,0,synthetic_rule_policy_v1
+HS03474,T0359,H0123,Loading and Unloading,Furniture Moving|Gardening|Loading and Unloading,0.9715,9.09,1,17.35,2.58,882,0.2849,68.7,0.8885,9,1,synthetic_rule_policy_v1
+HS03827,T0172,H0123,Loading and Unloading,Furniture Moving|Gardening|General Labour|Plumbing Assistance,0.6265,7.99,1,2.02,2.58,882,0.2849,1.3,0.8885,11,0,synthetic_rule_policy_v1
+HS04738,T0103,H0123,Electrical Assistance,Furniture Moving|Gardening|General Labour|Plumbing Assistance,0.5586,16.1,1,2.02,2.58,882,0.5932,68.7,0.37,0,0,synthetic_rule_policy_v1
+HS00069,T0431,H0084,Loading and Unloading,Cleaning Assistance|Loading and Unloading,0.9226,3.7,1,0.92,3.84,2,0.0468,69.9,0.8978,1,1,synthetic_rule_policy_v1
+HS01668,T0596,H0084,Electrical Assistance,Cleaning Assistance|Electrical Assistance|Painting Assistance,0.8477,22.99,1,12.15,3.84,828,0.359,69.9,0.7506,4,0,synthetic_rule_policy_v1
+HS02488,T0436,H0084,Furniture Moving,Cleaning Assistance|Furniture Moving|Painting Assistance,0.9837,5.46,1,19.43,3.84,828,0.359,69.9,0.7506,11,0,synthetic_rule_policy_v1
+HS02648,T0461,H0084,Plumbing Assistance,Cleaning Assistance|Painting Assistance,0.0803,15.8,1,12.15,3.84,828,0.6806,69.9,0.3532,0,0,synthetic_rule_policy_v1
+HS02720,T0221,H0084,Furniture Moving,Cleaning Assistance|Painting Assistance,0.1677,7.76,1,12.15,3.84,828,0.359,159.2,0.7506,4,0,synthetic_rule_policy_v1
+HS03060,T0260,H0084,Gardening,Cleaning Assistance|Painting Assistance,0.5116,2.61,1,12.15,3.84,828,0.5848,69.9,0.3457,0,0,synthetic_rule_policy_v1
+HS04560,T0581,H0084,Loading and Unloading,Cleaning Assistance|Painting Assistance,0.0534,7.51,1,12.15,4.86,828,0.568,69.9,0.3635,2,0,synthetic_rule_policy_v1
+HS00264,T0210,H0150,Electrical Assistance,Electrical Assistance|Plumbing Assistance,0.8542,12.94,1,3.68,3.81,257,0.095,111.4,0.88,2,1,synthetic_rule_policy_v1
+HS01117,T0327,H0150,Cleaning Assistance,Plumbing Assistance,0.1626,10.78,1,3.68,3.32,993,0.7859,111.4,0.3876,0,0,synthetic_rule_policy_v1
+HS02746,T0548,H0150,Gardening,Gardening|Plumbing Assistance,0.9109,3.15,1,13.63,3.32,993,0.075,111.4,0.9318,11,0,synthetic_rule_policy_v1
+HS03639,T0123,H0150,Gardening,Plumbing Assistance,0.1522,3.25,1,3.68,3.32,993,0.075,111.4,0.9318,6,0,synthetic_rule_policy_v1
+HS03870,T0127,H0150,Loading and Unloading,Plumbing Assistance,0.0852,20.61,1,3.68,3.32,993,0.075,72.4,0.9318,7,0,synthetic_rule_policy_v1
+HS03936,T0463,H0150,Plumbing Assistance,Plumbing Assistance,0.855,5.53,1,3.68,3.32,993,0.0105,111.4,0.974,0,1,synthetic_rule_policy_v1
+HS04712,T0085,H0150,Gardening,Gardening|Plumbing Assistance,0.9226,6.09,1,19.22,3.32,993,0.075,111.4,0.9318,12,0,synthetic_rule_policy_v1
+HS01842,T0172,H0078,Loading and Unloading,Loading and Unloading|Painting Assistance,0.8764,0.76,1,4.67,1.85,198,0.0744,103.4,0.9586,2,1,synthetic_rule_policy_v1
+HS03709,T0277,H0078,Painting Assistance,Painting Assistance,0.9836,16.0,1,4.67,1.85,198,0.9164,103.4,0.1693,6,0,synthetic_rule_policy_v1
+HS04024,T0319,H0078,General Labour,General Labour|Painting Assistance,0.9239,11.53,1,17.34,1.85,198,0.0265,103.4,0.9275,14,0,synthetic_rule_policy_v1
+HS04253,T0131,H0078,Gardening,Gardening|Painting Assistance,0.9047,2.34,1,0.37,1.85,0,0.0226,103.4,0.8477,0,1,synthetic_rule_policy_v1
+HS04368,T0314,H0078,Cleaning Assistance,Cleaning Assistance|Painting Assistance,0.8911,1.05,1,6.67,1.85,198,0.0265,103.4,0.9275,13,0,synthetic_rule_policy_v1
+HS04634,T0102,H0078,Furniture Moving,Furniture Moving|Painting Assistance,0.9795,5.91,1,4.67,1.85,198,0.0396,103.4,0.8092,3,1,synthetic_rule_policy_v1
+HS00400,T0222,H0383,Painting Assistance,Cleaning Assistance|Painting Assistance|Plumbing Assistance,0.9694,23.52,1,12.78,4.26,289,0.1233,87.2,0.9019,2,0,synthetic_rule_policy_v1
+HS01671,T0385,H0383,Loading and Unloading,Cleaning Assistance|Plumbing Assistance,0.0209,17.25,1,12.78,4.26,289,0.1233,41.7,0.9019,10,0,synthetic_rule_policy_v1
+HS01695,T0567,H0383,Cleaning Assistance,Cleaning Assistance|Plumbing Assistance,0.8364,2.13,0,12.78,4.26,289,0.1233,87.2,0.9019,5,0,synthetic_rule_policy_v1
+HS01725,T0468,H0383,Gardening,Cleaning Assistance|Plumbing Assistance,0.4671,1.8,1,12.78,4.26,289,0.1233,87.2,0.9019,2,1,synthetic_rule_policy_v1
+HS03922,T0053,H0383,Construction Assistance,Cleaning Assistance|Construction Assistance|Plumbing Assistance,0.9377,23.86,1,12.78,4.26,289,0.1233,87.2,0.9019,2,0,synthetic_rule_policy_v1
+HS04804,T0366,H0383,Painting Assistance,Cleaning Assistance|Plumbing Assistance,0.0312,5.0,1,12.78,4.65,289,0.6811,87.2,0.1545,1,0,synthetic_rule_policy_v1
+HS00827,T0393,H0182,Construction Assistance,Construction Assistance|Electrical Assistance|Furniture Moving|Gardening,0.8181,12.59,0,19.03,4.4,36,0.0683,161.4,0.9594,8,0,synthetic_rule_policy_v1
+HS01235,T0546,H0182,Loading and Unloading,Construction Assistance|Electrical Assistance|Loading and Unloading,0.857,16.0,1,6.32,4.4,36,0.0683,64.4,0.9594,9,1,synthetic_rule_policy_v1
+HS01287,T0032,H0182,Cleaning Assistance,Construction Assistance|Electrical Assistance|Furniture Moving|Gardening,0.5095,3.33,1,19.03,4.4,36,0.0683,64.4,0.9594,4,1,synthetic_rule_policy_v1
+HS02953,T0505,H0182,Cleaning Assistance,Cleaning Assistance|Construction Assistance|Electrical Assistance,0.9922,2.34,1,15.89,4.4,36,0.0683,64.4,0.9594,10,1,synthetic_rule_policy_v1
+HS04243,T0251,H0182,Furniture Moving,Construction Assistance|Electrical Assistance|Furniture Moving|Gardening,0.7756,11.28,1,19.03,4.4,36,0.7812,64.4,0.4083,1,0,synthetic_rule_policy_v1
+HS03084,T0409,H0058,General Labour,Plumbing Assistance,0.2446,14.71,1,4.63,4.95,213,0.3988,8.4,0.2539,2,0,synthetic_rule_policy_v1
+HS03683,T0203,H0058,Painting Assistance,Painting Assistance|Plumbing Assistance,0.8417,10.59,1,18.66,3.03,213,0.1904,8.4,0.9407,15,0,synthetic_rule_policy_v1
+HS04722,T0210,H0058,Electrical Assistance,Plumbing Assistance,0.204,12.71,1,4.63,3.03,213,0.761,8.4,0.2781,4,0,synthetic_rule_policy_v1

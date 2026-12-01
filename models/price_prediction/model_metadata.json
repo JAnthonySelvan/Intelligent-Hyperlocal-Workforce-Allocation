@@ -1,0 +1,188 @@
+{
+  "model_name": "Model 4: Service Price Prediction",
+  "algorithm": "XGBRegressor",
+  "model_version": "1.0.0",
+  "trained_at_utc": "2026-12-01T15:46:38.691691+00:00",
+  "dataset_type": "synthetic",
+  "dataset_size": 5000,
+  "dataset_sha256": "cd01901ba487757ef33abd93fd0137cbda855577cf8b43e5f8828febe49c2ad3",
+  "data_provenance": "synthetic_rule_based",
+  "target_column": "final_price",
+  "target_definition": "Agreed service/labour charge in INR before taxes, platform fees, discounts, or separately billed materials.",
+  "currency": "INR",
+  "feature_list": [
+    "expected_duration_hours",
+    "distance_km",
+    "number_of_workers",
+    "worker_experience_years",
+    "material_required",
+    "workflow_type",
+    "service_category",
+    "task_complexity",
+    "urgency",
+    "demand_level",
+    "time_of_day",
+    "day_type",
+    "location_zone"
+  ],
+  "split_strategy": "70/15/15 GroupShuffleSplit by booking_scenario_id (seed=42)",
+  "split_counts": {
+    "train": 3401,
+    "validation": 771,
+    "test": 828
+  },
+  "random_seed": 42,
+  "hyperparameters": {
+    "n_estimators": 400,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "min_child_weight": 3,
+    "reg_alpha": 0.1,
+    "reg_lambda": 1.0,
+    "effective_n_estimators": 400
+  },
+  "baseline_validation_metrics": {
+    "dummy_mean": {
+      "mae_inr": 1489.04,
+      "rmse_inr": 2114.26,
+      "median_ae_inr": 1257.28,
+      "r2": -0.0021,
+      "mean_actual_inr": 2263.23,
+      "mean_predicted_inr": 2359.42
+    },
+    "ridge_regression": {
+      "mae_inr": 532.87,
+      "rmse_inr": 868.86,
+      "median_ae_inr": 334.67,
+      "r2": 0.8308,
+      "mean_actual_inr": 2263.23,
+      "mean_predicted_inr": 2236.79
+    }
+  },
+  "validation_metrics": {
+    "mae_inr": 172.0,
+    "rmse_inr": 313.71,
+    "median_ae_inr": 93.54,
+    "r2": 0.9779,
+    "mean_actual_inr": 2263.23,
+    "mean_predicted_inr": 2258.77
+  },
+  "tuning_history": [
+    {
+      "params": {
+        "n_estimators": 400,
+        "max_depth": 4,
+        "learning_rate": 0.05,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85,
+        "min_child_weight": 3,
+        "reg_alpha": 0.1,
+        "reg_lambda": 1.0
+      },
+      "best_iteration": 400,
+      "validation_metrics": {
+        "mae_inr": 172.0,
+        "rmse_inr": 313.71,
+        "median_ae_inr": 93.54,
+        "r2": 0.9779,
+        "mean_actual_inr": 2263.23,
+        "mean_predicted_inr": 2258.77
+      }
+    },
+    {
+      "params": {
+        "n_estimators": 500,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 2,
+        "reg_alpha": 0.5,
+        "reg_lambda": 1.5
+      },
+      "best_iteration": 499,
+      "validation_metrics": {
+        "mae_inr": 163.68,
+        "rmse_inr": 325.8,
+        "median_ae_inr": 83.71,
+        "r2": 0.9762,
+        "mean_actual_inr": 2263.23,
+        "mean_predicted_inr": 2246.86
+      }
+    },
+    {
+      "params": {
+        "n_estimators": 600,
+        "max_depth": 6,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 2,
+        "reg_alpha": 0.5,
+        "reg_lambda": 2.0
+      },
+      "best_iteration": 600,
+      "validation_metrics": {
+        "mae_inr": 170.9,
+        "rmse_inr": 344.35,
+        "median_ae_inr": 87.77,
+        "r2": 0.9734,
+        "mean_actual_inr": 2263.23,
+        "mean_predicted_inr": 2247.12
+      }
+    },
+    {
+      "params": {
+        "n_estimators": 700,
+        "max_depth": 6,
+        "learning_rate": 0.03,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85,
+        "min_child_weight": 1,
+        "reg_alpha": 0.1,
+        "reg_lambda": 1.0
+      },
+      "best_iteration": 699,
+      "validation_metrics": {
+        "mae_inr": 171.96,
+        "rmse_inr": 365.77,
+        "median_ae_inr": 83.72,
+        "r2": 0.97,
+        "mean_actual_inr": 2263.23,
+        "mean_predicted_inr": 2241.35
+      }
+    }
+  ],
+  "known_limitations": [
+    "Trained on controlled synthetic pricing rules; does not reflect verified real-world market prices.",
+    "Requires retraining on consent-based observed booking prices before production quotation use."
+  ],
+  "test_metrics": {
+    "mae_inr": 165.83,
+    "rmse_inr": 280.99,
+    "median_ae_inr": 100.03,
+    "r2": 0.9777,
+    "mean_actual_inr": 2128.64,
+    "mean_predicted_inr": 2132.69
+  },
+  "baselines_test": {
+    "dummy_mean": {
+      "mae_inr": 1409.5,
+      "rmse_inr": 1894.18,
+      "median_ae_inr": 1242.28,
+      "r2": -0.0151,
+      "mean_actual_inr": 2128.64,
+      "mean_predicted_inr": 2359.42
+    },
+    "ridge_regression": {
+      "mae_inr": 487.81,
+      "rmse_inr": 734.24,
+      "median_ae_inr": 345.44,
+      "r2": 0.8475,
+      "mean_actual_inr": 2128.64,
+      "mean_predicted_inr": 2133.23
+    }
+  }
+}

@@ -1,0 +1,14 @@
+feature,xgb_gain_importance,val_permutation_rmse_drop_mean,val_permutation_rmse_drop_std
+expected_duration_hours,0.19235,1860.67,60.07
+number_of_workers,0.1261,1432.05,57.48
+workflow_type,0.12403,446.96,29.03
+task_complexity,0.16779,262.77,14.41
+urgency,0.0742,223.07,15.58
+location_zone,0.0758,171.4,28.44
+service_category,0.12027,124.69,9.2
+demand_level,0.0474,119.17,9.36
+time_of_day,0.03942,61.4,14.26
+worker_experience_years,0.01203,60.37,11.2
+distance_km,0.00509,40.63,4.02
+day_type,0.01348,19.09,7.64
+material_required,0.00202,4.59,1.04
