@@ -2,11 +2,15 @@
 
 from __future__ import annotations
 
+import json
+import shutil
 import sys
+import warnings
 from pathlib import Path
 
 import joblib
 import pandas as pd
+import pytest
 from fastapi.testclient import TestClient
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -24,6 +28,7 @@ from app.ml.helper_suitability.preprocessing import (
     grouped_stratified_split,
 )
 from app.ml.helper_suitability.train import train_and_tune
+from app.services.helper_suitability_service import HelperSuitabilityService
 
 
 def test_dataset_generation_and_reproducibility() -> None:
@@ -76,6 +81,7 @@ def test_model_training_and_artifact_loading(tmp_path: Path) -> None:
         processed_dir=tmp_path / "processed",
         artifacts_dir=tmp_path / "artifacts",
         seed=42,
+        validation_report_path=None,
     )
     assert meta["algorithm"] == "RandomForestClassifier"
     pipe = joblib.load(tmp_path / "artifacts" / "helper_suitability_pipeline.joblib")
@@ -150,3 +156,91 @@ def test_api_health_and_predictions() -> None:
         del missing_payload["distance_km"]
         miss_res = client.post("/api/v1/ml/helper-suitability/predict", json=missing_payload)
         assert miss_res.status_code == 422
+
+
+def test_path_resolution_from_ml_service_dir_and_no_sklearn_warnings(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.chdir(ML_SERVICE_ROOT)
+    hs_svc = HelperSuitabilityService()
+    with warnings.catch_warnings(record=True) as caught:
+        warnings.simplefilter("always")
+        hs_svc.load()
+    sklearn_warnings = [w for w in caught if "InconsistentVersionWarning" in w.category.__name__]
+    assert sklearn_warnings == []
+    assert hs_svc.pipeline is not None
+
+    missing_hs = HelperSuitabilityService(artifacts_dir=ML_SERVICE_ROOT / "does_not_exist_model3")
+    with pytest.raises(FileNotFoundError):
+        missing_hs.load()
+
+
+def test_malformed_metadata_json_leaves_model3_unloaded_and_degraded(
+    monkeypatch: pytest.MonkeyPatch,
+    tmp_path: Path,
+) -> None:
+    bad_dir = tmp_path / "bad_model3"
+    bad_dir.mkdir()
+    shutil.copy2(
+        REPO_ROOT / "models" / "helper_suitability" / "helper_suitability_pipeline.joblib",
+        bad_dir / "helper_suitability_pipeline.joblib",
+    )
+    (bad_dir / "model_metadata.json").write_text("{invalid json", encoding="utf-8")
+
+    hs_svc = HelperSuitabilityService()
+    hs_svc.load()
+    assert hs_svc.pipeline is not None
+
+    hs_svc.artifacts_dir = bad_dir
+    with pytest.raises(json.JSONDecodeError):
+        hs_svc.load()
+    assert hs_svc.pipeline is None
+
+    list_dir = tmp_path / "list_model3"
+    list_dir.mkdir()
+    shutil.copy2(
+        bad_dir / "helper_suitability_pipeline.joblib",
+        list_dir / "helper_suitability_pipeline.joblib",
+    )
+    (list_dir / "model_metadata.json").write_text('["not", "a", "dict"]', encoding="utf-8")
+    with pytest.raises(ValueError):
+        HelperSuitabilityService(artifacts_dir=list_dir).load()
+
+    monkeypatch.setenv("MODEL3_ARTIFACTS_DIR", str(bad_dir))
+    with TestClient(app) as client:
+        h = client.get("/health")
+        assert h.status_code == 200
+        h_json = h.json()
+        assert h_json["status"] == "degraded"
+        assert h_json["model1_loaded"] is True
+        assert h_json["model3_loaded"] is False
+        assert h_json["model4_loaded"] is True
+        assert "model3" in h_json["model_errors"]
+
+        hs_health = client.get("/api/v1/ml/helper-suitability/health")
+        assert hs_health.status_code == 200
+        assert hs_health.json()["status"] == "unavailable"
+        assert hs_health.json()["model_loaded"] is False
+
+        hs_res = client.post(
+            "/api/v1/ml/helper-suitability/predict",
+            json={
+                "required_skill": "Furniture Moving",
+                "helper_skills": ["Furniture Moving"],
+                "skill_match": 0.95,
+                "distance_km": 2.1,
+                "availability": 1,
+                "experience_years": 4,
+                "rating": 4.8,
+                "completed_jobs": 85,
+                "cancellation_rate": 0.03,
+                "response_time_minutes": 5,
+                "reliability_score": 0.92,
+                "current_workload": 2,
+            },
+        )
+        assert hs_res.status_code == 503
+
+        # Healthy sibling models remain operational
+        cls_res = client.post("/api/ml/classify", json={"request_text": "My ceiling fan is sparking"})
+        assert cls_res.status_code == 200

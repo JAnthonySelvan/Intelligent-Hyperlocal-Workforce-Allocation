@@ -69,15 +69,31 @@ class ClassificationService:
         self.version: str = "1.0.0"
 
     def load(self) -> None:
+        self.model = None
+        self.version = "1.0.0"
+
         if not self.model_path.exists():
             logger.error("Model 1 artifact not found at %s", self.model_path)
             raise FileNotFoundError(f"Model 1 artifact not found at {self.model_path}")
-        self.model = joblib.load(self.model_path)
+
+        loaded_model = joblib.load(self.model_path)
+        loaded_version = "1.0.0"
         if self.metadata_path.exists():
             meta = json.loads(self.metadata_path.read_text(encoding="utf-8"))
-            self.version = str(meta.get("version", "1.0.0"))
+            if not isinstance(meta, dict):
+                raise ValueError(
+                    f"Model 1 metadata at {self.metadata_path} must be a JSON object."
+                )
+            loaded_version = str(meta.get("version", "1.0.0"))
         else:
-            logger.warning("Model 1 metadata file not found at %s; using default version %s", self.metadata_path, self.version)
+            logger.warning(
+                "Model 1 metadata file not found at %s; using default version %s",
+                self.metadata_path,
+                loaded_version,
+            )
+
+        self.model = loaded_model
+        self.version = loaded_version
         logger.info("Loaded Model 1 from %s", self.model_path)
 
     def _word_feature_nnz(self, text: str) -> int | None:

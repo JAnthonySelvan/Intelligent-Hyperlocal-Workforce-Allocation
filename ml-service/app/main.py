@@ -1,4 +1,4 @@
-"""FastAPI application entrypoint for Model 1 (Service Request Classification)."""
+"""FastAPI application entrypoint for Hyperlocal Workforce ML Service (Models 1, 3, 4)."""
 
 from __future__ import annotations
 
@@ -6,6 +6,7 @@ import logging
 import sys
 from contextlib import asynccontextmanager
 from pathlib import Path
+from typing import Any
 
 from fastapi import FastAPI
 
@@ -24,20 +25,31 @@ logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s [%(levelname)s] %(name)s - %(message)s",
 )
+logger = logging.getLogger(__name__)
+
+
+def _load_model_service(name: str, service: Any, errors: dict[str, str]) -> Any:
+    """Load an individual model service without crashing healthy sibling models."""
+    try:
+        service.load()
+    except Exception as exc:
+        logger.exception("Failed to load %s during FastAPI startup: %s", name, exc)
+        errors[name] = f"{type(exc).__name__}: {exc}"
+    return service
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    cls_service = ClassificationService()
-    cls_service.load()
-    hs_service = HelperSuitabilityService()
-    hs_service.load()
-    pp_service = PricePredictionService()
-    pp_service.load()
+    load_errors: dict[str, str] = {}
+
+    cls_service = _load_model_service("model1", ClassificationService(), load_errors)
+    hs_service = _load_model_service("model3", HelperSuitabilityService(), load_errors)
+    pp_service = _load_model_service("model4", PricePredictionService(), load_errors)
 
     app.state.classification_service = cls_service
     app.state.helper_suitability_service = hs_service
     app.state.price_prediction_service = pp_service
+    app.state.model_load_errors = load_errors
     yield
 
 
@@ -57,9 +69,19 @@ def health() -> dict[str, object]:
     cls_loaded = getattr(app.state, "classification_service", None)
     hs_loaded = getattr(app.state, "helper_suitability_service", None)
     pp_loaded = getattr(app.state, "price_prediction_service", None)
-    return {
-        "status": "ok",
-        "model1_loaded": bool(cls_loaded and cls_loaded.model is not None),
-        "model3_loaded": bool(hs_loaded and hs_loaded.pipeline is not None),
-        "model4_loaded": bool(pp_loaded and pp_loaded.pipeline is not None),
+    load_errors: dict[str, str] = getattr(app.state, "model_load_errors", {})
+
+    model1_ok = bool(cls_loaded and cls_loaded.model is not None) and "model1" not in load_errors
+    model3_ok = bool(hs_loaded and hs_loaded.pipeline is not None) and "model3" not in load_errors
+    model4_ok = bool(pp_loaded and pp_loaded.pipeline is not None) and "model4" not in load_errors
+    all_loaded = model1_ok and model3_ok and model4_ok and not load_errors
+
+    payload: dict[str, object] = {
+        "status": "ok" if all_loaded else "degraded",
+        "model1_loaded": model1_ok,
+        "model3_loaded": model3_ok,
+        "model4_loaded": model4_ok,
     }
+    if load_errors:
+        payload["model_errors"] = load_errors
+    return payload

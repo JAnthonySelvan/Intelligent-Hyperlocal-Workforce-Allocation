@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 from pathlib import Path
 from typing import Any
 
@@ -20,21 +21,42 @@ DEFAULT_ARTIFACTS_DIR = REPO_ROOT / "models" / "price_prediction"
 
 class PricePredictionService:
     def __init__(self, artifacts_dir: Path | None = None) -> None:
-        self.artifacts_dir = (artifacts_dir or DEFAULT_ARTIFACTS_DIR).resolve()
+        env_dir = os.environ.get("MODEL4_ARTIFACTS_DIR")
+        self.artifacts_dir = (
+            artifacts_dir or (Path(env_dir) if env_dir else DEFAULT_ARTIFACTS_DIR)
+        ).resolve()
         self.pipeline: Any = None
         self.version: str = "1.0.0"
 
     def load(self) -> None:
+        self.pipeline = None
+        self.version = "1.0.0"
+
         pipe_path = self.artifacts_dir / "xgboost_price_pipeline.joblib"
         meta_path = self.artifacts_dir / "model_metadata.json"
-        if pipe_path.exists():
-            self.pipeline = joblib.load(pipe_path)
-            if meta_path.exists():
-                meta = json.loads(meta_path.read_text(encoding="utf-8"))
-                self.version = str(meta.get("model_version", "1.0.0"))
-            logger.info("Loaded Model 4 price prediction pipeline (v%s)", self.version)
+        if not pipe_path.exists():
+            logger.error("Model 4 pipeline artifact not found at %s", pipe_path)
+            raise FileNotFoundError(f"Model 4 pipeline artifact not found at {pipe_path}")
+
+        loaded_pipeline = joblib.load(pipe_path)
+        loaded_version = "1.0.0"
+        if meta_path.exists():
+            meta = json.loads(meta_path.read_text(encoding="utf-8"))
+            if not isinstance(meta, dict):
+                raise ValueError(
+                    f"Model 4 metadata at {meta_path} must be a JSON object."
+                )
+            loaded_version = str(meta.get("model_version", "1.0.0"))
         else:
-            logger.warning("Model 4 pipeline artifact not found")
+            logger.warning(
+                "Model 4 metadata file not found at %s; using default version %s",
+                meta_path,
+                loaded_version,
+            )
+
+        self.pipeline = loaded_pipeline
+        self.version = loaded_version
+        logger.info("Loaded Model 4 price prediction pipeline from %s (v%s)", pipe_path, self.version)
 
     def predict(self, payload: dict[str, Any]) -> dict[str, Any]:
         if self.pipeline is None:

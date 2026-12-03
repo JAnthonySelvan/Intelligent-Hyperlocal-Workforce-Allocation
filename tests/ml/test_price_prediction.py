@@ -2,11 +2,15 @@
 
 from __future__ import annotations
 
+import json
+import shutil
 import sys
+import warnings
 from pathlib import Path
 
 import joblib
 import pandas as pd
+import pytest
 from fastapi.testclient import TestClient
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -25,6 +29,7 @@ from app.ml.price_prediction.preprocessing import (
     group_split_service_price,
 )
 from app.ml.price_prediction.train import train_and_tune
+from app.services.price_prediction_service import PricePredictionService
 
 
 def test_synthetic_data_generation_and_reproducibility() -> None:
@@ -74,6 +79,7 @@ def test_training_saving_loading_and_prediction(tmp_path: Path) -> None:
         processed_dir=tmp_path / "processed",
         artifacts_dir=tmp_path / "artifacts",
         seed=42,
+        validation_report_path=None,
     )
     assert meta["algorithm"] == "XGBRegressor"
     pipe_path = tmp_path / "artifacts" / "xgboost_price_pipeline.joblib"
@@ -154,3 +160,92 @@ def test_api_health_prediction_and_validation() -> None:
         miss = dict(valid_payload)
         del miss["urgency"]
         assert client.post("/api/v1/ml/price-prediction/predict", json=miss).status_code == 422
+
+
+def test_path_resolution_from_ml_service_dir_and_no_sklearn_warnings(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.chdir(ML_SERVICE_ROOT)
+    pp_svc = PricePredictionService()
+    with warnings.catch_warnings(record=True) as caught:
+        warnings.simplefilter("always")
+        pp_svc.load()
+    sklearn_warnings = [w for w in caught if "InconsistentVersionWarning" in w.category.__name__]
+    assert sklearn_warnings == []
+    assert pp_svc.pipeline is not None
+
+    missing_pp = PricePredictionService(artifacts_dir=ML_SERVICE_ROOT / "does_not_exist_model4")
+    with pytest.raises(FileNotFoundError):
+        missing_pp.load()
+
+
+def test_malformed_metadata_json_leaves_model4_unloaded_and_degraded(
+    monkeypatch: pytest.MonkeyPatch,
+    tmp_path: Path,
+) -> None:
+    bad_dir = tmp_path / "bad_model4"
+    bad_dir.mkdir()
+    shutil.copy2(
+        REPO_ROOT / "models" / "price_prediction" / "xgboost_price_pipeline.joblib",
+        bad_dir / "xgboost_price_pipeline.joblib",
+    )
+    (bad_dir / "model_metadata.json").write_text("{invalid json", encoding="utf-8")
+
+    pp_svc = PricePredictionService()
+    pp_svc.load()
+    assert pp_svc.pipeline is not None
+
+    pp_svc.artifacts_dir = bad_dir
+    with pytest.raises(json.JSONDecodeError):
+        pp_svc.load()
+    assert pp_svc.pipeline is None
+
+    list_dir = tmp_path / "list_model4"
+    list_dir.mkdir()
+    shutil.copy2(
+        bad_dir / "xgboost_price_pipeline.joblib",
+        list_dir / "xgboost_price_pipeline.joblib",
+    )
+    (list_dir / "model_metadata.json").write_text('["not", "a", "dict"]', encoding="utf-8")
+    with pytest.raises(ValueError):
+        PricePredictionService(artifacts_dir=list_dir).load()
+
+    monkeypatch.setenv("MODEL4_ARTIFACTS_DIR", str(bad_dir))
+    with TestClient(app) as client:
+        h = client.get("/health")
+        assert h.status_code == 200
+        h_json = h.json()
+        assert h_json["status"] == "degraded"
+        assert h_json["model1_loaded"] is True
+        assert h_json["model3_loaded"] is True
+        assert h_json["model4_loaded"] is False
+        assert "model4" in h_json["model_errors"]
+
+        pp_health = client.get("/api/v1/ml/price-prediction/health")
+        assert pp_health.status_code == 200
+        assert pp_health.json()["status"] == "unavailable"
+        assert pp_health.json()["model_loaded"] is False
+
+        pp_res = client.post(
+            "/api/v1/ml/price-prediction/predict",
+            json={
+                "workflow_type": "customer_to_helper",
+                "service_category": "Furniture Moving",
+                "task_complexity": "Medium",
+                "expected_duration_hours": 4,
+                "distance_km": 5,
+                "number_of_workers": 2,
+                "urgency": "Normal",
+                "demand_level": "Medium",
+                "worker_experience_years": 4,
+                "time_of_day": "Morning",
+                "day_type": "Weekend",
+                "location_zone": "Urban",
+                "material_required": 0,
+            },
+        )
+        assert pp_res.status_code == 503
+
+        # Healthy sibling models remain operational
+        cls_res = client.post("/api/ml/classify", json={"request_text": "My ceiling fan is sparking"})
+        assert cls_res.status_code == 200

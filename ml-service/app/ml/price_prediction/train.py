@@ -55,9 +55,10 @@ def train_and_tune(
     processed_dir: Path = Path("datasets/processed"),
     artifacts_dir: Path = Path("models/price_prediction"),
     seed: int = 42,
+    validation_report_path: Path | None = Path("datasets/reports/service_price_validation_report.md"),
 ) -> dict[str, Any]:
     df = pd.read_csv(raw_csv)
-    val_res = validate_service_price_df(df)
+    val_res = validate_service_price_df(df, report_path=validation_report_path)
     if not val_res.is_valid:
         raise ValueError(f"Dataset validation failed: {val_res.errors}")
 
