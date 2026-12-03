@@ -1,7 +1,9 @@
-import { useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import ClassificationResult from "../components/ClassificationResult";
+import ProviderDiscoverySection from "../components/ProviderDiscoverySection";
 import ServiceRequestForm from "../components/ServiceRequestForm";
 import {
+  fetchMatchingProviders,
   formatServiceRequestApiError,
   submitCustomerServiceRequest,
 } from "../services/serviceRequestApi";
@@ -11,9 +13,45 @@ export default function ServiceRequestPage({ persistedRequestId, onRequestPersis
   const [apiError, setApiError] = useState("");
   const [intakeResult, setIntakeResult] = useState(null);
 
+  const [maxDistanceKm, setMaxDistanceKm] = useState(25);
+  const [discoveryResult, setDiscoveryResult] = useState(null);
+  const [isLoadingProviders, setIsLoadingProviders] = useState(false);
+  const [discoveryError, setDiscoveryError] = useState("");
+
+  const loadProviders = useCallback(async (requestId, radiusKm) => {
+    if (!requestId) {
+      return;
+    }
+    setIsLoadingProviders(true);
+    setDiscoveryError("");
+    try {
+      const data = await fetchMatchingProviders(requestId, {
+        maxDistanceKm: radiusKm,
+      });
+      setDiscoveryResult(data);
+    } catch (error) {
+      setDiscoveryResult(null);
+      setDiscoveryError(formatServiceRequestApiError(error));
+    } finally {
+      setIsLoadingProviders(false);
+    }
+  }, []);
+
+  useEffect(() => {
+    if (
+      persistedRequestId &&
+      intakeResult?.persisted &&
+      intakeResult?.matching_allowed
+    ) {
+      loadProviders(persistedRequestId, maxDistanceKm);
+    }
+  }, [persistedRequestId, intakeResult, maxDistanceKm, loadProviders]);
+
   const handleSubmitRequest = async (payload) => {
     setIsSubmitting(true);
     setApiError("");
+    setDiscoveryResult(null);
+    setDiscoveryError("");
     try {
       const result = await submitCustomerServiceRequest(payload);
       setIntakeResult(result);
@@ -32,6 +70,10 @@ export default function ServiceRequestPage({ persistedRequestId, onRequestPersis
     }
   };
 
+  const canDiscoverProviders = Boolean(
+    persistedRequestId && intakeResult?.persisted && intakeResult?.matching_allowed
+  );
+
   return (
     <main className="page-shell">
       <header className="app-header">
@@ -49,7 +91,7 @@ export default function ServiceRequestPage({ persistedRequestId, onRequestPersis
           <h1 className="page-heading">Find the Right Service Professional</h1>
           <p className="page-subtitle">
             Describe your home repair or maintenance issue along with job timing and location so
-            our classifier can match you with the right skilled trade category.
+            our classifier can match you with eligible nearby professionals.
           </p>
         </section>
 
@@ -63,6 +105,18 @@ export default function ServiceRequestPage({ persistedRequestId, onRequestPersis
           result={intakeResult}
           persistedRequestId={persistedRequestId}
         />
+
+        {canDiscoverProviders && (
+          <ProviderDiscoverySection
+            requestId={persistedRequestId}
+            discoveryResult={discoveryResult}
+            isLoading={isLoadingProviders}
+            error={discoveryError}
+            maxDistanceKm={maxDistanceKm}
+            onDistanceChange={setMaxDistanceKm}
+            onRetry={() => loadProviders(persistedRequestId, maxDistanceKm)}
+          />
+        )}
       </div>
     </main>
   );

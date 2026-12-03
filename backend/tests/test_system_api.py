@@ -225,7 +225,7 @@ def test_dependency_override_and_unknown_route() -> None:
         app.dependency_overrides.clear()
 
 
-def test_development_cors_preflight_allows_vite_origin_and_blocks_production() -> None:
+def test_development_cors_allows_vite_origins_rejects_unknown_and_blocks_production() -> None:
     mock_client = _make_mock_client(ping_ok=True)
     dev_manager = MongoDatabaseManager(
         uri="mongodb://localhost:27017",
@@ -234,16 +234,40 @@ def test_development_cors_preflight_allows_vite_origin_and_blocks_production() -
     )
     dev_app = create_app(settings=Settings(app_env="development"), db_manager=dev_manager)
     with TestClient(dev_app) as client:
-        preflight = client.options(
+        for allowed_origin in ("http://127.0.0.1:5173", "http://localhost:5173"):
+            preflight = client.options(
+                "/api/v1/service-requests",
+                headers={
+                    "Origin": allowed_origin,
+                    "Access-Control-Request-Method": "POST",
+                    "Access-Control-Request-Headers": "Content-Type",
+                },
+            )
+            assert preflight.status_code == 200
+            assert preflight.headers.get("access-control-allow-origin") == allowed_origin
+            assert preflight.headers.get("access-control-allow-origin") != "*"
+            assert preflight.headers.get("access-control-allow-credentials") != "true"
+
+            actual = client.get("/health", headers={"Origin": allowed_origin})
+            assert actual.status_code == 200
+            assert actual.headers.get("access-control-allow-origin") == allowed_origin
+
+        rejected_preflight = client.options(
             "/api/v1/service-requests",
             headers={
-                "Origin": "http://127.0.0.1:5173",
+                "Origin": "https://unauthorized.example.com",
                 "Access-Control-Request-Method": "POST",
                 "Access-Control-Request-Headers": "Content-Type",
             },
         )
-        assert preflight.status_code == 200
-        assert preflight.headers.get("access-control-allow-origin") == "http://127.0.0.1:5173"
+        assert rejected_preflight.status_code == 400
+        assert "access-control-allow-origin" not in rejected_preflight.headers
+
+        rejected_actual = client.get(
+            "/health", headers={"Origin": "https://unauthorized.example.com"}
+        )
+        assert rejected_actual.status_code == 200
+        assert "access-control-allow-origin" not in rejected_actual.headers
 
     prod_app = create_app(settings=Settings(app_env="production"), db_manager=dev_manager)
     with TestClient(prod_app) as prod_client:
@@ -255,3 +279,14 @@ def test_development_cors_preflight_allows_vite_origin_and_blocks_production() -
             },
         )
         assert "access-control-allow-origin" not in prod_preflight.headers
+
+
+def test_cors_allowed_origins_loaded_from_env() -> None:
+    loaded = load_settings(
+        env_file=None,
+        environ={"CORS_ALLOWED_ORIGINS": "http://127.0.0.1:5173/, http://localhost:5173/"},
+    )
+    assert loaded.cors_allowed_origins == (
+        "http://127.0.0.1:5173",
+        "http://localhost:5173",
+    )

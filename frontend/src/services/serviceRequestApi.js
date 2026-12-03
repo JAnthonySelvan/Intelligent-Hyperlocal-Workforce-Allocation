@@ -13,6 +13,35 @@ export async function submitCustomerServiceRequest(payload) {
 }
 
 /**
+ * Retrieve privacy-safe eligible providers for a persisted, open service request.
+ * Backend endpoint: GET /api/v1/service-requests/{request_id}/providers
+ *
+ * @param {string} requestId - Persisted service_requests ObjectId string
+ * @param {{ maxDistanceKm?: number, limit?: number }} [options]
+ * @returns {Promise<object>} ProviderDiscoveryResult returned by FastAPI
+ */
+export async function fetchMatchingProviders(requestId, options = {}) {
+  const cleanedId = typeof requestId === "string" ? requestId.trim() : "";
+  if (!cleanedId) {
+    throw new Error("A persisted service request ID is required to fetch providers.");
+  }
+
+  const params = {};
+  if (typeof options.maxDistanceKm === "number" && Number.isFinite(options.maxDistanceKm)) {
+    params.max_distance_km = options.maxDistanceKm;
+  }
+  if (typeof options.limit === "number" && Number.isInteger(options.limit)) {
+    params.limit = options.limit;
+  }
+
+  const response = await apiClient.get(
+    `/api/v1/service-requests/${encodeURIComponent(cleanedId)}/providers`,
+    { params }
+  );
+  return response.data;
+}
+
+/**
  * Build a safe, user-facing error message from an Axios or FastAPI HTTP error.
  *
  * @param {unknown} error
@@ -20,7 +49,7 @@ export async function submitCustomerServiceRequest(payload) {
  */
 export function formatServiceRequestApiError(error) {
   if (!error || typeof error !== "object") {
-    return "An unexpected error occurred while submitting your request.";
+    return "An unexpected error occurred while processing your request.";
   }
 
   const response = error.response;
@@ -57,6 +86,12 @@ export function formatServiceRequestApiError(error) {
     if (status === 401 || status === 403) {
       return "Unable to authenticate the development customer session.";
     }
+    if (status === 404) {
+      return "The requested service request record could not be found.";
+    }
+    if (status === 409) {
+      return "This service request is not currently eligible for provider discovery.";
+    }
     return `Request failed with server status ${status}.`;
   }
 
@@ -68,5 +103,5 @@ export function formatServiceRequestApiError(error) {
     return "Could not reach the backend API. Check that the backend server is running and CORS is enabled.";
   }
 
-  return error.message || "Failed to submit service request.";
+  return error.message || "Failed to process service request.";
 }
