@@ -254,3 +254,35 @@ class BaseRepository:
                 exc, collection_name=self._collection_name, operation="aggregate"
             ) from exc
         return [dict(doc) for doc in docs]
+
+    async def _delete_one(
+        self,
+        filter_query: Mapping[str, Any],
+        *,
+        session: Any | None = None,
+    ) -> int:
+        try:
+            result = await self._collection.delete_one(
+                dict(filter_query), **session_kwargs(session)
+            )
+        except PyMongoError as exc:
+            raise _translate_pymongo_error(
+                exc, collection_name=self._collection_name, operation="delete_one"
+            ) from exc
+        return int(getattr(result, "deleted_count", 0))
+
+    async def _count_documents(
+        self,
+        filter_query: Mapping[str, Any] | None = None,
+        *,
+        session: Any | None = None,
+    ) -> int:
+        try:
+            count = await self._collection.count_documents(
+                dict(filter_query or {}), **session_kwargs(session)
+            )
+        except PyMongoError as exc:
+            raise _translate_pymongo_error(
+                exc, collection_name=self._collection_name, operation="count_documents"
+            ) from exc
+        return int(count)

@@ -153,6 +153,7 @@ class ServiceRequestRepository(BaseRepository):
         selected_service_category: str | None = None,
         price_range_estimate: ServiceRequestPriceRangeEstimate | None = None,
         selected_booking_id: str | ObjectId | None = None,
+        clear_selected_booking: bool = False,
         linked_helper_requirement_id: str | ObjectId | None = None,
         session: Any | None = None,
     ) -> ServiceRequestResponse | None:
@@ -176,7 +177,9 @@ class ServiceRequestRepository(BaseRepository):
             set_fields["selected_service_category"] = synced_label
         if price_range_estimate is not None:
             set_fields["price_range_estimate"] = price_range_estimate.model_dump()
-        if selected_booking_id is not None:
+        if clear_selected_booking:
+            set_fields["selected_booking_id"] = None
+        elif selected_booking_id is not None:
             set_fields["selected_booking_id"] = to_object_id(
                 selected_booking_id, field_name="selected_booking_id"
             )
@@ -192,3 +195,15 @@ class ServiceRequestRepository(BaseRepository):
         }
         doc = await self._find_one_and_update(query, {"$set": set_fields}, session=session)
         return ServiceRequestResponse.model_validate(doc) if doc is not None else None
+
+    async def count_matching(
+        self,
+        *,
+        status: ServiceRequestStatus | None = None,
+        session: Any | None = None,
+    ) -> int:
+        """Count non-deleted service requests filtered optionally by status."""
+        query: dict[str, Any] = {"is_deleted": False}
+        if status is not None:
+            query["status"] = status
+        return await self._count_documents(query, session=session)

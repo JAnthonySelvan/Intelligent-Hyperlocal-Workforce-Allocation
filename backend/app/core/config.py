@@ -63,6 +63,19 @@ class Settings(BaseModel):
     cors_allowed_origins: tuple[str, ...] = Field(
         default=("http://127.0.0.1:5173", "http://localhost:5173")
     )
+    jwt_secret_key: str | None = Field(default=None, min_length=16)
+    jwt_algorithm: Literal["HS256"] = "HS256"
+    jwt_access_token_expire_minutes: int = Field(default=60, ge=5, le=10080)
+    auth_cookie_name: str = Field(default="hw_access_token", min_length=1)
+    auth_cookie_samesite: Literal["lax", "strict", "none"] = "lax"
+    auth_cookie_secure: bool | None = None
+
+    @property
+    def is_auth_cookie_secure(self) -> bool:
+        """Use explicit override or default to HTTPS-only cookies outside dev/test."""
+        if self.auth_cookie_secure is not None:
+            return self.auth_cookie_secure
+        return self.app_env not in {"development", "test"}
     mongodb_uri: str = Field(default="mongodb://localhost:27017", min_length=1)
     mongodb_database: str = Field(
         default="hyperlocal_workforce",
@@ -117,6 +130,15 @@ def load_settings(
         if str(raw_cors).strip()
         else ("http://127.0.0.1:5173", "http://localhost:5173")
     )
+    raw_jwt_secret = _pick("JWT_SECRET_KEY", None)
+    if raw_jwt_secret is None:
+        raw_jwt_secret = _pick("SECRET_KEY", None)
+    raw_cookie_secure = _pick("AUTH_COOKIE_SECURE", None)
+    cookie_secure: bool | None = (
+        str(raw_cookie_secure).lower() in {"1", "true", "yes", "on"}
+        if raw_cookie_secure is not None
+        else None
+    )
     return Settings(
         app_name=str(_pick("APP_NAME", "Intelligent Hyperlocal Workforce Allocation API")),
         app_version=str(_pick("APP_VERSION", "0.1.0")),
@@ -127,6 +149,12 @@ def load_settings(
         port=int(_pick("PORT", 8001)),
         ml_service_base_url=str(_pick("ML_SERVICE_BASE_URL", "http://127.0.0.1:8000")),
         cors_allowed_origins=cors_origins,
+        jwt_secret_key=str(raw_jwt_secret) if raw_jwt_secret is not None else None,
+        jwt_algorithm="HS256",
+        jwt_access_token_expire_minutes=int(_pick("JWT_ACCESS_TOKEN_EXPIRE_MINUTES", 60)),
+        auth_cookie_name=str(_pick("AUTH_COOKIE_NAME", "hw_access_token")),
+        auth_cookie_samesite=str(_pick("AUTH_COOKIE_SAMESITE", "lax")).lower(),  # type: ignore[arg-type]
+        auth_cookie_secure=cookie_secure,
         mongodb_uri=str(_pick("MONGODB_URI", "mongodb://localhost:27017")),
         mongodb_database=str(_pick("MONGODB_DATABASE", db_name_fallback)),
         mongodb_server_selection_timeout_ms=int(

@@ -42,6 +42,18 @@ export async function fetchMatchingProviders(requestId, options = {}) {
 }
 
 /**
+ * Request an advisory INR price estimate from ML Service Model 4 (XGBoost Regressor).
+ * Backend endpoint: POST /api/v1/price-estimate
+ *
+ * @param {object} payload
+ * @returns {Promise<object>} PriceEstimateAdvisoryResponse
+ */
+export async function requestPriceEstimate(payload) {
+  const response = await apiClient.post("/api/v1/price-estimate", payload);
+  return response.data;
+}
+
+/**
  * Build a safe, user-facing error message from an Axios or FastAPI HTTP error.
  *
  * @param {unknown} error

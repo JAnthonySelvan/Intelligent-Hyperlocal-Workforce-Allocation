@@ -310,6 +310,29 @@ class BookingRepository(BaseRepository):
         doc = await self._find_one(query, projection={"_id": 1}, session=session)
         return doc is not None
 
+    async def find_active_for_service_request(
+        self,
+        service_request_id: str | ObjectId,
+        *,
+        active_statuses: Sequence[BookingStatus] = (
+            "pending_acceptance",
+            "accepted",
+            "in_progress",
+            "completed",
+        ),
+        session: Any | None = None,
+    ) -> BookingResponse | None:
+        """Fetch an active or completed booking already linked to ``service_request_id``."""
+        req_oid = to_object_id(service_request_id, field_name="service_request_id")
+        doc = await self._find_one(
+            {
+                "service_request_id": req_oid,
+                "status": {"$in": list(active_statuses)},
+            },
+            session=session,
+        )
+        return BookingResponse.model_validate(doc) if doc is not None else None
+
     async def update_status_conditionally(
         self,
         booking_id: str | ObjectId,
@@ -390,3 +413,18 @@ class BookingRepository(BaseRepository):
         }
         doc = await self._find_one_and_update(query, update_doc, session=session)
         return BookingResponse.model_validate(doc) if doc is not None else None
+
+    async def count_matching(
+        self,
+        *,
+        status: BookingStatus | None = None,
+        workflow_type: BookingWorkflowType | None = None,
+        session: Any | None = None,
+    ) -> int:
+        """Count bookings matching optional status and workflow filters."""
+        query: dict[str, Any] = {}
+        if status is not None:
+            query["status"] = status
+        if workflow_type is not None:
+            query["workflow_type"] = workflow_type
+        return await self._count_documents(query, session=session)

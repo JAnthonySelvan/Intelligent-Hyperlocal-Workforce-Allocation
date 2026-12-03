@@ -272,7 +272,33 @@ describe("ProviderDiscoverySection component", () => {
 describe("App customer intake to provider discovery workflow", () => {
   it("fetches matching providers automatically after persisted intake and skips discovery on clarification", async () => {
     const postSpy = vi.spyOn(apiClient, "post");
-    const getSpy = vi.spyOn(apiClient, "get");
+    const getSpy = vi.spyOn(apiClient, "get").mockImplementation((url) => {
+      if (url === "/api/v1/auth/me") {
+        return Promise.resolve({
+          data: {
+            authenticated: true,
+            auth_scheme: "httponly_cookie",
+            user: {
+              id: "67502a000000000000000101",
+              role: "customer",
+              full_name: "Ananya Krishnan",
+              email: "ananya.customer@demo.hyperlocal.invalid",
+              account_status: "active",
+            },
+            provider_profile: null,
+            helper_profile: null,
+          },
+        });
+      }
+      return Promise.resolve({
+        data: {
+          service_request_id: "65f000000000000000000901",
+          selected_service_category: "electrician",
+          matching_provider_count: 2,
+          providers: ELECTRICIAN_PROVIDERS,
+        },
+      });
+    });
 
     postSpy.mockResolvedValueOnce({
       data: {
@@ -300,21 +326,13 @@ describe("App customer intake to provider discovery workflow", () => {
       },
     });
 
-    getSpy.mockResolvedValueOnce({
-      data: {
-        service_request_id: "65f000000000000000000901",
-        selected_service_category: "electrician",
-        matching_provider_count: 2,
-        providers: ELECTRICIAN_PROVIDERS,
-      },
-    });
-
     render(
       <MemoryRouter initialEntries={["/services"]}>
         <AppRoutes />
       </MemoryRouter>
     );
-    fireEvent.click(screen.getByRole("button", { name: "Trigger Valid Submit" }));
+    const submitBtn = await screen.findByRole("button", { name: "Trigger Valid Submit" });
+    fireEvent.click(submitBtn);
 
     await waitFor(() => {
       expect(getSpy).toHaveBeenCalledWith(
@@ -348,7 +366,10 @@ describe("App customer intake to provider discovery workflow", () => {
       expect(postSpy).toHaveBeenCalledTimes(2);
     });
 
-    expect(getSpy).toHaveBeenCalledTimes(1);
+    const providerCalls = getSpy.mock.calls.filter(([url]) =>
+      String(url).includes("/providers")
+    );
+    expect(providerCalls).toHaveLength(1);
     expect(screen.queryByTestId("provider-card")).not.toBeInTheDocument();
   });
 });

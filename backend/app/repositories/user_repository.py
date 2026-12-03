@@ -6,8 +6,10 @@ from typing import Any
 
 from bson import ObjectId
 from pydantic import BaseModel, ConfigDict, Field, field_validator
+from pymongo import DESCENDING
 
 from ..schemas.user import (
+    AccountStatus,
     PyObjectIdStr,
     UserLocation,
     UserRegisterRequest,
@@ -177,3 +179,105 @@ class UserRepository(BaseRepository):
             session=session,
         )
         return doc is not None
+
+    async def find_auth_user_by_email(
+        self,
+        email: str,
+        *,
+        session: Any | None = None,
+    ) -> tuple[UserResponse, str] | None:
+        """Fetch user metadata and stored ``password_hash`` strictly for login verification."""
+        normalized_email = normalize_email_lookup(email)
+        doc = await self._find_one({"email": normalized_email}, session=session)
+        if doc is None:
+            return None
+        password_hash = doc.get("password_hash")
+        if not isinstance(password_hash, str) or not password_hash:
+            return None
+        return _to_safe_user_response(doc), password_hash
+
+    async def record_last_login(
+        self,
+        user_id: PyObjectIdStr | ObjectId,
+        *,
+        session: Any | None = None,
+    ) -> UserResponse | None:
+        """Update ``last_login_at`` for an active non-deleted account."""
+        oid = to_object_id(user_id, field_name="user_id")
+        now = utc_now()
+        doc = await self._find_one_and_update(
+            {"_id": oid, "account_status": {"$ne": "deleted"}},
+            {"$set": {"last_login_at": now, "updated_at": now}},
+            projection=_USER_SAFE_PROJECTION,
+            session=session,
+        )
+        return _to_safe_user_response(doc) if doc is not None else None
+
+    async def delete_by_id(
+        self,
+        user_id: PyObjectIdStr | ObjectId,
+        *,
+        session: Any | None = None,
+    ) -> bool:
+        """Hard-delete a newly created user only for atomic registration rollback."""
+        oid = to_object_id(user_id, field_name="user_id")
+        deleted_count = await self._delete_one({"_id": oid}, session=session)
+        return deleted_count == 1
+
+    async def count_matching(
+        self,
+        *,
+        role: UserRole | None = None,
+        account_status: AccountStatus | None = None,
+        exclude_deleted: bool = True,
+        session: Any | None = None,
+    ) -> int:
+        """Count users filtered optionally by role and account status."""
+        query: dict[str, Any] = {}
+        if role is not None:
+            query["role"] = role
+        if account_status is not None:
+            query["account_status"] = account_status
+        elif exclude_deleted:
+            query["account_status"] = {"$ne": "deleted"}
+        return await self._count_documents(query, session=session)
+
+    async def list_users(
+        self,
+        *,
+        role: UserRole | None = None,
+        account_status: AccountStatus | None = None,
+        limit: int = 100,
+        session: Any | None = None,
+    ) -> list[UserResponse]:
+        """List safe user accounts (excluding sensitive credential fields) for admin views."""
+        query: dict[str, Any] = {"account_status": {"$ne": "deleted"}}
+        if role is not None:
+            query["role"] = role
+        if account_status is not None:
+            query["account_status"] = account_status
+        docs = await self._find_many(
+            query,
+            projection=_USER_SAFE_PROJECTION,
+            sort=[("created_at", DESCENDING)],
+            limit=limit,
+            session=session,
+        )
+        return [_to_safe_user_response(doc) for doc in docs]
+
+    async def update_account_status(
+        self,
+        user_id: PyObjectIdStr | ObjectId,
+        *,
+        account_status: AccountStatus,
+        session: Any | None = None,
+    ) -> UserResponse | None:
+        """Update account lifecycle status on a non-deleted user."""
+        oid = to_object_id(user_id, field_name="user_id")
+        doc = await self._find_one_and_update(
+            {"_id": oid, "account_status": {"$ne": "deleted"}},
+            {"$set": {"account_status": account_status, "updated_at": utc_now()}},
+            projection=_USER_SAFE_PROJECTION,
+            session=session,
+        )
+        return _to_safe_user_response(doc) if doc is not None else None

@@ -69,8 +69,13 @@ describe("serviceCategoryApi", () => {
 
 describe("Public Marketplace LandingPage & Navigation", () => {
   it("renders navigation, hero CTAs, sections, and backend-driven categories", async () => {
-    vi.spyOn(apiClient, "get").mockResolvedValueOnce({
-      data: { total_count: LIVE_CATEGORIES.length, categories: LIVE_CATEGORIES },
+    vi.spyOn(apiClient, "get").mockImplementation((url) => {
+      if (url === "/api/v1/auth/me") {
+        return Promise.reject({ response: { status: 401, data: {} } });
+      }
+      return Promise.resolve({
+        data: { total_count: LIVE_CATEGORIES.length, categories: LIVE_CATEGORIES },
+      });
     });
 
     render(
@@ -120,8 +125,13 @@ describe("Public Marketplace LandingPage & Navigation", () => {
   });
 
   it("toggles responsive mobile menu accessibility state", async () => {
-    vi.spyOn(apiClient, "get").mockResolvedValueOnce({
-      data: { total_count: 1, categories: [LIVE_CATEGORIES[0]] },
+    vi.spyOn(apiClient, "get").mockImplementation((url) => {
+      if (url === "/api/v1/auth/me") {
+        return Promise.reject({ response: { status: 401, data: {} } });
+      }
+      return Promise.resolve({
+        data: { total_count: 1, categories: [LIVE_CATEGORIES[0]] },
+      });
     });
 
     render(
@@ -138,12 +148,19 @@ describe("Public Marketplace LandingPage & Navigation", () => {
   });
 
   it("displays ErrorMessage with retry on catalog failure without inventing fake categories", async () => {
-    const getSpy = vi
-      .spyOn(apiClient, "get")
-      .mockRejectedValueOnce({ request: {} })
-      .mockResolvedValueOnce({
+    let categoryCalls = 0;
+    const getSpy = vi.spyOn(apiClient, "get").mockImplementation((url) => {
+      if (url === "/api/v1/auth/me") {
+        return Promise.reject({ response: { status: 401, data: {} } });
+      }
+      categoryCalls += 1;
+      if (categoryCalls === 1) {
+        return Promise.reject({ request: {} });
+      }
+      return Promise.resolve({
         data: { total_count: 1, categories: [LIVE_CATEGORIES[0]] },
       });
+    });
 
     render(
       <MemoryRouter initialEntries={["/"]}>
@@ -159,14 +176,18 @@ describe("Public Marketplace LandingPage & Navigation", () => {
     fireEvent.click(screen.getByRole("button", { name: "Try Again" }));
 
     await waitFor(() => {
-      expect(getSpy).toHaveBeenCalledTimes(2);
+      expect(categoryCalls).toBe(2);
     });
+    expect(getSpy).toHaveBeenCalled();
     expect(await screen.findByText("Electrician")).toBeInTheDocument();
   });
 
   it("displays EmptyState when backend returns zero active categories", async () => {
-    vi.spyOn(apiClient, "get").mockResolvedValueOnce({
-      data: { total_count: 0, categories: [] },
+    vi.spyOn(apiClient, "get").mockImplementation((url) => {
+      if (url === "/api/v1/auth/me") {
+        return Promise.reject({ response: { status: 401, data: {} } });
+      }
+      return Promise.resolve({ data: { total_count: 0, categories: [] } });
     });
 
     render(
@@ -178,15 +199,19 @@ describe("Public Marketplace LandingPage & Navigation", () => {
     expect(await screen.findByText("No Active Categories Found")).toBeInTheDocument();
   });
 
-  it("navigates honestly to Milestone 2 pending auth page on /login without fake auth", () => {
+  it("navigates to real Sign In page on /login", async () => {
+    vi.spyOn(apiClient, "get").mockRejectedValue({ response: { status: 401, data: {} } });
+
     render(
       <MemoryRouter initialEntries={["/login"]}>
         <AppRoutes />
       </MemoryRouter>
     );
 
-    expect(screen.getByRole("heading", { name: "Account Sign In" })).toBeInTheDocument();
-    expect(screen.getByText("Milestone 2 Pending")).toBeInTheDocument();
-    expect(screen.queryByLabelText(/password/i)).not.toBeInTheDocument();
+    expect(
+      await screen.findByRole("heading", { name: "Sign In to Hyperlocal Workforce" })
+    ).toBeInTheDocument();
+    expect(screen.getByLabelText(/Email Address/i)).toBeInTheDocument();
+    expect(screen.getByLabelText("Password")).toBeInTheDocument();
   });
 });

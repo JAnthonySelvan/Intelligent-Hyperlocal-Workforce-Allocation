@@ -14,7 +14,15 @@ if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
 import backend.app.core as core_pkg
-from backend.app.core.security import hash_password, verify_password
+from backend.app.core.security import (
+    TokenConfigurationError,
+    TokenExpiredError,
+    TokenInvalidError,
+    create_access_token,
+    decode_access_token,
+    hash_password,
+    verify_password,
+)
 
 
 def test_hash_password_produces_unique_salted_argon2id_hashes() -> None:
@@ -125,3 +133,45 @@ def test_infrastructure_errors_never_succeed_silently_or_log_secrets(
     assert valid_hash not in caplog.text
     assert "hash_password" in core_pkg.__all__
     assert "verify_password" in core_pkg.__all__
+
+
+def test_jwt_create_and_decode_roundtrip_and_failure_modes() -> None:
+    import time
+
+    secret = "test-jwt-secret-key-at-least-32-chars!"
+    token = create_access_token(
+        user_id="67502a000000000000000101",
+        role="customer",
+        secret_key=secret,
+        expires_minutes=10,
+    )
+    claims = decode_access_token(token, secret_key=secret)
+    assert claims.user_id == "67502a000000000000000101"
+    assert claims.role == "customer"
+    assert len(claims.token_id) > 0
+
+    with pytest.raises(TokenInvalidError):
+        decode_access_token(token, secret_key="wrong-secret-key-at-least-32-chars!")
+
+    with pytest.raises(TokenInvalidError):
+        decode_access_token("not.a.jwt", secret_key=secret)
+
+    with pytest.raises(TokenConfigurationError):
+        create_access_token(user_id="1", role="customer", secret_key=None)
+
+    import jwt
+
+    expired_token = jwt.encode(
+        {
+            "sub": "67502a000000000000000101",
+            "role": "customer",
+            "type": "access",
+            "jti": "expired1",
+            "iat": int(time.time()) - 120,
+            "exp": int(time.time()) - 60,
+        },
+        secret,
+        algorithm="HS256",
+    )
+    with pytest.raises(TokenExpiredError):
+        decode_access_token(expired_token, secret_key=secret)

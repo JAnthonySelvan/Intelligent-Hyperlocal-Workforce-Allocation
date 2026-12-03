@@ -1,5 +1,11 @@
 """Pydantic request and response schemas."""
 
+from .auth import (
+    AuthLoginRequest,
+    AuthLogoutResponse,
+    AuthRegisterRequest,
+    AuthSessionResponse,
+)
 from .booking import (
     Booking,
     BookingCreateRequest,
@@ -116,6 +122,10 @@ from .worker_common import (
 __all__ = [
     "AccountStatus",
     "ApplicationHealthStatus",
+    "AuthLoginRequest",
+    "AuthLogoutResponse",
+    "AuthRegisterRequest",
+    "AuthSessionResponse",
     "Booking",
     "BookingCreateRequest",
     "BookingPriceEstimateSnapshot",

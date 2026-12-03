@@ -9,6 +9,14 @@ from .base import (
     to_object_id,
 )
 from .booking_repository import BookingCreateRecord, BookingRepository
+from .helper_application_repository import HelperApplicationRepository
+from .helper_profile_repository import HelperProfileRepository, NearbyHelperCandidate
+from .helper_requirement_repository import (
+    HelperRequirementRepository,
+    NearbyHelperRequirementItem,
+)
+from .notification_repository import NotificationRepository
+from .review_repository import ReviewRepository
 from .service_category_repository import ServiceCategoryRepository
 from .service_provider_profile_repository import (
     NearbyProviderCandidate,
@@ -23,9 +31,16 @@ __all__ = [
     "BookingRepository",
     "DatabaseOperationError",
     "DuplicateKeyRepositoryError",
+    "HelperApplicationRepository",
+    "HelperProfileRepository",
+    "HelperRequirementRepository",
     "InvalidIdentifierError",
+    "NearbyHelperCandidate",
+    "NearbyHelperRequirementItem",
     "NearbyProviderCandidate",
+    "NotificationRepository",
     "RepositoryError",
+    "ReviewRepository",
     "ServiceCategoryRepository",
     "ServiceProviderProfileRepository",
     "ServiceRequestRepository",

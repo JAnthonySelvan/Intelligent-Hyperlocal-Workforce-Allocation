@@ -24,12 +24,12 @@ if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
 import backend.app.services as services_pkg
-from backend.app.api.routes.service_requests import (
-    TEMPORARY_DEMO_CUSTOMER_EMAIL,
-    get_temporary_demo_customer_id,
-)
 from backend.app.core.config import Settings
+from backend.app.core.security import create_access_token
 from backend.app.db.connection import MongoDatabaseManager
+
+_TEST_JWT_SECRET = "test-jwt-secret-key-at-least-32-chars!"
+_DEMO_CUSTOMER_EMAIL = "ananya.customer@demo.hyperlocal.invalid"
 from backend.app.main import create_app
 from backend.app.repositories.service_category_repository import (
     ServiceCategoryRepository,
@@ -359,7 +359,7 @@ def _build_fixture_db() -> tuple[_InMemoryDiscoveryDatabase, dict[str, ObjectId]
                 user_id=ids["customer_id"],
                 role="customer",
                 full_name="Ananya Krishnan",
-                email=TEMPORARY_DEMO_CUSTOMER_EMAIL,
+                email=_DEMO_CUSTOMER_EMAIL,
                 phone="+919800001001",
             ),
             _user_doc(
@@ -753,12 +753,29 @@ def test_get_providers_api_route_success_and_error_mappings() -> None:
         database_name="hyperlocal_workforce",
         client_factory=lambda *args, **kwargs: _make_mock_client(db),
     )
-    dev_settings = Settings(app_env="development", mongodb_database="hyperlocal_workforce")
+    dev_settings = Settings(
+        app_env="development",
+        mongodb_database="hyperlocal_workforce",
+        jwt_secret_key=_TEST_JWT_SECRET,
+    )
     app = create_app(settings=dev_settings, db_manager=manager)
+    owner_token = create_access_token(
+        user_id=str(ids["customer_id"]),
+        role="customer",
+        secret_key=_TEST_JWT_SECRET,
+    )
+    owner_headers = {"Authorization": f"Bearer {owner_token}"}
 
     with TestClient(app) as client:
+        # 0. Unauthenticated request -> 401 Unauthorized
+        unauth_res = client.get(f"/api/v1/service-requests/{ids['open_elec_request_id']}/providers")
+        assert unauth_res.status_code == 401
+
         # 1. Success -> 200 OK with privacy-safe providers
-        ok_res = client.get(f"/api/v1/service-requests/{ids['open_elec_request_id']}/providers")
+        ok_res = client.get(
+            f"/api/v1/service-requests/{ids['open_elec_request_id']}/providers",
+            headers=owner_headers,
+        )
         assert ok_res.status_code == 200
         body = ok_res.json()
         assert body["service_request_id"] == str(ids["open_elec_request_id"])
@@ -772,47 +789,55 @@ def test_get_providers_api_route_success_and_error_mappings() -> None:
 
         # 2. No matching providers -> 200 OK empty list
         empty_res = client.get(
-            f"/api/v1/service-requests/{ids['open_carpenter_request_id']}/providers"
+            f"/api/v1/service-requests/{ids['open_carpenter_request_id']}/providers",
+            headers=owner_headers,
         )
         assert empty_res.status_code == 200
         assert empty_res.json()["matching_provider_count"] == 0
         assert empty_res.json()["providers"] == []
 
         # 3. Clarification-required request -> 409 Conflict
-        clarify_res = client.get(f"/api/v1/service-requests/{ids['clarify_request_id']}/providers")
+        clarify_res = client.get(
+            f"/api/v1/service-requests/{ids['clarify_request_id']}/providers",
+            headers=owner_headers,
+        )
         assert clarify_res.status_code == 409
 
         # 4. Wrong workflow -> 422
-        wf_res = client.get(f"/api/v1/service-requests/{ids['c2h_request_id']}/providers")
+        wf_res = client.get(
+            f"/api/v1/service-requests/{ids['c2h_request_id']}/providers",
+            headers=owner_headers,
+        )
         assert wf_res.status_code == 422
 
         # 5. Invalid ObjectId -> 422; nonexistent ObjectId -> 404
-        bad_id_res = client.get("/api/v1/service-requests/not-an-id/providers")
+        bad_id_res = client.get(
+            "/api/v1/service-requests/not-an-id/providers",
+            headers=owner_headers,
+        )
         assert bad_id_res.status_code == 422
-        missing_res = client.get(f"/api/v1/service-requests/{ObjectId()}/providers")
+        missing_res = client.get(
+            f"/api/v1/service-requests/{ObjectId()}/providers",
+            headers=owner_headers,
+        )
         assert missing_res.status_code == 404
 
         # 6. Arbitrary frontend customer_id query param -> 422
         spoof_res = client.get(
             f"/api/v1/service-requests/{ids['open_elec_request_id']}/providers"
-            f"?customer_id={ids['other_customer_id']}"
+            f"?customer_id={ids['other_customer_id']}",
+            headers=owner_headers,
         )
         assert spoof_res.status_code == 422
 
-    # 7. Request belonging to another customer -> 403 Forbidden
-    app.dependency_overrides[get_temporary_demo_customer_id] = lambda: str(ids["other_customer_id"])
-    with TestClient(app) as client:
-        owner_res = client.get(f"/api/v1/service-requests/{ids['open_elec_request_id']}/providers")
-    assert owner_res.status_code == 403
-    app.dependency_overrides.clear()
-
-    # 8. Non-development environment disabled -> 403 Forbidden
-    prod_app = create_app(
-        settings=Settings(app_env="production", mongodb_database="hyperlocal_workforce"),
-        db_manager=manager,
-    )
-    with TestClient(prod_app) as prod_client:
-        prod_res = prod_client.get(
-            f"/api/v1/service-requests/{ids['open_elec_request_id']}/providers"
+        # 7. Authenticated as another customer -> 403 Forbidden
+        other_token = create_access_token(
+            user_id=str(ids["other_customer_id"]),
+            role="customer",
+            secret_key=_TEST_JWT_SECRET,
         )
-    assert prod_res.status_code == 403
+        owner_res = client.get(
+            f"/api/v1/service-requests/{ids['open_elec_request_id']}/providers",
+            headers={"Authorization": f"Bearer {other_token}"},
+        )
+        assert owner_res.status_code == 403

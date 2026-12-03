@@ -10,6 +10,8 @@ export default function ProviderDiscoverySection({
   maxDistanceKm,
   onDistanceChange,
   onRetry,
+  onSelectProvider = null,
+  selectingProviderId = null,
 }) {
   if (!requestId) {
     return null;
@@ -104,6 +106,8 @@ export default function ProviderDiscoverySection({
               <ProviderCard
                 key={provider.profile_id || provider.provider_id}
                 provider={provider}
+                onSelectProvider={onSelectProvider}
+                selectingProviderId={selectingProviderId}
               />
             ))}
           </div>

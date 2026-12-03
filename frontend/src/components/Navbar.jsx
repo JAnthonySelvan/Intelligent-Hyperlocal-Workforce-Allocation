@@ -1,5 +1,8 @@
 import { useState } from "react";
-import { Link, NavLink } from "react-router-dom";
+import { Link, NavLink, useNavigate } from "react-router-dom";
+import StatusBadge from "./StatusBadge";
+import { useAuth } from "../context/AuthContext";
+import { getDashboardPathForRole } from "../services/authApi";
 
 function BrandMarkIcon() {
   return (
@@ -33,8 +36,16 @@ function BrandMarkIcon() {
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const { isAuthenticated, user, logout } = useAuth();
+  const navigate = useNavigate();
 
   const closeMenu = () => setMobileMenuOpen(false);
+
+  const handleLogout = async () => {
+    await logout();
+    closeMenu();
+    navigate("/login", { replace: true });
+  };
 
   return (
     <header className="site-navbar">
@@ -82,26 +93,46 @@ export default function Navbar() {
             <Link to="/#how-it-works" className="nav-link" onClick={closeMenu}>
               How It Works
             </Link>
-            <NavLink
-              to="/become-professional"
-              className={({ isActive }) => `nav-link ${isActive ? "is-active" : ""}`}
-              onClick={closeMenu}
-            >
-              Become a Professional
-            </NavLink>
+            {!isAuthenticated && (
+              <NavLink
+                to="/become-professional"
+                className={({ isActive }) => `nav-link ${isActive ? "is-active" : ""}`}
+                onClick={closeMenu}
+              >
+                Become a Professional
+              </NavLink>
+            )}
           </div>
 
           <div className="nav-group-actions">
-            <NavLink
-              to="/login"
-              className={({ isActive }) => `nav-btn-ghost ${isActive ? "is-active" : ""}`}
-              onClick={closeMenu}
-            >
-              Login
-            </NavLink>
-            <Link to="/register" className="nav-btn-cta" onClick={closeMenu}>
-              Get Started
-            </Link>
+            {isAuthenticated && user ? (
+              <>
+                <StatusBadge tone="secondary">{user.role}</StatusBadge>
+                <NavLink
+                  to={getDashboardPathForRole(user.role)}
+                  className={({ isActive }) => `nav-btn-cta ${isActive ? "is-active" : ""}`}
+                  onClick={closeMenu}
+                >
+                  Dashboard
+                </NavLink>
+                <button type="button" className="nav-btn-ghost" onClick={handleLogout}>
+                  Logout
+                </button>
+              </>
+            ) : (
+              <>
+                <NavLink
+                  to="/login"
+                  className={({ isActive }) => `nav-btn-ghost ${isActive ? "is-active" : ""}`}
+                  onClick={closeMenu}
+                >
+                  Login
+                </NavLink>
+                <Link to="/register" className="nav-btn-cta" onClick={closeMenu}>
+                  Get Started
+                </Link>
+              </>
+            )}
           </div>
         </nav>
       </div>

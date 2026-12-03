@@ -246,7 +246,7 @@ def test_development_cors_allows_vite_origins_rejects_unknown_and_blocks_product
             assert preflight.status_code == 200
             assert preflight.headers.get("access-control-allow-origin") == allowed_origin
             assert preflight.headers.get("access-control-allow-origin") != "*"
-            assert preflight.headers.get("access-control-allow-credentials") != "true"
+            assert preflight.headers.get("access-control-allow-credentials") == "true"
 
             actual = client.get("/health", headers={"Origin": allowed_origin})
             assert actual.status_code == 200

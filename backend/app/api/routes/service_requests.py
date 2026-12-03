@@ -17,6 +17,7 @@ from ...repositories.service_provider_profile_repository import (
 from ...repositories.service_request_repository import ServiceRequestRepository
 from ...repositories.user_repository import UserRepository
 from ...schemas.service_request import ServiceRequestCreateRequest
+from ...schemas.user import UserResponse
 from ...services.provider_discovery_service import (
     DiscoveryAuthorizationError,
     DiscoveryDatabaseError,
@@ -39,12 +40,10 @@ from ...services.service_request_service import (
     ServiceRequestServiceError,
 )
 
+from ..dependencies.auth import require_customer
+
 logger = logging.getLogger(__name__)
 
-# TEMPORARY DEVELOPMENT-ONLY DEMO IDENTITY:
-# Seeded development customer email created by backend/scripts/seed_dev_db.py.
-# Must be replaced by verified JWT session dependency before production auth rollout.
-TEMPORARY_DEMO_CUSTOMER_EMAIL = "ananya.customer@demo.hyperlocal.invalid"
 _FORBIDDEN_IDENTITY_QUERY_PARAMS: tuple[str, ...] = ("customer_id", "requester_id", "user_id")
 
 router = APIRouter(prefix="/service-requests", tags=["Service Requests"])
@@ -55,61 +54,14 @@ def get_ml_http_client() -> Any | None:
     return None
 
 
-async def get_temporary_demo_customer_id(
-    request: Request,
-    settings: Annotated[Settings, Depends(get_cached_settings)],
-) -> str:
-    """TEMPORARY dev-only customer identity resolver from MongoDB.
-
-    NOT production authentication. Disabled outside ``app_env == "development"`` and
-    never trusts client-supplied customer identifiers from body, query, or headers.
-    Replace with JWT bearer token authentication when auth endpoints are implemented.
-    """
-    if settings.app_env != "development":
-        raise HTTPException(
-            status_code=status.HTTP_403_FORBIDDEN,
-            detail=(
-                "Temporary development demo authentication is disabled outside "
-                "the development environment."
-            ),
-        )
-
+def reject_spoofed_identity_query_params(request: Request) -> None:
+    """Reject client-supplied user/customer identifier query parameters."""
     for forbidden_param in _FORBIDDEN_IDENTITY_QUERY_PARAMS:
         if forbidden_param in request.query_params:
             raise HTTPException(
                 status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
                 detail=f"Client-supplied '{forbidden_param}' query parameter is not permitted.",
             )
-
-    database = get_database(request)
-    user_repo = UserRepository(database)
-    try:
-        demo_user = await user_repo.find_by_email(
-            TEMPORARY_DEMO_CUSTOMER_EMAIL,
-            include_deleted=False,
-        )
-    except RepositoryError as exc:
-        logger.error("Failed to resolve demo customer from MongoDB (%s).", type(exc).__name__)
-        raise HTTPException(
-            status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
-            detail="Unable to resolve authenticated demo customer account.",
-        ) from exc
-
-    if demo_user is None:
-        raise HTTPException(
-            status_code=status.HTTP_401_UNAUTHORIZED,
-            detail="Seeded development demo customer account was not found.",
-        )
-    if (
-        demo_user.role != "customer"
-        or demo_user.account_status != "active"
-        or demo_user.deleted_at is not None
-    ):
-        raise HTTPException(
-            status_code=status.HTTP_403_FORBIDDEN,
-            detail="Resolved demo account is not authorized as an active customer.",
-        )
-    return demo_user.id
 
 
 def get_service_request_service(
@@ -165,13 +117,14 @@ def _map_customer_auth_error(exc: Exception) -> HTTPException:
 async def create_service_request(
     payload: ServiceRequestCreateRequest,
     response: Response,
-    customer_id: Annotated[str, Depends(get_temporary_demo_customer_id)],
+    _: Annotated[None, Depends(reject_spoofed_identity_query_params)],
+    current_customer: Annotated[UserResponse, Depends(require_customer)],
     service: Annotated[ServiceRequestService, Depends(get_service_request_service)],
 ) -> ServiceRequestIntakeResult:
     """Delegate customer request intake to ``ServiceRequestService``."""
     try:
         result = await service.create_customer_to_provider_request(
-            customer_id=customer_id,
+            customer_id=current_customer.id,
             payload=payload,
         )
     except RequestValidationError as exc:
@@ -213,7 +166,8 @@ async def create_service_request(
 )
 async def list_matching_providers_for_request(
     request_id: str,
-    customer_id: Annotated[str, Depends(get_temporary_demo_customer_id)],
+    _: Annotated[None, Depends(reject_spoofed_identity_query_params)],
+    current_customer: Annotated[UserResponse, Depends(require_customer)],
     discovery_service: Annotated[
         ProviderDiscoveryService, Depends(get_provider_discovery_service)
     ],
@@ -224,7 +178,7 @@ async def list_matching_providers_for_request(
     try:
         return await discovery_service.discover_providers_for_request(
             request_id=request_id,
-            customer_id=customer_id,
+            customer_id=current_customer.id,
             max_distance_km=max_distance_km,
             limit=limit,
         )

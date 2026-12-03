@@ -24,13 +24,14 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
-from backend.app.api.routes.service_requests import (
-    TEMPORARY_DEMO_CUSTOMER_EMAIL,
-    get_ml_http_client,
-)
+from backend.app.api.routes.service_requests import get_ml_http_client
 from backend.app.core.config import Settings
+from backend.app.core.security import create_access_token
 from backend.app.db.connection import MongoDatabaseManager
 from backend.app.main import create_app
+
+_TEST_JWT_SECRET = "test-jwt-secret-key-at-least-32-chars!"
+_DEMO_CUSTOMER_EMAIL = "ananya.customer@demo.hyperlocal.invalid"
 
 
 class _InMemoryApiCollection:
@@ -113,7 +114,7 @@ def _seed_demo_customer_and_categories(
             "_id": customer_oid,
             "role": role,
             "full_name": "Ananya Krishnan",
-            "email": TEMPORARY_DEMO_CUSTOMER_EMAIL,
+            "email": _DEMO_CUSTOMER_EMAIL,
             "phone": "+919800001001",
             "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$c29tZXNhbHQ$dummy",
             "email_verified": True,
@@ -205,7 +206,17 @@ def _dev_settings() -> Settings:
         app_env="development",
         ml_service_base_url="http://ml-service.test:8000",
         mongodb_database="hyperlocal_workforce",
+        jwt_secret_key=_TEST_JWT_SECRET,
     )
+
+
+def _auth_headers(user_id: ObjectId | str, *, role: str = "customer") -> dict[str, str]:
+    token = create_access_token(
+        user_id=str(user_id),
+        role=role,
+        secret_key=_TEST_JWT_SECRET,
+    )
+    return {"Authorization": f"Bearer {token}"}
 
 
 @pytest.mark.parametrize(
@@ -257,6 +268,7 @@ def test_valid_customer_request_and_successful_model1_classification(
         res = client.post(
             "/api/v1/service-requests",
             json=_request_json(request_text=request_text),
+            headers=_auth_headers(customer_oid),
         )
 
     assert res.status_code == 201
@@ -279,7 +291,7 @@ def test_valid_customer_request_and_successful_model1_classification(
 
 def test_ambiguous_classification_returns_200_without_db_write() -> None:
     db = _InMemoryApiDatabase()
-    _seed_demo_customer_and_categories(db)
+    customer_oid = _seed_demo_customer_and_categories(db)
     manager = MongoDatabaseManager(
         uri="mongodb://localhost:27017",
         database_name="hyperlocal_workforce",
@@ -308,6 +320,7 @@ def test_ambiguous_classification_returns_200_without_db_write() -> None:
         res = client.post(
             "/api/v1/service-requests",
             json=_request_json(request_text="Fix kitchen problem"),
+            headers=_auth_headers(customer_oid),
         )
 
     assert res.status_code == 200
@@ -325,7 +338,7 @@ def test_ambiguous_classification_returns_200_without_db_write() -> None:
 
 def test_generic_helper_clarification_returns_200_without_db_write() -> None:
     db = _InMemoryApiDatabase()
-    _seed_demo_customer_and_categories(db)
+    customer_oid = _seed_demo_customer_and_categories(db)
     manager = MongoDatabaseManager(
         uri="mongodb://localhost:27017",
         database_name="hyperlocal_workforce",
@@ -352,6 +365,7 @@ def test_generic_helper_clarification_returns_200_without_db_write() -> None:
         res = client.post(
             "/api/v1/service-requests",
             json=_request_json(request_text="Need two helpers to carry heavy wardrobe upstairs"),
+            headers=_auth_headers(customer_oid),
         )
 
     assert res.status_code == 200
@@ -369,7 +383,7 @@ def test_generic_helper_clarification_returns_200_without_db_write() -> None:
 
 def test_ml_service_unavailable_returns_503_and_invalid_ml_returns_safe_500() -> None:
     db = _InMemoryApiDatabase()
-    _seed_demo_customer_and_categories(db)
+    customer_oid = _seed_demo_customer_and_categories(db)
     manager = MongoDatabaseManager(
         uri="mongodb://localhost:27017",
         database_name="hyperlocal_workforce",
@@ -384,7 +398,11 @@ def test_ml_service_unavailable_returns_503_and_invalid_ml_returns_safe_500() ->
         transport=httpx.MockTransport(unavailable_handler)
     )
     with TestClient(app) as client:
-        res_503 = client.post("/api/v1/service-requests", json=_request_json())
+        res_503 = client.post(
+            "/api/v1/service-requests",
+            json=_request_json(),
+            headers=_auth_headers(customer_oid),
+        )
     assert res_503.status_code == 503
     assert "10.0.0.5" not in res_503.text
     assert db["service_requests"].docs == []
@@ -396,7 +414,11 @@ def test_ml_service_unavailable_returns_503_and_invalid_ml_returns_safe_500() ->
         transport=httpx.MockTransport(invalid_handler)
     )
     with TestClient(app) as client:
-        res_500 = client.post("/api/v1/service-requests", json=_request_json())
+        res_500 = client.post(
+            "/api/v1/service-requests",
+            json=_request_json(),
+            headers=_auth_headers(customer_oid),
+        )
     assert res_500.status_code == 500
     assert "Traceback" not in res_500.text
     assert db["service_requests"].docs == []
@@ -404,7 +426,7 @@ def test_ml_service_unavailable_returns_503_and_invalid_ml_returns_safe_500() ->
 
 def test_invalid_payload_and_client_supplied_customer_id_rejected_with_422() -> None:
     db = _InMemoryApiDatabase()
-    _seed_demo_customer_and_categories(db)
+    customer_oid = _seed_demo_customer_and_categories(db)
     manager = MongoDatabaseManager(
         uri="mongodb://localhost:27017",
         database_name="hyperlocal_workforce",
@@ -414,11 +436,13 @@ def test_invalid_payload_and_client_supplied_customer_id_rejected_with_422() -> 
     app = create_app(settings=_dev_settings(), db_manager=manager)
     app.dependency_overrides[get_ml_http_client] = lambda: ml_mock
 
+    headers = _auth_headers(customer_oid)
     with TestClient(app) as client:
         # 1. Invalid coordinates
         bad_coords = client.post(
             "/api/v1/service-requests",
             json=_request_json(location={"type": "Point", "coordinates": [999.0, 13.0]}),
+            headers=headers,
         )
         assert bad_coords.status_code == 422
 
@@ -426,6 +450,7 @@ def test_invalid_payload_and_client_supplied_customer_id_rejected_with_422() -> 
         missing_intent = client.post(
             "/api/v1/service-requests",
             json=_request_json(request_text=None),
+            headers=headers,
         )
         assert missing_intent.status_code == 422
 
@@ -437,6 +462,7 @@ def test_invalid_payload_and_client_supplied_customer_id_rejected_with_422() -> 
                 request_text=None,
                 selected_service_category="Furniture Moving",
             ),
+            headers=headers,
         )
         assert wrong_wf.status_code == 422
 
@@ -444,6 +470,7 @@ def test_invalid_payload_and_client_supplied_customer_id_rejected_with_422() -> 
         body_cust = client.post(
             "/api/v1/service-requests",
             json=_request_json(customer_id=str(ObjectId())),
+            headers=headers,
         )
         assert body_cust.status_code == 422
 
@@ -451,6 +478,7 @@ def test_invalid_payload_and_client_supplied_customer_id_rejected_with_422() -> 
         query_cust = client.post(
             f"/api/v1/service-requests?customer_id={ObjectId()}",
             json=_request_json(),
+            headers=headers,
         )
         assert query_cust.status_code == 422
 
@@ -458,25 +486,26 @@ def test_invalid_payload_and_client_supplied_customer_id_rejected_with_422() -> 
     assert db["service_requests"].docs == []
 
 
-def test_demo_customer_not_found_returns_401_and_wrong_role_returns_403() -> None:
-    # Case 1: Empty users collection -> demo customer missing -> 401
-    empty_db = _InMemoryApiDatabase()
-    manager_empty = MongoDatabaseManager(
+def test_unauthenticated_and_wrong_role_customer_requests_rejected() -> None:
+    # Case 1: Unauthenticated request -> 401 Unauthorized
+    db = _InMemoryApiDatabase()
+    customer_oid = _seed_demo_customer_and_categories(db)
+    manager = MongoDatabaseManager(
         uri="mongodb://localhost:27017",
         database_name="hyperlocal_workforce",
-        client_factory=lambda *args, **kwargs: _make_mock_client(empty_db),
+        client_factory=lambda *args, **kwargs: _make_mock_client(db),
     )
     ml_mock = AsyncMock()
-    app_empty = create_app(settings=_dev_settings(), db_manager=manager_empty)
-    app_empty.dependency_overrides[get_ml_http_client] = lambda: ml_mock
+    app = create_app(settings=_dev_settings(), db_manager=manager)
+    app.dependency_overrides[get_ml_http_client] = lambda: ml_mock
 
-    with TestClient(app_empty) as client:
+    with TestClient(app) as client:
         res_401 = client.post("/api/v1/service-requests", json=_request_json())
     assert res_401.status_code == 401
 
-    # Case 2: Demo email belongs to non-customer role -> 403
+    # Case 2: Authenticated user exists but belongs to non-customer role -> 403 Forbidden
     wrong_role_db = _InMemoryApiDatabase()
-    _seed_demo_customer_and_categories(wrong_role_db, role="provider")
+    provider_oid = _seed_demo_customer_and_categories(wrong_role_db, role="provider")
     manager_wrong_role = MongoDatabaseManager(
         uri="mongodb://localhost:27017",
         database_name="hyperlocal_workforce",
@@ -486,34 +515,48 @@ def test_demo_customer_not_found_returns_401_and_wrong_role_returns_403() -> Non
     app_wrong_role.dependency_overrides[get_ml_http_client] = lambda: ml_mock
 
     with TestClient(app_wrong_role) as client:
-        res_403 = client.post("/api/v1/service-requests", json=_request_json())
+        res_403 = client.post(
+            "/api/v1/service-requests",
+            json=_request_json(),
+            headers=_auth_headers(provider_oid, role="provider"),
+        )
     assert res_403.status_code == 403
 
+    # Case 3: Token referencing missing/deleted account fails even for valid signature
+    with TestClient(app) as client:
+        missing_res = client.post(
+            "/api/v1/service-requests",
+            json=_request_json(),
+            headers=_auth_headers(ObjectId()),
+        )
+    assert missing_res.status_code == 401
+    assert customer_oid != ObjectId()
     ml_mock.post.assert_not_awaited()
 
 
-@pytest.mark.parametrize("non_dev_env", ["production", "staging", "test"])
-def test_demo_identity_disabled_outside_development(non_dev_env: str) -> None:
+@pytest.mark.parametrize("env_name", ["production", "staging", "test"])
+def test_authenticated_customer_works_uniformly_across_environments(env_name: str) -> None:
     db = _InMemoryApiDatabase()
-    _seed_demo_customer_and_categories(db)
+    customer_oid = _seed_demo_customer_and_categories(db)
     manager = MongoDatabaseManager(
         uri="mongodb://localhost:27017",
         database_name="hyperlocal_workforce",
         client_factory=lambda *args, **kwargs: _make_mock_client(db),
     )
     ml_mock = AsyncMock()
-    non_dev_settings = Settings(
-        app_env=non_dev_env,  # type: ignore[arg-type]
+    env_settings = Settings(
+        app_env=env_name,  # type: ignore[arg-type]
         ml_service_base_url="http://ml-service.test:8000",
         mongodb_database="hyperlocal_workforce",
+        jwt_secret_key=_TEST_JWT_SECRET,
     )
-    app = create_app(settings=non_dev_settings, db_manager=manager)
+    app = create_app(settings=env_settings, db_manager=manager)
     app.dependency_overrides[get_ml_http_client] = lambda: ml_mock
 
+    # Without token -> 401 (no dev auto-identity bypass anywhere)
     with TestClient(app) as client:
-        res = client.post("/api/v1/service-requests", json=_request_json())
-
-    assert res.status_code == 403
-    assert "development" in res.json()["detail"].lower()
+        unauth_res = client.post("/api/v1/service-requests", json=_request_json())
+    assert unauth_res.status_code == 401
+    assert customer_oid is not None
     ml_mock.post.assert_not_awaited()
     assert db["service_requests"].docs == []

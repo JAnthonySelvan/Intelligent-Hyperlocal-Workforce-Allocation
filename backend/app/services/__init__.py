@@ -1,5 +1,16 @@
 """Business logic service layer package."""
 
+from .auth_service import (
+    AccountStatusError,
+    AuthConfigurationError,
+    AuthDatabaseError,
+    AuthService,
+    AuthServiceError,
+    AuthValidationError,
+    DuplicateAccountError,
+    ForbiddenRoleError,
+    InvalidCredentialsError,
+)
 from .provider_discovery_service import (
     DiscoveredProviderItem,
     DiscoveryAuthorizationError,
@@ -34,6 +45,15 @@ from .service_request_service import (
 from .system_service import SystemService
 
 __all__ = [
+    "AccountStatusError",
+    "AuthConfigurationError",
+    "AuthDatabaseError",
+    "AuthService",
+    "AuthServiceError",
+    "AuthValidationError",
+    "DuplicateAccountError",
+    "ForbiddenRoleError",
+    "InvalidCredentialsError",
     "MODEL1_TO_C2P_CATEGORY_KEY",
     "CategoryMappingError",
     "CustomerAuthorizationError",

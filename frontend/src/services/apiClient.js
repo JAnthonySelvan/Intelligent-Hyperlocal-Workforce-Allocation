@@ -6,6 +6,7 @@ const normalizedBaseUrl = rawBaseUrl.trim().replace(/\/+$/, "");
 const apiClient = axios.create({
   baseURL: normalizedBaseUrl,
   timeout: 15000,
+  withCredentials: true,
   headers: {
     "Content-Type": "application/json",
     Accept: "application/json",

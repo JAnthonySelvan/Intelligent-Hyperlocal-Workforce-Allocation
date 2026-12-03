@@ -6,6 +6,7 @@ from typing import Any
 
 from bson import ObjectId
 from pydantic import AliasChoices, BaseModel, ConfigDict, Field
+from pymongo import DESCENDING
 
 from ..schemas.service_provider_profile import (
     ServiceProviderProfileCreateRequest,
@@ -233,3 +234,152 @@ class ServiceProviderProfileRepository(BaseRepository):
         ]
         docs = await self._aggregate(pipeline, limit=limit, session=session)
         return [NearbyProviderCandidate.model_validate(doc) for doc in docs]
+
+    async def set_availability_by_user_id(
+        self,
+        user_id: str | ObjectId,
+        *,
+        is_available: bool,
+        session: Any | None = None,
+    ) -> ServiceProviderProfileResponse | None:
+        """Toggle ``is_available`` on an active non-deleted provider profile."""
+        user_oid = to_object_id(user_id, field_name="user_id")
+        doc = await self._find_one_and_update(
+            {"user_id": user_oid, "is_deleted": False},
+            {"$set": {"is_available": bool(is_available), "updated_at": utc_now()}},
+            session=session,
+        )
+        return ServiceProviderProfileResponse.model_validate(doc) if doc is not None else None
+
+    async def increment_workload_conditionally(
+        self,
+        user_id: str | ObjectId,
+        *,
+        session: Any | None = None,
+    ) -> ServiceProviderProfileResponse | None:
+        """Atomically increment ``current_workload`` only if verified, available, and below cap."""
+        user_oid = to_object_id(user_id, field_name="user_id")
+        doc = await self._find_one_and_update(
+            {
+                "user_id": user_oid,
+                "is_deleted": False,
+                "verification_status": "verified",
+                "is_available": True,
+                "$expr": {"$lt": ["$current_workload", "$max_active_workload"]},
+            },
+            {
+                "$inc": {"current_workload": 1},
+                "$set": {"updated_at": utc_now()},
+            },
+            session=session,
+        )
+        return ServiceProviderProfileResponse.model_validate(doc) if doc is not None else None
+
+    async def decrement_workload_safely(
+        self,
+        user_id: str | ObjectId,
+        *,
+        increment_completed: bool = False,
+        session: Any | None = None,
+    ) -> ServiceProviderProfileResponse | None:
+        """Decrement ``current_workload`` without going negative, optionally recording completion."""
+        user_oid = to_object_id(user_id, field_name="user_id")
+        inc_doc: dict[str, int] = {"current_workload": -1}
+        if increment_completed:
+            inc_doc["completed_jobs_count"] = 1
+
+        doc = await self._find_one_and_update(
+            {
+                "user_id": user_oid,
+                "is_deleted": False,
+                "current_workload": {"$gt": 0},
+            },
+            {
+                "$inc": inc_doc,
+                "$set": {"updated_at": utc_now()},
+            },
+            session=session,
+        )
+        if doc is None and increment_completed:
+            doc = await self._find_one_and_update(
+                {"user_id": user_oid, "is_deleted": False},
+                {
+                    "$inc": {"completed_jobs_count": 1},
+                    "$set": {"updated_at": utc_now()},
+                },
+                session=session,
+            )
+        return ServiceProviderProfileResponse.model_validate(doc) if doc is not None else None
+
+    async def update_rating_aggregate(
+        self,
+        user_id: str | ObjectId,
+        *,
+        rating_average: float,
+        rating_count: int,
+        session: Any | None = None,
+    ) -> ServiceProviderProfileResponse | None:
+        """Persist recalculated aggregate review rating and count on provider profile."""
+        user_oid = to_object_id(user_id, field_name="user_id")
+        doc = await self._find_one_and_update(
+            {"user_id": user_oid, "is_deleted": False},
+            {
+                "$set": {
+                    "rating_average": round(float(rating_average), 2),
+                    "rating_count": int(rating_count),
+                    "updated_at": utc_now(),
+                }
+            },
+            session=session,
+        )
+        return ServiceProviderProfileResponse.model_validate(doc) if doc is not None else None
+
+    async def count_matching(
+        self,
+        *,
+        verification_status: VerificationStatus | None = None,
+        is_available: bool | None = None,
+        session: Any | None = None,
+    ) -> int:
+        """Count non-deleted service provider profiles."""
+        query: dict[str, Any] = {"is_deleted": False}
+        if verification_status is not None:
+            query["verification_status"] = verification_status
+        if is_available is not None:
+            query["is_available"] = is_available
+        return await self._count_documents(query, session=session)
+
+    async def list_for_admin(
+        self,
+        *,
+        verification_status: VerificationStatus | None = None,
+        limit: int = 100,
+        session: Any | None = None,
+    ) -> list[ServiceProviderProfileResponse]:
+        """List non-deleted service provider profiles for admin moderation."""
+        query: dict[str, Any] = {"is_deleted": False}
+        if verification_status is not None:
+            query["verification_status"] = verification_status
+        docs = await self._find_many(
+            query,
+            sort=[("created_at", DESCENDING)],
+            limit=limit,
+            session=session,
+        )
+        return [ServiceProviderProfileResponse.model_validate(doc) for doc in docs]
+
+    async def update_verification_status(
+        self,
+        profile_id: str | ObjectId,
+        *,
+        verification_status: VerificationStatus,
+        session: Any | None = None,
+    ) -> ServiceProviderProfileResponse | None:
+        """Update provider verification status by profile ``_id``."""
+        oid = to_object_id(profile_id, field_name="profile_id")
+        doc = await self._find_one_and_update(
+            {"_id": oid, "is_deleted": False},
+            {"$set": {"verification_status": verification_status, "updated_at": utc_now()}},
+            session=session,
+        )
+        return ServiceProviderProfileResponse.model_validate(doc) if doc is not None else None

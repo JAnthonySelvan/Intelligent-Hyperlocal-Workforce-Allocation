@@ -19,6 +19,7 @@ NotificationType = Literal[
     "requirement_opportunity",
     "application_received",
     "invitation_received",
+    "verification_updated",
     "message_received",
     "review_reminder",
 ]

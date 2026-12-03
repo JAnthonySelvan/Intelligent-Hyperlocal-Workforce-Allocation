@@ -12,7 +12,12 @@ function formatDistance(distanceKm) {
   return `${distanceKm.toFixed(1)} km away`;
 }
 
-export default function ProviderCard({ provider }) {
+export default function ProviderCard({
+  provider,
+  onSelectProvider = null,
+  selectingProviderId = null,
+}) {
+  const isSelecting = selectingProviderId === provider.provider_id;
   const locationText = provider.locality
     ? `${provider.locality}, ${provider.city}`
     : provider.city;
@@ -91,6 +96,19 @@ export default function ProviderCard({ provider }) {
           Completed jobs: <strong>{provider.completed_jobs_count}</strong>
         </span>
       </div>
+
+      {typeof onSelectProvider === "function" && (
+        <div className="provider-select-action">
+          <button
+            type="button"
+            className="btn-primary provider-book-btn"
+            disabled={isSelecting || !provider.is_available}
+            onClick={() => onSelectProvider(provider)}
+          >
+            {isSelecting ? "Submitting Selection..." : "Select Provider"}
+          </button>
+        </div>
+      )}
     </article>
   );
 }
