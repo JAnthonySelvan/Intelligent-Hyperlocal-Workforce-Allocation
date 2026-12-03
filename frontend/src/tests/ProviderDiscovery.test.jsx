@@ -1,6 +1,7 @@
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it, vi } from "vitest";
-import App from "../App";
+import { AppRoutes } from "../App";
 import ProviderCard from "../components/ProviderCard";
 import ProviderDiscoverySection from "../components/ProviderDiscoverySection";
 import apiClient from "../services/apiClient";
@@ -308,7 +309,11 @@ describe("App customer intake to provider discovery workflow", () => {
       },
     });
 
-    render(<App />);
+    render(
+      <MemoryRouter initialEntries={["/services"]}>
+        <AppRoutes />
+      </MemoryRouter>
+    );
     fireEvent.click(screen.getByRole("button", { name: "Trigger Valid Submit" }));
 
     await waitFor(() => {

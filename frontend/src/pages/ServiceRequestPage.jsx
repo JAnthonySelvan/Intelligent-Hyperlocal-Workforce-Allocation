@@ -1,7 +1,10 @@
 import { useCallback, useEffect, useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import ClassificationResult from "../components/ClassificationResult";
+import PageHeader from "../components/PageHeader";
 import ProviderDiscoverySection from "../components/ProviderDiscoverySection";
 import ServiceRequestForm from "../components/ServiceRequestForm";
+import StatusBadge from "../components/StatusBadge";
 import {
   fetchMatchingProviders,
   formatServiceRequestApiError,
@@ -9,6 +12,9 @@ import {
 } from "../services/serviceRequestApi";
 
 export default function ServiceRequestPage({ persistedRequestId, onRequestPersisted }) {
+  const [searchParams] = useSearchParams();
+  const categoryHint = searchParams.get("category");
+
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [apiError, setApiError] = useState("");
   const [intakeResult, setIntakeResult] = useState(null);
@@ -75,49 +81,43 @@ export default function ServiceRequestPage({ persistedRequestId, onRequestPersis
   );
 
   return (
-    <main className="page-shell">
-      <header className="app-header">
-        <div className="header-inner">
-          <div className="brand-row">
-            <span className="brand-dot" aria-hidden="true" />
-            <span className="brand-name">Hyperlocal Workforce Allocation</span>
-          </div>
-          <span className="env-pill">Customer Demo Workflow</span>
+    <div className="content-container">
+      <PageHeader
+        eyebrow="Customer Service Request"
+        title="Find the Right Service Professional"
+        subtitle="Describe your home repair or maintenance issue along with job timing and location so Model 1 can classify it and match eligible nearby professionals."
+        action={<StatusBadge tone="secondary">Live Classification + Discovery</StatusBadge>}
+      />
+
+      {categoryHint && (
+        <div className="category-hint-banner" role="note">
+          Selected catalog focus: <strong>{categoryHint}</strong> — describe your exact problem
+          below so Model 1 verifies scope and matches compatible providers.
         </div>
-      </header>
+      )}
 
-      <div className="content-container">
-        <section className="hero-block">
-          <h1 className="page-heading">Find the Right Service Professional</h1>
-          <p className="page-subtitle">
-            Describe your home repair or maintenance issue along with job timing and location so
-            our classifier can match you with eligible nearby professionals.
-          </p>
-        </section>
+      <ServiceRequestForm
+        onSubmit={handleSubmitRequest}
+        isSubmitting={isSubmitting}
+        apiError={apiError}
+      />
 
-        <ServiceRequestForm
-          onSubmit={handleSubmitRequest}
-          isSubmitting={isSubmitting}
-          apiError={apiError}
+      <ClassificationResult
+        result={intakeResult}
+        persistedRequestId={persistedRequestId}
+      />
+
+      {canDiscoverProviders && (
+        <ProviderDiscoverySection
+          requestId={persistedRequestId}
+          discoveryResult={discoveryResult}
+          isLoading={isLoadingProviders}
+          error={discoveryError}
+          maxDistanceKm={maxDistanceKm}
+          onDistanceChange={setMaxDistanceKm}
+          onRetry={() => loadProviders(persistedRequestId, maxDistanceKm)}
         />
-
-        <ClassificationResult
-          result={intakeResult}
-          persistedRequestId={persistedRequestId}
-        />
-
-        {canDiscoverProviders && (
-          <ProviderDiscoverySection
-            requestId={persistedRequestId}
-            discoveryResult={discoveryResult}
-            isLoading={isLoadingProviders}
-            error={discoveryError}
-            maxDistanceKm={maxDistanceKm}
-            onDistanceChange={setMaxDistanceKm}
-            onRetry={() => loadProviders(persistedRequestId, maxDistanceKm)}
-          />
-        )}
-      </div>
-    </main>
+      )}
+    </div>
   );
 }

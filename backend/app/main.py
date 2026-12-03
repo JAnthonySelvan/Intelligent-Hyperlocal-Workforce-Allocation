@@ -7,6 +7,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
+from .api.routes.service_categories import router as service_categories_router
 from .api.routes.service_requests import router as service_requests_router
 from .api.routes.system import router as system_router
 from .core.config import Settings, get_cached_settings
@@ -56,6 +57,7 @@ def create_app(
     if app_settings_override is not None:
         application.dependency_overrides[get_cached_settings] = app_settings_override
     application.include_router(system_router)
+    application.include_router(service_categories_router, prefix=app_settings.api_prefix)
     application.include_router(service_requests_router, prefix=app_settings.api_prefix)
     return application
 

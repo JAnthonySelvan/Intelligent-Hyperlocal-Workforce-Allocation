@@ -11,6 +11,13 @@ from .provider_discovery_service import (
     RequestNotEligibleForDiscoveryError,
     ServiceRequestNotFoundError,
 )
+from .service_category_service import (
+    PublicServiceCategoryItem,
+    ServiceCategoryDatabaseError,
+    ServiceCategoryListResult,
+    ServiceCategoryService,
+    ServiceCategoryServiceError,
+)
 from .service_request_service import (
     MODEL1_TO_C2P_CATEGORY_KEY,
     CategoryMappingError,
@@ -40,9 +47,14 @@ __all__ = [
     "ProviderDiscoveryResult",
     "ProviderDiscoveryService",
     "ProviderDiscoveryServiceError",
+    "PublicServiceCategoryItem",
     "RequestNotEligibleForDiscoveryError",
     "RequestPersistenceError",
     "RequestValidationError",
+    "ServiceCategoryDatabaseError",
+    "ServiceCategoryListResult",
+    "ServiceCategoryService",
+    "ServiceCategoryServiceError",
     "ServiceRequestIntakeResult",
     "ServiceRequestNotFoundError",
     "ServiceRequestService",
