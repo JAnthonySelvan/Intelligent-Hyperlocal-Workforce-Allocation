@@ -106,6 +106,35 @@ describe("Public Marketplace LandingPage & Navigation", () => {
 
     expect(screen.getByRole("heading", { name: "How It Works" })).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: "Why Choose Us" })).toBeInTheDocument();
+    expect(screen.getByText("Workload-aware eligibility")).toBeInTheDocument();
+
+    expect(
+      screen.getByRole("heading", { name: "Become a Professional" })
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("link", { name: "Register as a Professional" })
+    ).toHaveAttribute("href", "/register");
+    expect(
+      screen.getByRole("link", { name: "View Onboarding Details" })
+    ).toHaveAttribute("href", "/become-professional");
+  });
+
+  it("toggles responsive mobile menu accessibility state", async () => {
+    vi.spyOn(apiClient, "get").mockResolvedValueOnce({
+      data: { total_count: 1, categories: [LIVE_CATEGORIES[0]] },
+    });
+
+    render(
+      <MemoryRouter initialEntries={["/"]}>
+        <AppRoutes />
+      </MemoryRouter>
+    );
+
+    const toggle = screen.getByRole("button", { name: "Toggle navigation menu" });
+    expect(toggle).toHaveAttribute("aria-expanded", "false");
+    fireEvent.click(toggle);
+    expect(toggle).toHaveAttribute("aria-expanded", "true");
+    expect(await screen.findByText("Electrician")).toBeInTheDocument();
   });
 
   it("displays ErrorMessage with retry on catalog failure without inventing fake categories", async () => {

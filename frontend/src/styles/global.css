@@ -1470,8 +1470,71 @@ body {
   color: #94a3b8;
 }
 
+.pro-cta-card {
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.pro-cta-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: center;
+}
+
+.pro-cta-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.pro-cta-lead {
+  margin: 0;
+  font-size: 0.98rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.pro-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 0.4rem;
+}
+
+.pro-benefits-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.pro-benefit-item {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 0.95rem 1.05rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.pro-benefit-item strong {
+  color: var(--color-navy);
+  font-size: 0.92rem;
+}
+
+.pro-benefit-item span {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+
 @media (max-width: 920px) {
-  .hero-grid {
+  .hero-grid,
+  .pro-cta-grid {
     grid-template-columns: 1fr;
   }
 
@@ -1512,5 +1575,9 @@ body {
 
   .categories-grid {
     grid-template-columns: 1fr;
+  }
+
+  .pro-cta-card {
+    padding: 1.25rem;
   }
 }

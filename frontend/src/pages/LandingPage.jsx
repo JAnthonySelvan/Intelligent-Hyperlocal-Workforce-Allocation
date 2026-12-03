@@ -41,19 +41,19 @@ const WHY_CHOOSE_FEATURES = [
       "Geospatial 2dsphere queries filter workers within your chosen search radius and each professional's stated service radius.",
   },
   {
-    title: "Skill-based matching",
+    title: "Skill compatibility",
     description:
       "Natural-language requests map through a strict canonical taxonomy isolating skilled service providers from helper workflows.",
   },
   {
     title: "Availability-aware filtering",
     description:
-      "Only active, verified, currently available professionals with remaining job slots appear in discovery results.",
+      "Only active, verified, currently available professionals appear in customer discovery searches.",
   },
   {
-    title: "Workforce suitability support",
+    title: "Workload-aware eligibility",
     description:
-      "Dedicated helper suitability and price advisory ML services are maintained separately to support multi-workflow expansion.",
+      "Candidates with active workloads at or above maximum capacity are excluded so open job slots remain accurate.",
   },
   {
     title: "Transparent recommendation explanations",
@@ -299,6 +299,55 @@ export default function LandingPage() {
                 <p className="feature-card-desc">{feature.description}</p>
               </article>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="become-professional" className="landing-section landing-section-alt">
+        <div className="container-wide">
+          <div className="pro-cta-card">
+            <div className="pro-cta-grid">
+              <div className="pro-cta-copy">
+                <p className="eyebrow">For Service Providers &amp; Helpers</p>
+                <h2 className="section-heading">Become a Professional</h2>
+                <p className="pro-cta-lead">
+                  Join the hyperlocal workforce platform to receive nearby customer requests aligned
+                  with your verified skills, preferred service radius, and active job capacity.
+                </p>
+                <div className="pro-cta-actions">
+                  <Link to="/register" className="btn-primary btn-lg">
+                    Register as a Professional
+                  </Link>
+                  <Link to="/become-professional" className="btn-outline-navy btn-lg">
+                    View Onboarding Details
+                  </Link>
+                </div>
+              </div>
+
+              <div className="pro-benefits-panel">
+                <div className="pro-benefit-item">
+                  <strong>1. Define canonical skills &amp; trade focus</strong>
+                  <span>
+                    Configure skilled provider categories or helper tasks without mixing workflow
+                    scopes.
+                  </span>
+                </div>
+                <div className="pro-benefit-item">
+                  <strong>2. Control service radius &amp; availability</strong>
+                  <span>
+                    Match strictly with nearby requests inside your geographic coverage area when
+                    you are available.
+                  </span>
+                </div>
+                <div className="pro-benefit-item">
+                  <strong>3. Protect workload capacity &amp; verification</strong>
+                  <span>
+                    Verified badge controls and active workload limits roll out cleanly with real
+                    role authentication in Milestone 2.
+                  </span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
